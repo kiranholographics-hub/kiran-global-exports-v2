@@ -626,6 +626,20 @@ jobs:
           has /llms.txt \
             "llms.txt lists the where-made guide" "where-towels-and-linen-are-made-in-india"
 
+          echo "── Hotel towel quantity guide ──"
+          has /updates/how-many-towels-does-a-hotel-need-par-levels-and-quantity/ \
+            "the quantity guide is rendered" "How to choose the par level"
+          has /updates/how-many-towels-does-a-hotel-need-par-levels-and-quantity/ \
+            "the quantity guide has a real table" "<table"
+          has /updates/how-many-towels-does-a-hotel-need-par-levels-and-quantity/ \
+            "the quantity guide shows its worked example" "Worked example 2: the laundry-cycle method"
+          has /updates/how-many-towels-does-a-hotel-need-par-levels-and-quantity/ \
+            "the quantity guide links to the container calculator" "/tools/towel-container-calculator"
+          lacks /updates/how-many-towels-does-a-hotel-need-par-levels-and-quantity/ \
+            "the quantity guide shows no raw markers" "|---|"
+          has /llms.txt \
+            "llms.txt lists the quantity guide" "how-many-towels-does-a-hotel-need-par-levels-and-quantity"
+
           echo "── Dyeing methods guide ──"
           has /updates/yarn-dyed-or-piece-dyed-towels-what-the-dyeing-method-changes/ \
             "the dyeing guide is rendered" "When the colour goes on"

@@ -331,6 +331,17 @@ const ARTICLE_GUIDES = [
     ],
   },
   {
+    slug: 'how-many-towels-does-a-hotel-need-par-levels-and-quantity',
+    title: 'How many towels does a hotel need? Par levels and a worked quantity calculation',
+    pages: [
+      'solutions/bulk-hotel-towels',
+      'solutions/hotel-towels-supplier-what-to-check',
+      'solutions/hotel-towel-manufacturer',
+      'solutions/hotel-pool-towels',
+      'solutions/cotton-towel-manufacturer-india',
+    ],
+  },
+  {
     slug: 'logo-on-towels-woven-embroidered-or-heat-transfer',
     title: 'Putting a logo on towels — woven, embroidered or heat-transfer, and how to choose',
     pages: [
@@ -460,6 +471,7 @@ const ARTICLE_TOOLS = {
   'compare-towel-quotations-like-for-like': ['towel-quotation-comparison', 'towel-container-calculator'],
   'what-fob-actually-means-when-buying-towels-from-india': ['towel-quotation-comparison'],
   'what-to-send-a-towel-manufacturer-when-you-ask-for-a-quote': ['towel-container-calculator'],
+  'how-many-towels-does-a-hotel-need-par-levels-and-quantity': ['towel-container-calculator'],
 };
 
 const TOOLS = {
