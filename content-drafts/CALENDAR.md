@@ -112,6 +112,15 @@ note in SEO-ROUTINE.md on doorway pages).
   reactive dyes, Pantone matching available. The colour-counting example is
   labelled hypothetical. No prices, no dye recipes. Complements the lab dip,
   test report, constructions and reorder guides.
+- How many towels does a hotel need? Par levels and a worked quantity
+  calculation (#40; published and live 2026-11-30, Monday routine). The method (rooms x items per room x
+  par) and the 3 to 5 par range are consistent across several hotel-operations
+  sources; per-room counts differ between sources, so the guide gives
+  hypothetical, labelled examples only and recommends no standard. The two
+  worked examples are arithmetic-checked (2,100 to 2,520 with a 20% buffer;
+  160 x 2 + 160 = 480; at full occupancy both methods give 600). No KGE
+  claims, no prices, no MOQs. Complements the replacement cycles (#24), MOQ,
+  reorder and container-loading guides, and links the container calculator.
 
 Note: "what makes a good hotel pool towel" was drafted as an article,
 then retired and rebuilt as a landing page instead
@@ -121,16 +130,7 @@ site duplicating its own content on the same topic.
 
 ## Drafted, not yet published
 
-- How many towels does a hotel need? Par levels and a worked quantity
-  calculation (40-how-many-towels-does-a-hotel-need-par-levels-and-quantity.md,
-  drafted 2026-11-30, Monday routine). The method (rooms x items per room x
-  par) and the 3 to 5 par range are consistent across several hotel-operations
-  sources; per-room counts differ between sources, so the guide gives
-  hypothetical, labelled examples only and recommends no standard. The two
-  worked examples are arithmetic-checked (2,100 to 2,520 with a 20% buffer;
-  160 x 2 + 160 = 480; at full occupancy both methods give 600). No KGE
-  claims, no prices, no MOQs. Complements the replacement cycles (#24), MOQ,
-  reorder and container-loading guides, and links the container calculator.
+None at the moment.
 
 ## Queued
 
