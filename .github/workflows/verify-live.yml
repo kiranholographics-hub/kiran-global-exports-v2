@@ -626,6 +626,90 @@ jobs:
           has /llms.txt \
             "llms.txt lists the where-made guide" "where-towels-and-linen-are-made-in-india"
 
+          echo "── Hotel towel quantity guide ──"
+          has /updates/how-many-towels-does-a-hotel-need-par-levels-and-quantity/ \
+            "the quantity guide is rendered" "How to choose the par level"
+          has /updates/how-many-towels-does-a-hotel-need-par-levels-and-quantity/ \
+            "the quantity guide has a real table" "<table"
+          has /updates/how-many-towels-does-a-hotel-need-par-levels-and-quantity/ \
+            "the quantity guide shows its worked example" "Worked example 2: the laundry-cycle method"
+          has /updates/how-many-towels-does-a-hotel-need-par-levels-and-quantity/ \
+            "the quantity guide links to the container calculator" "/tools/towel-container-calculator"
+          lacks /updates/how-many-towels-does-a-hotel-need-par-levels-and-quantity/ \
+            "the quantity guide shows no raw markers" "|---|"
+          has /llms.txt \
+            "llms.txt lists the quantity guide" "how-many-towels-does-a-hotel-need-par-levels-and-quantity"
+
+          echo "── Dyeing methods guide ──"
+          has /updates/yarn-dyed-or-piece-dyed-towels-what-the-dyeing-method-changes/ \
+            "the dyeing guide is rendered" "When the colour goes on"
+          has /updates/yarn-dyed-or-piece-dyed-towels-what-the-dyeing-method-changes/ \
+            "the dyeing guide has a real table" "<table"
+          has /updates/yarn-dyed-or-piece-dyed-towels-what-the-dyeing-method-changes/ \
+            "the dyeing guide shows its worked example" "A worked example: counting the colours"
+          has /updates/yarn-dyed-or-piece-dyed-towels-what-the-dyeing-method-changes/ \
+            "the dyeing guide links to the hotel towel checklist page" "/solutions/hotel-towels-supplier-what-to-check"
+          lacks /updates/yarn-dyed-or-piece-dyed-towels-what-the-dyeing-method-changes/ \
+            "the dyeing guide shows no raw markers" "|---|"
+          has /llms.txt \
+            "llms.txt lists the dyeing guide" "yarn-dyed-or-piece-dyed-towels-what-the-dyeing-method-changes"
+
+          echo "── Terry pile guide ──"
+          has /updates/terry-towel-pile-loops-pick-count-and-pile-height/ \
+            "the pile guide is rendered" "How the loops are made"
+          has /updates/terry-towel-pile-loops-pick-count-and-pile-height/ \
+            "the pile guide has a real table" "<table"
+          has /updates/terry-towel-pile-loops-pick-count-and-pile-height/ \
+            "the pile guide shows its worked example" "Why GSM alone does not tell you the pile"
+          has /updates/terry-towel-pile-loops-pick-count-and-pile-height/ \
+            "the pile guide links to the hotel towel checklist page" "/solutions/hotel-towels-supplier-what-to-check"
+          lacks /updates/terry-towel-pile-loops-pick-count-and-pile-height/ \
+            "the pile guide shows no raw markers" "|---|"
+          has /llms.txt \
+            "llms.txt lists the pile guide" "terry-towel-pile-loops-pick-count-and-pile-height"
+
+          echo "── Absorbency guide ──"
+          has /updates/why-new-towels-dont-absorb-and-how-to-specify-absorbency/ \
+            "the absorbency guide is rendered" "How absorbency is tested"
+          has /updates/why-new-towels-dont-absorb-and-how-to-specify-absorbency/ \
+            "the absorbency guide has a real table" "<table"
+          has /updates/why-new-towels-dont-absorb-and-how-to-specify-absorbency/ \
+            "the absorbency guide shows its worked example" "Worked example: why the wash matters"
+          has /updates/why-new-towels-dont-absorb-and-how-to-specify-absorbency/ \
+            "the absorbency guide links to the hotel towel checklist page" "/solutions/hotel-towels-supplier-what-to-check"
+          lacks /updates/why-new-towels-dont-absorb-and-how-to-specify-absorbency/ \
+            "the absorbency guide shows no raw markers" "|---|"
+          has /llms.txt \
+            "llms.txt lists the absorbency guide" "why-new-towels-dont-absorb-and-how-to-specify-absorbency"
+
+          echo "── Towel defects guide ──"
+          has /updates/towel-defects-explained-and-how-to-classify-them/ \
+            "the defects guide is rendered" "The defects, in plain words"
+          has /updates/towel-defects-explained-and-how-to-classify-them/ \
+            "the defects guide has a real table" "<table"
+          has /updates/towel-defects-explained-and-how-to-classify-them/ \
+            "the defects guide shows its example defect list" "Writing your own list: an example"
+          has /updates/towel-defects-explained-and-how-to-classify-them/ \
+            "the defects guide links to the hotel towel checklist page" "/solutions/hotel-towels-supplier-what-to-check"
+          lacks /updates/towel-defects-explained-and-how-to-classify-them/ \
+            "the defects guide shows no raw markers" "|---|"
+          has /llms.txt \
+            "llms.txt lists the defects guide" "towel-defects-explained-and-how-to-classify-them"
+
+          echo "── Logo on towels guide ──"
+          has /updates/logo-on-towels-woven-embroidered-or-heat-transfer/ \
+            "the logo guide is rendered" "How set-up cost spreads over the run"
+          has /updates/logo-on-towels-woven-embroidered-or-heat-transfer/ \
+            "the logo guide has a real table" "<table"
+          has /updates/logo-on-towels-woven-embroidered-or-heat-transfer/ \
+            "the logo guide shows its worked arithmetic" "Below that quantity the second is cheaper"
+          has /updates/logo-on-towels-woven-embroidered-or-heat-transfer/ \
+            "the logo guide links to the private label page" "/solutions/private-label-towel-manufacturer"
+          lacks /updates/logo-on-towels-woven-embroidered-or-heat-transfer/ \
+            "the logo guide shows no raw markers" "|---|"
+          has /llms.txt \
+            "llms.txt lists the logo guide" "logo-on-towels-woven-embroidered-or-heat-transfer"
+
           echo "── Cotton origin names guide ──"
           has /updates/cotton-origin-names-on-a-towel-quote/ \
             "the cotton origin guide is rendered" "What staple length is, and why it matters"

@@ -287,6 +287,72 @@ const ARTICLE_GUIDES = [
     ],
   },
   {
+    slug: 'towel-defects-explained-and-how-to-classify-them',
+    title: 'Towel defects explained — slubs, missing pile, oil marks and shade variation, and how to classify them',
+    pages: [
+      'solutions/hotel-towels-supplier-what-to-check',
+      'solutions/bulk-hotel-towels',
+      'solutions/cotton-towel-manufacturer-india',
+      'solutions/private-label-towel-manufacturer',
+      'export/uk-cotton-towel-supplier',
+    ],
+  },
+  {
+    slug: 'why-new-towels-dont-absorb-and-how-to-specify-absorbency',
+    title: "Why new towels don't absorb well — and how to specify and test towel absorbency",
+    pages: [
+      'solutions/hotel-towels-supplier-what-to-check',
+      'solutions/bulk-hotel-towels',
+      'solutions/zero-twist-towel-manufacturer',
+      'solutions/hotel-towel-manufacturer',
+      'solutions/cotton-towel-manufacturer-india',
+    ],
+  },
+  {
+    slug: 'terry-towel-pile-loops-pick-count-and-pile-height',
+    title: 'Terry towel pile explained — loops, pick count and pile height, and what they change',
+    pages: [
+      'solutions/hotel-towels-supplier-what-to-check',
+      'solutions/bulk-hotel-towels',
+      'solutions/zero-twist-towel-manufacturer',
+      'solutions/hotel-towel-manufacturer',
+      'solutions/cotton-towel-manufacturer-india',
+    ],
+  },
+  {
+    slug: 'yarn-dyed-or-piece-dyed-towels-what-the-dyeing-method-changes',
+    title: 'Yarn-dyed or piece-dyed towels — what the dyeing method changes for stripes, borders and solid colours',
+    pages: [
+      'solutions/hotel-towels-supplier-what-to-check',
+      'solutions/private-label-towel-manufacturer',
+      'solutions/dobby-border-towel-manufacturer',
+      'solutions/hotel-pool-towels',
+      'solutions/cotton-towel-manufacturer-india',
+    ],
+  },
+  {
+    slug: 'how-many-towels-does-a-hotel-need-par-levels-and-quantity',
+    title: 'How many towels does a hotel need? Par levels and a worked quantity calculation',
+    pages: [
+      'solutions/bulk-hotel-towels',
+      'solutions/hotel-towels-supplier-what-to-check',
+      'solutions/hotel-towel-manufacturer',
+      'solutions/hotel-pool-towels',
+      'solutions/cotton-towel-manufacturer-india',
+    ],
+  },
+  {
+    slug: 'logo-on-towels-woven-embroidered-or-heat-transfer',
+    title: 'Putting a logo on towels — woven, embroidered or heat-transfer, and how to choose',
+    pages: [
+      'solutions/private-label-towel-manufacturer',
+      'solutions/hotel-towel-manufacturer',
+      'solutions/bulk-hotel-towels',
+      'solutions/hotel-pool-towels',
+      'solutions/dobby-border-towel-manufacturer',
+    ],
+  },
+  {
     slug: 'cotton-origin-names-on-a-towel-quote',
     title: 'Egyptian, Pima, Supima or Indian cotton towels — what the cotton name on a quote tells you',
     pages: [
@@ -405,6 +471,7 @@ const ARTICLE_TOOLS = {
   'compare-towel-quotations-like-for-like': ['towel-quotation-comparison', 'towel-container-calculator'],
   'what-fob-actually-means-when-buying-towels-from-india': ['towel-quotation-comparison'],
   'what-to-send-a-towel-manufacturer-when-you-ask-for-a-quote': ['towel-container-calculator'],
+  'how-many-towels-does-a-hotel-need-par-levels-and-quantity': ['towel-container-calculator'],
 };
 
 const TOOLS = {

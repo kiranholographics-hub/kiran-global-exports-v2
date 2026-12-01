@@ -73,6 +73,54 @@ note in SEO-ROUTINE.md on doorway pages).
   quote tells you (#34; published and live 2026-11-16; Egyptian Cotton
   trademark and licensing facts checked; staple-length thresholds shown as
   varying by scheme; no claim about the cotton in any KGE towel, no prices)
+- Putting a logo on towels — woven, embroidered or heat-transfer, and how to
+  choose (#35; published and live 2026-11-18; the methods and trade-offs match
+  the catalogue's Custom Logo Towel entry; set-up-versus-per-piece example uses
+  hypothetical labelled figures; no KGE prices, minimums or lead times)
+- Towel defects explained — slubs, missing pile, oil marks and shade variation,
+  and how to classify them (#36; published and live 2026-11-20, Friday routine). Defect terms checked against fabric-defect
+  glossaries and ASTM D3990 terminology (slub, float, broken pick, crocking,
+  shade variation, missing pile); the guide says plainly that sources disagree
+  on severity and gives labelled example rules only. No acceptance limits, no
+  KGE claims. Complements the inspection (#32), spec sheet (#18) and test
+  report (#31) guides.
+- Why new towels don't absorb well, and how to specify and test absorbency
+  (#37; published and live 2026-11-23, Monday routine). Causes (natural wax, softening finish, residue,
+  laundry softener and detergent) and the two test methods (AATCC TM79 drop
+  test, ASTM D4772 water flow for terry) checked against standard listings and
+  finishing sources; the guide says sources disagree on the first wash and
+  that finish-maker material is not test evidence. The drop-test example is
+  labelled hypothetical. No pass mark, no claim about any KGE finish.
+  Complements the test report (#31), spec sheet (#18) and constructions
+  guides.
+- Terry towel pile explained: loops, pick count and pile height
+  (#38; published and live 2026-11-25, Wednesday routine). Loop formation (two warps, loose-pick
+  distance, 3-pick as the common pattern) and the tendencies of pile height,
+  loop density and cut or uncut loops come from technical descriptions and
+  retailer guides, and the guide says so. The GSM example (ground and pile
+  split) is labelled hypothetical. No pile heights, pick counts or
+  pile-to-ground ratio are stated (no reliable source found), and nothing is
+  claimed about the pile of any KGE towel. Complements the constructions,
+  yarn, GSM and defects guides.
+- Yarn-dyed or piece-dyed towels: what the dyeing method changes for stripes,
+  borders and solid colours
+  (#39; published and live 2026-11-27, Friday routine). Definitions and the stripe/jacquard point come
+  from trade and vendor pages, and the guide says so; reactive dyes bonding to
+  cotton is a standard point, while the reactive-versus-pigment fastness
+  comparison is stated as mixed (one study on printed cotton). The only claim
+  about KGE is the catalogue's own: plain-dyed towels are piece-dyed with
+  reactive dyes, Pantone matching available. The colour-counting example is
+  labelled hypothetical. No prices, no dye recipes. Complements the lab dip,
+  test report, constructions and reorder guides.
+- How many towels does a hotel need? Par levels and a worked quantity
+  calculation (#40; published and live 2026-11-30, Monday routine). The method (rooms x items per room x
+  par) and the 3 to 5 par range are consistent across several hotel-operations
+  sources; per-room counts differ between sources, so the guide gives
+  hypothetical, labelled examples only and recommends no standard. The two
+  worked examples are arithmetic-checked (2,100 to 2,520 with a 20% buffer;
+  160 x 2 + 160 = 480; at full occupancy both methods give 600). No KGE
+  claims, no prices, no MOQs. Complements the replacement cycles (#24), MOQ,
+  reorder and container-loading guides, and links the container calculator.
 
 Note: "what makes a good hotel pool towel" was drafted as an article,
 then retired and rebuilt as a landing page instead
