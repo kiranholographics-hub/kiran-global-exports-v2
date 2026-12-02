@@ -626,6 +626,16 @@ jobs:
           has /llms.txt \
             "llms.txt lists the where-made guide" "where-towels-and-linen-are-made-in-india"
 
+          echo "── Sample guides linked from landing pages ──"
+          has /solutions/cotton-towel-manufacturer-india/ \
+            "the India manufacturer page links to the sample-first guide" "/updates/what-sample-first-actually-protects-against"
+          has /solutions/bulk-hotel-towels/ \
+            "the bulk hotel towels page links to the sample-first guide" "/updates/what-sample-first-actually-protects-against"
+          has /solutions/dobby-border-towel-manufacturer/ \
+            "the dobby border page links to the pre-shipment sample guide" "/updates/reading-a-pre-shipment-sample-properly"
+          has /solutions/hotel-towel-manufacturer/ \
+            "the hotel towel manufacturer page links to the pre-shipment sample guide" "/updates/reading-a-pre-shipment-sample-properly"
+
           echo "── Hotel towel quantity guide ──"
           has /updates/how-many-towels-does-a-hotel-need-par-levels-and-quantity/ \
             "the quantity guide is rendered" "How to choose the par level"

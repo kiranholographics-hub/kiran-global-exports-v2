@@ -112,6 +112,8 @@ const ARTICLE_GUIDES = [
     pages: [
       'solutions/hotel-towels-supplier-what-to-check',
       'solutions/bulk-hotel-towels',
+      'solutions/dobby-border-towel-manufacturer',
+      'solutions/hotel-towel-manufacturer',
     ],
   },
   {
@@ -150,6 +152,8 @@ const ARTICLE_GUIDES = [
     pages: [
       'solutions/hotel-towels-supplier-what-to-check',
       'solutions/private-label-towel-manufacturer',
+      'solutions/bulk-hotel-towels',
+      'solutions/cotton-towel-manufacturer-india',
     ],
   },
   {
