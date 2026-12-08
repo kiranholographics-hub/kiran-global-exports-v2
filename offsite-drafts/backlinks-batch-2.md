@@ -324,6 +324,36 @@ the first order is placed.
 
 ---
 
+## Part 4b: Offer the towel glossary (after it is live)
+
+From the next deploy the website has a free reference page:
+https://www.kiranglobal-exports.com/resources/towel-glossary/
+56 towel terms explained in plain English, each with its own link (for
+example `#gsm`). Sites that teach textiles or write buyer guides link to
+pages like this more readily than to a company page.
+
+Where to offer it: the textile education sites in Part 4, any article
+that explains a towel term (GSM, terry, ring-spun) without a definition,
+and resource or "useful links" pages for hospitality buyers.
+
+    Subject: A free towel glossary for your readers
+
+    Hello [name],
+
+    Your article "[article title]" mentions [term, e.g. GSM]. In case it
+    is useful, we have published a free glossary of 56 towel terms, each
+    explained in two or three plain sentences, with a direct link for
+    every term:
+
+    https://www.kiranglobal-exports.com/resources/towel-glossary/#[term-id]
+
+    You are welcome to link to it if it helps your readers. No reply
+    needed if not.
+
+    Kind regards,
+    Rajneesh Sharma
+    Export Head, Kiran Global Exports
+
 ## Part 5: Tracker
 
 | # | Where | Date | Sent / created | Reply | Link live? |
