@@ -86,6 +86,8 @@ const STATIC_ROUTES = [
   { path: '/tools/towel-container-calculator', priority: '0.7' },
   // A free quotation comparison tool (src/pages/QuoteComparison.jsx).
   { path: '/tools/towel-quotation-comparison', priority: '0.7' },
+  // A glossary of towel terms (src/pages/TowelGlossary.jsx).
+  { path: '/resources/towel-glossary', priority: '0.7' },
   { path: '/contact', priority: '0.9' },
   // Standalone static microsite page (not a React route) — see
   // frontend/public/oshibori/index.html and the matching copy step in
@@ -303,6 +305,11 @@ function buildLlmsTxt() {
       'Towel quotation comparison tool',
       '/tools/towel-quotation-comparison',
       'Puts two towel quotations on one basis: weight of one towel, price per piece whether quoted per piece, dozen or kilogram, and FOB against CIF.'
+    ),
+    item(
+      'Towel glossary',
+      '/resources/towel-glossary',
+      'Plain-English definitions of the terms on towel quotations, spec sheets and shipping documents: GSM, terry, pile, ring-spun, lab dip, AQL, FOB and more.'
     ),
     '',
     '## Sourcing guides by destination',

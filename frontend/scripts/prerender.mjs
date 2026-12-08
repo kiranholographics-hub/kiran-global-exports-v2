@@ -76,6 +76,7 @@ const STATIC_ROUTES = [
   '/updates',
   '/tools/towel-container-calculator',
   '/tools/towel-quotation-comparison',
+  '/resources/towel-glossary',
   '/privacy-policy',
   '/terms-and-conditions',
   // Search-led landing pages under /export/* and /solutions/*. Unlike the

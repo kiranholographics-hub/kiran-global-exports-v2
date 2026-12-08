@@ -190,6 +190,15 @@ export default function ExportPage() {
                   </span>
                 </Link>
               </li>
+              <li>
+                <Link to="/resources/towel-glossary" className={styles.guideCard}>
+                  <span className={styles.guideLabel}>Towel glossary</span>
+                  <span className={styles.guideBlurb}>
+                    GSM, pile, ring-spun, lab dip, AQL, FOB and the other terms on a towel quotation,
+                    each in plain English.
+                  </span>
+                </Link>
+              </li>
             </ul>
           </ScrollReveal>
 

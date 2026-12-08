@@ -3,6 +3,24 @@
 One entry per session: what changed, and what is still pending. Newest
 first. The routine itself is in SEO-ROUTINE.md.
 
+## 2026-12-08 (backlinks: a page worth linking to)
+
+### Done (code; live after the next deploy)
+- New page `/resources/towel-glossary` (`src/pages/TowelGlossary.jsx`,
+  data in `src/data/towelGlossary.js`): 56 towel terms in plain English,
+  A to Z, each with its own anchor (`#gsm`, `#lab-dip` ...) and, where we
+  have one, a link to the guide that explains it ("More on GSM"). The
+  page invites teachers, students and writers to link to any term. It is
+  the asset to offer in outreach: textile education sites and buyer
+  guides link to definitions more readily than to a company page.
+- Wired like the two tools: route, deployRoutes, prerender list, sitemap,
+  llms.txt, a card on /export, and six live checks in verify-live.
+- Definitions are general industry facts, checked against our own guides
+  (par level, defect classes, dyeing); no claims about our products or
+  certifications. All 41 guide links open real pages on the live site.
+- Rendered locally at 1280 and 390 px: 56 terms, one H1, no overflow, no
+  script errors, description 155 characters.
+
 ## 2026-11-22 (backlinks, batch 2)
 
 ### Found

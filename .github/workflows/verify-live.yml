@@ -804,6 +804,20 @@ jobs:
           has /llms.txt \
             "llms.txt names the comparison tool" "/tools/towel-quotation-comparison"
 
+          echo "── The towel glossary ──"
+          has /resources/towel-glossary/ \
+            "glossary page is rendered" "Towel glossary."
+          has /resources/towel-glossary/ \
+            "glossary gives each term its own anchor" 'id="gsm"'
+          has /resources/towel-glossary/ \
+            "glossary links a term to its guide" "/updates/hotel-towel-gsm-guide"
+          has /export/ \
+            "/export links to the glossary" "/resources/towel-glossary"
+          has /sitemap.xml \
+            "sitemap lists the glossary" "/resources/towel-glossary/"
+          has /llms.txt \
+            "llms.txt names the glossary" "/resources/towel-glossary"
+
           echo "── The API serves posts per country page ──"
           has /usa/ "USA market page shows its latest updates" "News for buyers in"
           has /usa/ "USA market page links the posts" 'href="/updates/'

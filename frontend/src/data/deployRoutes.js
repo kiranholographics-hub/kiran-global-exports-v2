@@ -71,6 +71,8 @@ export const TOP_LEVEL_ROUTES = [
   '/tools/towel-container-calculator',
   // The quotation comparison tool, src/pages/QuoteComparison.jsx.
   '/tools/towel-quotation-comparison',
+  // The towel glossary, src/pages/TowelGlossary.jsx.
+  '/resources/towel-glossary',
   '/privacy-policy',
   '/terms-and-conditions',
 ];

@@ -47,6 +47,7 @@ const HqTeam = lazy(() => import('@/pages/HqTeam'));
 const HqPassword = lazy(() => import('@/pages/HqPassword'));
 const TowelCalculator = lazy(() => import('@/pages/TowelCalculator'));
 const QuoteComparison = lazy(() => import('@/pages/QuoteComparison'));
+const TowelGlossary = lazy(() => import('@/pages/TowelGlossary'));
 const HqCertifications = lazy(() => import('@/pages/HqCertifications'));
 const NotFound = lazy(() => import('@/pages/NotFound'));
 
@@ -198,6 +199,7 @@ export default function App() {
               <Route path="/export" element={<Export />} />
               <Route path="/tools/towel-container-calculator" element={<TowelCalculator />} />
               <Route path="/tools/towel-quotation-comparison" element={<QuoteComparison />} />
+              <Route path="/resources/towel-glossary" element={<TowelGlossary />} />
               <Route path="/export/:slug" element={<SeoLandingPage section="export" />} />
               <Route path="/solutions/:slug" element={<SeoLandingPage section="solutions" />} />
               <Route path="/custom" element={<Custom />} />
