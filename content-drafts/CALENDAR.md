@@ -132,6 +132,12 @@ site duplicating its own content on the same topic.
 
 None at the moment.
 
+## Maintenance log
+
+- 2026-12-02: sample and pre-shipment sample guides linked from four more
+  landing pages; library audit clean (40 drafts, titles/excerpts/landing
+  pages all match). Live check: 387 ok, all passed.
+
 ## Queued
 
 9. Bath towel vs bath sheet vs beach towel — the sizing conventions
