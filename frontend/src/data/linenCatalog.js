@@ -26,7 +26,8 @@ export const linenProducts = [
     subcategory: 'bed',
     shortDescription: 'Soft, breathable 100% cotton bedsheets for a restful night\u2019s sleep.',
     description:
-      'A 100% cotton bedsheet set crafted from high-quality cotton for a soft, luxurious feel — developed for hospitality bedding programmes and retail home ranges that need consistent quality across repeat orders.',
+      'A bedsheet is specified by weave, thread count, size and finish. Percale is a one-over-one plain weave that feels crisp and cool and stands up well to hotel laundering; sateen floats more yarn on the surface, so it feels smoother and has a soft sheen, but it snags and pills more easily with heavy use. Thread count is the number of threads in a square inch, and very high counts are often reached with multi-ply yarn, so ask for the yarn count and ply as well as the number. For fitted sheets, give the mattress depth as well as its length and width, and allow for shrinkage in the first washes. White remains the hotel default because it can be bleached; a colour needs a lab dip approved before dyeing.',
+    bestFor: 'Hotels and serviced apartments, home-textile retailers, and private-label bedding brands.',
     material: '100% cotton',
     gsm: 'Confirmed on quotation',
     size: 'Single, double, queen, king (custom sizes available)',
@@ -46,7 +47,8 @@ export const linenProducts = [
     subcategory: 'bed',
     shortDescription: 'Soft, breathable 100% cotton pillow covers for hospitality and retail.',
     description:
-      'Soft, breathable 100% cotton pillow covers developed to match our bedsheet ranges — consistent hand-feel and colour matching across large hospitality and retail orders.',
+      'Pillow covers are ordered alongside the sheets they must match, so specify them in the same weave, yarn and colour standard as the bedsheet and approve them on the same lab dip. The closure is the main choice: an envelope closure has no buttons or zips to break in a commercial laundry and is the usual hotel choice, while button and zip closures hold the pillow more neatly and suit retail ranges. Give the size of the pillow you use rather than only a name such as standard or king, because pillow sizes differ between markets, and allow a little room so the cover still goes on easily after it has shrunk in the wash.',
+    bestFor: 'Hotels and hospitality linen suppliers matching an existing sheet programme, and retail bedding ranges sold as sets.',
     material: '100% cotton',
     gsm: 'Confirmed on quotation',
     size: 'Standard, king (custom sizes available)',
@@ -68,7 +70,8 @@ export const linenProducts = [
     subcategory: 'table-dining',
     shortDescription: 'Woven table runner and napkin set for hotel and restaurant dining.',
     description:
-      'A jacquard-woven table runner and napkin set developed for hotel and restaurant dining programmes — consistent weave and colour across bulk hospitality orders.',
+      'On a jacquard runner the pattern is woven into the cloth on a jacquard loom, so it does not fade or wash out the way a print can, and a logo or a property\'s own motif can be woven in. The trade-off is set-up: a new jacquard design has to be prepared for the loom, which makes it better suited to a pattern you intend to keep across seasons than to a one-off design. Work out the runner length from the table, usually the table length plus a drop at each end, and decide whether the napkins should repeat the pattern or pick out one of its colours. Cotton-polyester blends hold colour and shape well under frequent laundering; pure cotton gives a softer, more natural hand.',
+    bestFor: 'Hotel restaurants and banquet operators, restaurant groups, and retail tableware ranges that want a woven signature pattern.',
     material: 'Cotton / cotton-poly blend jacquard',
     gsm: 'Buyer specified',
     size: 'Runner 33×180 cm, napkin 45×45 cm',
@@ -88,7 +91,8 @@ export const linenProducts = [
     subcategory: 'table-dining',
     shortDescription: 'Plain-weave cotton tablecloth for dining and event use.',
     description:
-      'A dependable plain-weave cotton tablecloth developed for restaurant, banquet and dining retail programmes needing consistent size and finish at scale.',
+      'A tablecloth is sized from the table: measure the table and add the drop you want on each side. Around 20 to 30 cm suits everyday dining, while banquet and formal settings often use a longer drop, sometimes to the floor, and a round table needs its diameter plus twice the drop. For restaurants and banquets, plain-weave cotton in white or ivory launders well and can be bleached. The hem matters more than buyers expect: a wider, double-stitched hem hangs more evenly and lasts longer under constant washing and ironing. Give the finished size you need after washing, because cotton tablecloths shrink in their first launders.',
+    bestFor: 'Restaurants, hotel banquet and events teams, caterers, and retail table-linen ranges.',
     material: '100% cotton plain weave',
     gsm: 'Buyer specified',
     size: 'Standard rectangular and round sizes; custom on request',
@@ -108,7 +112,8 @@ export const linenProducts = [
     subcategory: 'table-dining',
     shortDescription: 'Plain-weave cotton napkin set to match our tablecloth range.',
     description:
-      'A plain-weave cotton table napkin set developed to pair with our tablecloths — consistent weight and colour across bulk restaurant, banquet and dining retail orders.',
+      'Napkins are usually ordered with the tablecloths they sit on, so they should share the same weave, colour and hem standard. A 45 × 45 cm napkin is a common dinner size; larger napkins drape better on the lap and allow more elaborate folds, and smaller ones suit cocktail and casual service. Plain-weave cotton absorbs well and takes starch for crisp folds, which is why it remains the restaurant standard. For branded service, a woven or embroidered corner logo lasts longer in commercial laundering than a print. Plan on more napkins than covers: they are lost, stained and replaced faster than tablecloths.',
+    bestFor: 'Restaurants, hotels, banquet halls and caterers, and retail tableware brands selling napkins in sets.',
     material: '100% cotton plain weave',
     gsm: 'Confirmed on quotation',
     size: '45×45 cm (custom sizes available)',
@@ -130,7 +135,8 @@ export const linenProducts = [
     subcategory: 'kitchen-linen',
     shortDescription: 'Cotton kitchen apron for hospitality and retail kitchen wear.',
     description:
-      'A cotton kitchen apron developed for hospitality kitchen staff and retail kitchenware ranges — consistent construction and sizing across bulk orders.',
+      'The first decision is the style: a bib apron covers the chest and suits cooks and kitchen staff, and a waist apron suits front-of-house and service staff. After that, specify the length, the strap arrangement (a fixed neck strap, an adjustable buckle, or a cross-back that takes the weight off the neck) and the number and position of the pockets. Cotton is comfortable and absorbent, and a heavier cloth such as twill or canvas holds up better to commercial laundering than a light one. For staff uniforms an embroidered logo is the most durable branding, and two or three lengths fit a team better than one size for everyone.',
+    bestFor: 'Hotel and restaurant kitchens, café and catering staff uniforms, and retail kitchenware ranges.',
     material: '100% cotton',
     gsm: 'Confirmed on quotation',
     size: 'One size (custom sizing available)',
@@ -150,7 +156,8 @@ export const linenProducts = [
     subcategory: 'kitchen-linen',
     shortDescription: 'Insulated cotton potholder set for hospitality and retail kitchens.',
     description:
-      'An insulated cotton potholder set developed for commercial and retail kitchen use — consistent padding and construction across bulk orders.',
+      'A potholder protects the hand through its insulating layer, so the questions that matter are about the inside: what the wadding is, how thick it is, and how it is quilted so that it does not shift and leave thin spots after washing. The outer cotton gives grip and comfort, and a reinforced hanging loop decides whether the potholder survives a busy kitchen hook. In retail, potholders usually sell in sets matched to oven gloves and kitchen towels, so specify them together on one colour standard. If your market expects heat-protection testing for kitchen textiles, name the standard at the quotation stage so the sample can be checked against it.',
+    bestFor: 'Retail kitchenware and home brands building matched kitchen sets, and hospitality kitchens.',
     material: '100% cotton with insulated wadding',
     gsm: 'Confirmed on quotation',
     size: '18×18 cm (custom sizes available)',
@@ -170,7 +177,8 @@ export const linenProducts = [
     subcategory: 'kitchen-linen',
     shortDescription: 'Insulated cotton oven gloves for hospitality and retail kitchens.',
     description:
-      'Insulated cotton oven gloves developed for commercial kitchen safety and retail kitchenware ranges — consistent insulation and construction across bulk orders.',
+      'Oven gloves differ from potholders in coverage: a single mitt protects the hand and wrist, while a double oven glove joins two pockets with a long insulated panel for lifting trays with both hands. As with any heat-protective textile, the insulation inside matters more than the outer cloth, so specify the filling, its thickness and the quilting pattern, and check the sample after washing to make sure the filling has not moved. Cuff length is worth specifying for commercial ovens, where a longer cuff protects the forearm. If your market expects a heat-protection standard, name it at the quotation stage so the sample can be checked against it.',
+    bestFor: 'Commercial and hotel kitchens, and retail kitchen ranges sold alongside potholders and towels.',
     material: '100% cotton with insulated wadding',
     gsm: 'Confirmed on quotation',
     size: 'Standard (custom sizing available)',
@@ -192,7 +200,8 @@ export const linenProducts = [
     subcategory: 'home-textile',
     shortDescription: 'Cotton cushion cover set for home and lifestyle retail.',
     description:
-      'A cotton cushion cover set developed for home and lifestyle retail ranges — consistent colour and construction quality suited to repeat retail ordering.',
+      'A cushion cover is specified by its finished size, its closure and its face fabric. Covers are often filled with an insert a little larger than the cover for a fuller look, so give the size of the cover itself. A zip closure keeps the cover neat and makes it easy to remove for washing; an envelope back has no hardware and costs less to make. Prints, embroidery and woven textures each change the cost and the set-up for every design, so settle the range of designs and colours before asking for a quote. In retail, sets of two or four in coordinated colours are usually easier to sell than single covers.',
+    bestFor: 'Home and lifestyle retailers, e-commerce home brands, and hotels refreshing lounge and room soft furnishings.',
     material: '100% cotton',
     gsm: 'Buyer specified',
     size: '40×40 cm, 45×45 cm, 50×50 cm',
@@ -212,7 +221,8 @@ export const linenProducts = [
     subcategory: 'home-textile',
     shortDescription: 'Soft woven cotton throw for home and lifestyle retail ranges.',
     description:
-      'A soft, woven cotton throw blanket developed for home and lifestyle retail collections — designed to sit comfortably within warm, neutral interior ranges.',
+      'A throw is bought as much for how it looks on a sofa or bed as for warmth, so the weave and texture lead the specification: a waffle or herringbone weave, a woven stripe or check, or a plain weave in a textured yarn. Decide the edge early, because fringes, tassels and hemmed edges look different and wash differently. A throw is usually sized to drape over a sofa or across the foot of a bed rather than to cover it. Cotton throws are lighter than wool and machine washable, which suits warm climates and hotel use, and a cotton blend can add softness or reduce cost. Ask to see the sample after one wash, as woven throws can soften and shrink noticeably.',
+    bestFor: 'Home and lifestyle retail collections, boutique hotels and holiday rentals, and gifting ranges.',
     material: 'Cotton / cotton-blend weave',
     gsm: 'Buyer specified',
     size: '130×170 cm (custom sizes available)',
@@ -232,7 +242,8 @@ export const linenProducts = [
     subcategory: 'home-textile',
     shortDescription: 'Woven cotton curtains for home and hospitality interiors.',
     description:
-      'Woven cotton curtains developed for home and hospitality interior ranges — consistent weight, drape and colour across bulk retail and project orders.',
+      'Curtains are measured from the rod or track to where the curtain should end, and the width is usually made one and a half to two and a half times the window width so that the fabric gathers. The heading decides how the curtain hangs: a rod pocket is simple and economical, eyelets give even, deep folds, and pleated headings suit formal rooms. Decide whether the curtain is lined: a lining protects the face fabric from sunlight and helps it hang, and a blackout lining is usual in hotel bedrooms. Hotels in many countries must use curtains that meet a flame-retardancy standard, so name the standard that applies at the quotation stage and it can be built into the specification.',
+    bestFor: 'Hotel and serviced-apartment fit-outs, interior designers and contract furnishers, and home retail ranges.',
     material: 'Cotton / cotton-blend weave',
     gsm: 'Confirmed on quotation',
     size: 'Standard panel sizes; custom lengths available',
@@ -252,7 +263,8 @@ export const linenProducts = [
     subcategory: 'home-textile',
     shortDescription: 'Cotton chair sit pads for home and hospitality seating.',
     description:
-      'Cotton sit pads developed for dining and lounge seating in home and hospitality ranges — consistent padding and construction across bulk orders.',
+      'A sit pad has to stay in place and keep its shape, so the specification starts with the fastening and the filling. Ties suit chairs with open backs or spindles; elastic straps or a non-slip backing suit chairs where ties cannot be fastened. The filling decides comfort and how the pad survives washing: quilting holds it in place, and a removable cover can be washed on its own. Measure the seat itself and note any rounded corners or shaped back. For hospitality seating, a darker or patterned colourway hides marks better than pale plain cotton.',
+    bestFor: 'Cafés and restaurants, dining and outdoor seating ranges, and home retail brands.',
     material: '100% cotton with wadding fill',
     gsm: 'Confirmed on quotation',
     size: '40×40 cm (custom sizes available)',
@@ -272,7 +284,8 @@ export const linenProducts = [
     subcategory: 'home-textile',
     shortDescription: 'Oversized cotton floor cushions for home and lifestyle retail.',
     description:
-      'Oversized cotton floor cushions developed for home and lifestyle retail ranges — consistent fill and construction quality suited to repeat retail ordering.',
+      'Floor cushions are larger and firmer than sofa cushions, so the filling matters most: it has to hold its shape under body weight rather than flatten after a few weeks. A zip closure lets the cover come off for washing and the filling be topped up, and reinforced seams and corners take the strain of daily use. A heavier cotton such as canvas or a woven texture wears better on the floor than a light fabric. Decide the shape and depth, square or round, flat or deep, along with the size, because both change the look and the amount of filling needed.',
+    bestFor: 'Home and lifestyle retailers, and hotels, cafés and lounges with informal seating.',
     material: '100% cotton',
     gsm: 'Confirmed on quotation',
     size: '60×60 cm, 70×70 cm (custom sizes available)',
@@ -294,7 +307,8 @@ export const linenProducts = [
     subcategory: 'custom-private-label',
     shortDescription: 'Fully custom linen programme developed under your own brand.',
     description:
-      'A made-to-specification linen programme — spanning any category above — developed entirely under your own brand: construction, sizing, colour, labelling and packaging built around your requirement.',
+      'A private-label programme starts from your brief rather than our catalogue: you decide the products, the specification, the colours and how the goods are labelled and packed, and samples are developed to it. Most programmes begin with a few core items, for example a bedsheet set, table linen and kitchen towels in one colour story, and add products once the first order has sold through. Each product is approved as a physical sample, colour is fixed by lab dip, and the approved samples and specification are kept on file so that reorders match. Packaging is part of the specification: woven labels, swing tags, inserts, barcodes and cartons should be briefed before sampling, not after.',
+    bestFor: 'Retailers and e-commerce brands launching their own linen line, hotel groups standardising linen across properties, and distributors.',
     material: 'Specified per project',
     gsm: 'Specified per project',
     size: 'Fully custom',
@@ -314,7 +328,8 @@ export const linenProducts = [
     subcategory: 'custom-private-label',
     shortDescription: 'Woven or embroidered logo development across any linen line.',
     description:
-      'Logo and branding development — woven jacquard or embroidered — applied across any linen category, developed and sampled before full production commitment.',
+      'There are three common ways to put a logo on linen. Woven jacquard builds the logo into the cloth on the loom, so it cannot fade or peel; it suits a design you will keep and needs set-up on the loom. Embroidery stitches the logo onto finished items, works across products and quantities, and is the usual choice for napkins, aprons and pillow covers. Printing allows full colour and fine detail but is the least durable under commercial laundering. Send the logo as a vector file with its colours, and the size and position you want on each item, and approve a sample of each method before production.',
+    bestFor: 'Hotels, restaurants and clubs branding their linen, and retail brands adding a signature to a linen range.',
     material: 'Specified per project',
     gsm: 'Specified per project',
     size: 'Fully custom',

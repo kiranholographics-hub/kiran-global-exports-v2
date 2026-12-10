@@ -3,6 +3,26 @@
 One entry per session: what changed, and what is still pending. Newest
 first. The routine itself is in SEO-ROUTINE.md.
 
+## 2026-12-10 (unique content: linen product pages)
+
+### Done (catalogue file; live after seed + deploy)
+- `frontend/src/data/linenCatalog.js`: all 15 linen products get a new
+  product-specific description (95–130 words, was about 30) and a "Best
+  for" line. The copy is buying guidance for that product (weave and
+  thread count for sheets, drop length for tablecloths, closures for
+  pillow and cushion covers, headings and lining for curtains, logo
+  methods, and so on). No new sizes, GSM, prices or certifications; heat
+  protection and flame retardancy are left to the buyer to name.
+- Live database and file match on every other field, so the seed only
+  changes description and bestFor.
+- Rendered locally with the live API data before and after: average
+  overlap between linen pages 53% -> 31%, highest pair 72% -> 45%;
+  bedsheets page 186 -> 302 words.
+
+### To go live
+- Atlas Network Access open, then "Seed the catalogue" (dry run, then
+  real), then deploy, then "Verify the live site".
+
 ## 2026-12-08 (backlinks: a page worth linking to)
 
 ### Done (code; live after the next deploy)
