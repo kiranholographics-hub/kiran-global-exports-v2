@@ -135,6 +135,7 @@ const PAGES = {
     intro: [
       'Canadian importers buying cotton towels from India usually have two problems that have nothing to do with the towel itself: bilingual labelling and repeat-order consistency. We handle both as part of the order. English and French fibre-content and care labelling is prepared with the shipment, and colour is approved by lab dip before bulk dyeing so a reorder matches what is already on your shelves or in your linen room.',
       'The towels themselves — terry bath towels, hotel and border ranges, bathrobes and bath mats — are woven at our manufacturing partner V P Mundada in Solapur and quoted FOB direct from the mill. You are not buying through a trading chain, so the specification you approve on the sample is the specification the looms are set to.',
+      'One Canadian labelling detail catches out first-time importers: the dealer identity. Under the Textile Labelling and Advertising Regulations, towels carry a permanent label showing the generic fibre names and percentages in English and French, and the dealer is identified either by name and postal address or by a CA identification number, the letters CA followed by five digits. Only Canadian dealers can hold a CA number, so if you have one, send it and it goes on the label in place of an address.',
     ],
     buyers: [
       'Importers and distributors supplying Canadian retail and hospitality',
@@ -150,6 +151,10 @@ const PAGES = {
       {
         q: 'Can labels be supplied in both English and French?',
         a: 'Yes — bilingual English/French fibre-content and care labelling is prepared as part of the order, and your own brand artwork can be applied to the same specification.',
+      },
+      {
+        q: 'What is a CA number, and does it go on our towels?',
+        a: 'A CA identification number is issued by Canada’s Competition Bureau to Canadian manufacturers, importers and sellers of textile products: the letters CA and five digits. It can replace your name and postal address on the permanent label. Send us your number, or your name and address, and it is printed on the label next to the bilingual fibre content.',
       },
       MOQ_FAQ,
       MATCH_FAQ,
@@ -169,6 +174,7 @@ const PAGES = {
     intro: [
       'Since the India-Australia Economic Cooperation and Trade Agreement took effect in December 2022, the large majority of Indian textile exports enter Australia duty-free — which is what has made buying cotton towels direct from an Indian mill worth doing rather than routing through a third country. We quote FOB from our manufacturing partner V P Mundada in Solapur and confirm the applicable tariff line for your specific product before you commit.',
       'Australian demand skews towards pool and beach ranges alongside the usual bath programmes, and both are built the same way here: GSM, size, colour and border set to your specification, a physical sample approved before bulk, and lab-dip colour approval so a repeat order matches. Bath towels, bath sheets, bathrobes and bath mats can all be produced to a matched specification for the same property or the same retail line.',
+      'Care labelling is the Australian requirement buyers ask about most. The Consumer Goods (Care Labelling) Information Standard 2023 is a mandatory standard covering clothing and household textiles, and it allows care instructions in English, in the internationally recognised care symbols, or both. The care label is printed to that standard and to your artwork, and checked on the sample before bulk. The duty benefit under the trade agreement depends on origin, so the certificate of origin is prepared with each shipment.',
     ],
     buyers: [
       'Importers and wholesalers supplying Australian retail',
@@ -184,6 +190,10 @@ const PAGES = {
       {
         q: 'Do Indian towels attract import duty in Australia?',
         a: 'For most categories, no — since the India-Australia Economic Cooperation and Trade Agreement took effect in December 2022, the large majority of India’s textile exports enter Australia duty-free. We will confirm the applicable tariff line for your specific product before you order.',
+      },
+      {
+        q: 'Is a care label required on towels sold in Australia?',
+        a: 'Household textiles fall under Australia’s mandatory care labelling standard, the Consumer Goods (Care Labelling) Information Standard 2023. Care instructions can be given in English, with the international care symbols, or both. We prepare the label to the standard and your artwork, and you approve it on the sample.',
       },
       MOQ_FAQ,
       MATCH_FAQ,
@@ -369,6 +379,7 @@ const PAGES = {
     intro: [
       'Since leaving the EU the UK sets its own import and labelling rules, which is the part most buyers want settled before anything else. Fibre-content and care labelling is prepared for the UK market as part of the order, and the certificate of origin, commercial invoice and packing list your customs broker asks for are prepared with every shipment rather than chased afterwards.',
       'The towels themselves are made to your brief — GSM, size, colour, border, weave and packaging — at our manufacturing partner V P Mundada in Solapur, weaving since 1972. Nothing goes to bulk until you have approved a physical sample, and colour is fixed by lab dip before bulk dyeing, so the container after this one matches this one.',
+      'Duty changed in 2026. The India–UK Comprehensive Economic and Trade Agreement entered into force on 15 July 2026, and cotton towels and other textile made-ups that meet its rules of origin can now enter the UK at zero duty. The preference has to be claimed: your customs broker needs the commodity code, the origin evidence the agreement asks for and invoices that agree with it, so the origin paperwork is prepared with the shipment. On the label, the Textile Products (Labelling and Fibre Composition) Regulations 2012 require the fibre composition to be shown in English, and the business placing the goods on the UK market is responsible for it, so it is printed to your artwork and checked on the sample.',
     ],
     buyers: [
       'Importers and wholesale distributors supplying UK retail',
@@ -384,6 +395,10 @@ const PAGES = {
       {
         q: 'Does the labelling meet UK requirements?',
         a: 'Fibre content, care instructions and country of origin are prepared for the UK market as part of the order, and your own brand artwork can be applied to the same specification. Tell us what your retailer or buyer requires and we will confirm it before production.',
+      },
+      {
+        q: 'Do towels from India still pay import duty in the UK?',
+        a: 'Not when the preference is claimed. Since the India–UK Comprehensive Economic and Trade Agreement entered into force on 15 July 2026, cotton towels that meet its rules of origin can be imported at zero duty. Your broker confirms the commodity code and claims the preference; we supply the origin documentation with the shipment.',
       },
       MOQ_FAQ,
       MATCH_FAQ,

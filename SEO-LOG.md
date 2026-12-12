@@ -3,6 +3,31 @@
 One entry per session: what changed, and what is still pending. Newest
 first. The routine itself is in SEO-ROUTINE.md.
 
+## 2026-12-12 (country pages: UK, Australia, Canada)
+
+### Done (code; live after the next deploy)
+- One new paragraph and one new FAQ on each page, every fact checked
+  against an official or primary source:
+  - UK: India–UK CETA in force 15 July 2026 (PIB release); towels meeting
+    its rules of origin enter at zero duty when the preference is
+    claimed. Fibre composition must be labelled in English (Textile
+    Products (Labelling and Fibre Composition) Regulations 2012).
+  - Australia: Consumer Goods (Care Labelling) Information Standard 2023
+    is mandatory for clothing and household textiles; English, symbols
+    or both.
+  - Canada: permanent bilingual fibre label; dealer shown by name and
+    address or a CA identification number (CA + five digits, Canadian
+    dealers only) (Competition Bureau; Textile Labelling and Advertising
+    Regulations).
+- None of the three pages has a translation, so no translation to change.
+- Local render vs live: share of the page's text found on no other
+  country page: UK 24% -> 37%, Australia 33% -> 43%, Canada 31% -> 43%.
+
+### Next
+- Same treatment for the next English-only pages: New Zealand, South
+  Africa, Netherlands, France, Italy, Sweden, Norway, Denmark, Poland,
+  Israel.
+
 ## 2026-12-10 (unique content: linen product pages)
 
 ### Done (catalogue file; live after seed + deploy)
