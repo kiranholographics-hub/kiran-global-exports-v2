@@ -578,6 +578,10 @@ jobs:
           has /updates/hs-code-for-towels-what-the-code-covers-and-how-to-confirm-it/ \
             "the HS code guide has a real table" "<table"
           has /updates/hs-code-for-towels-what-the-code-covers-and-how-to-confirm-it/ \
+            "the HS code guide leads with the search phrase" "Towel HS code: 6302.60 for cotton terry towels"
+          has /updates/hs-code-for-towels-what-the-code-covers-and-how-to-confirm-it/ \
+            "the HS code guide has the quick-answer section" "Quick answer"
+          has /updates/hs-code-for-towels-what-the-code-covers-and-how-to-confirm-it/ \
             "the HS code guide links to the India sourcing page" "/solutions/cotton-towel-manufacturer-india"
           lacks /updates/hs-code-for-towels-what-the-code-covers-and-how-to-confirm-it/ \
             "the HS code guide shows no raw markers" "|---|"

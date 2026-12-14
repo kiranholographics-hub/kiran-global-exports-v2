@@ -1,13 +1,22 @@
 ---
-title: HS code for towels — what the code covers and how to confirm it before you ship
+title: Towel HS code: 6302.60 for cotton terry towels
 slug: hs-code-for-towels-what-the-code-covers-and-how-to-confirm-it
-excerpt: Which HS code cotton terry towels fall under, what the six digits fix and the country digits don't, and how to confirm the code before the goods ship.
+excerpt: The HS code for cotton terry towels is 6302.60. What the six digits fix, what each country adds after them, and how to confirm the code before you ship.
 published: true
 ---
 
 Cotton terry towels are classified under subheading 6302.60 of the Harmonized System, within heading 6302: toilet linen and kitchen linen of terry towelling or similar terry fabrics, of cotton. Those six digits are the same in every country that uses the system. What is not the same is everything after them, and the duty that follows from the full code. This guide explains what the six digits settle, what a product has to be for the code to apply, and how an importer confirms the code with the customs authority that will actually use it.
 
 It is general guidance, not a classification ruling. Your customs broker, or the customs authority in your country, makes the final decision for your shipment.
+
+## Quick answer
+
+| Towel | Six-digit HS subheading |
+|---|---|
+| Cotton terry towels: bath, hand, face and kitchen towels with looped pile | 6302.60 |
+| Cotton towels that are not terry, such as flat-woven or waffle towels | 6302.91, other toilet and kitchen linen of cotton |
+
+Both sit in heading 6302. These are the World Customs Organization's six-digit subheadings. Your national tariff adds digits, and for some terry towels the national line can differ between lookup sites, so confirm it as described below.
 
 ## What the six digits fix and what they leave open
 

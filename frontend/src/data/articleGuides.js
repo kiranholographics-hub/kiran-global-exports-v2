@@ -391,7 +391,7 @@ const ARTICLE_GUIDES = [
   },
   {
     slug: 'hs-code-for-towels-what-the-code-covers-and-how-to-confirm-it',
-    title: 'HS code for towels — what the code covers and how to confirm it before you ship',
+    title: 'Towel HS code: 6302.60 for cotton terry towels',
     pages: [
       'solutions/cotton-towel-manufacturer-india',
       'export/usa-cotton-towel-supplier',
