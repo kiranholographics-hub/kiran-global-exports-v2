@@ -3,6 +3,32 @@
 One entry per session: what changed, and what is still pending. Newest
 first. The routine itself is in SEO-ROUTINE.md.
 
+## 2026-12-14 (country pages: New Zealand, South Africa, Netherlands, France)
+
+### Done (code; live after the next deploy)
+- One new paragraph and one new FAQ on each, facts checked against
+  official or primary sources:
+  - New Zealand: Consumer Information Standards (Care Labelling)
+    Regulations 2000 and (Fibre Content Labelling) Regulations 2000,
+    enforced by the Commerce Commission.
+  - South Africa: Consumer Protection Act s24(5) and its labelling
+    regulation: imported textiles need a permanent label with country of
+    origin, fibre content and care; SARS can detain non-compliant goods.
+  - Netherlands: fibre composition in each member state's language
+    (Regulation (EU) 1007/2011); GPSR since 13 Dec 2024: EU-established
+    responsible operator, name and postal/electronic address on product,
+    packaging or accompanying document.
+  - France: household linen under the French textile EPR scheme
+    (Refashion): producer registration, Triman logo with Info-tri; GPSR
+    operator details.
+- None of the four has a translation.
+- Share of each page's text found on no other country page (local vs
+  live): NZ 26% -> 39%, South Africa 30% -> 41%, Netherlands 27% -> 40%,
+  France 25% -> 39%.
+
+### Next
+- Italy, Sweden, Norway, Denmark, Poland, Israel.
+
 ## 2026-12-12 (country pages: UK, Australia, Canada)
 
 ### Done (code; live after the next deploy)

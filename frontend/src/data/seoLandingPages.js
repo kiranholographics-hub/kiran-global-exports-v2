@@ -213,6 +213,7 @@ const PAGES = {
     intro: [
       'South African importers and hotel groups buying cotton towels from India are usually weighing an Indian mill against a domestic or Chinese supplier on landed cost and on whether the quality holds through a second and third order. Our answer to the second half is process rather than promise: a physical sample approved before bulk, lab-dip colour approval before bulk dyeing, and every batch checked against the approved sample.',
       'Towels are woven at our manufacturing partner V P Mundada in Solapur, weaving since 1972, and quoted FOB direct. Bath towels, hotel and border ranges, bathrobes and bath mats are built to your GSM, size, colour and border. Certificate of origin, commercial invoice, packing list and supporting compliance documents are prepared with each shipment so your clearing agent is not waiting on paperwork at Durban or Cape Town.',
+      'South Africa is strict about labels on imported textiles. Section 24(5) of the Consumer Protection Act and its labelling regulation require every imported textile to carry a permanently attached label showing the country of origin, the fibre content and care instructions, to the South African national standards. SARS can detain consignments that do not comply, so a missing or temporary label can hold up a whole container at the port. The permanent label, with the country of origin, fibre content and care instructions, is sewn in at the mill and approved on the sample.',
     ],
     buyers: [
       'Importers and wholesale distributors supplying South African retail',
@@ -228,6 +229,10 @@ const PAGES = {
       {
         q: 'What documentation is provided for customs clearance?',
         a: 'Certificate of origin, commercial invoice, packing list and the supporting compliance documentation your clearing agent asks for are prepared as a standard part of every shipment.',
+      },
+      {
+        q: 'What must the label on imported towels show in South Africa?',
+        a: 'Under the Consumer Protection Act, imported textiles must carry a permanently attached label stating the country of origin, the fibre content and care instructions. We sew in a permanent label with all three, to your artwork, and you approve it on the sample before bulk production.',
       },
       MOQ_FAQ,
       MATCH_FAQ,
@@ -450,6 +455,7 @@ const PAGES = {
     intro: [
       'A lot of what lands at Rotterdam does not stay in the Netherlands. Dutch buyers are often distributors serving customers across the EU, which makes consistency the specification: a range that looks slightly different from one container to the next becomes a complaint from every customer at once. Colour is approved by lab dip before bulk dyeing and every batch is checked against the approved sample, so a single order can carry several specifications and still arrive matched — and so can the reorder.',
       'Goods are REACH and GPSR compliant, and fibre-content and care labelling is prepared in Dutch or in whichever EU languages your customers need. The towels are woven at our manufacturing partner V P Mundada in Solapur and quoted FOB direct from the mill.',
+      'Two EU rules shape the label and the paperwork. Under the Textile Regulation (EU) No 1007/2011, the fibre composition has to be given in the language of each member state where the towels are sold, so a Dutch distributor supplying Germany and France needs Dutch, German and French. And since 13 December 2024 the General Product Safety Regulation requires an economic operator established in the EU to be responsible for every consumer product, with its name and postal and electronic address on the product, its packaging or an accompanying document. For most Dutch importers that operator is the importer itself, so send us the details and they go on the label or packaging.',
     ],
     buyers: [
       'Importers and distributors supplying the Netherlands and the EU',
@@ -465,6 +471,10 @@ const PAGES = {
       {
         q: 'Can you supply labelling for several EU markets in one order?',
         a: 'Yes — fibre-content and care labelling can be prepared in the languages your customers require, and a single order can combine specifications for several markets. Tell us the destination markets and we will confirm the labelling before production.',
+      },
+      {
+        q: 'Whose name goes on the towels under the GPSR?',
+        a: 'The economic operator established in the EU that is responsible for the product, usually the importer. Its name or trade mark and its postal and electronic contact details must appear on the product, its packaging or a document that goes with it. Send us yours and it is printed on the label or packaging.',
       },
       MOQ_FAQ,
       MATCH_FAQ,
@@ -483,6 +493,7 @@ const PAGES = {
     intro: [
       'French hospitality buys towels the way it buys everything else for a room: to a specification that has to hold across every property in the group, for years. That is a manufacturing problem more than a sourcing one. Colour is approved by lab dip before bulk dyeing and every batch is checked against the sample you approved, so the towels that arrive for a second property match the ones already in service at the first.',
       'Fibre-content and care labelling is prepared in French, goods are REACH and GPSR compliant, and the certificate of origin, commercial invoice and packing list your clearing agent asks for are prepared with each shipment. Production is at our manufacturing partner V P Mundada in Solapur, weaving since 1972, quoted FOB direct from the mill.',
+      'Towels sold to households in France also fall under the French extended producer responsibility scheme for clothing, household linen and footwear, run by the eco-organisation Refashion. The business that places them on the French market registers with the scheme, and each product carries the Triman logo with its sorting information (Info-tri); a packaged product can need a second Triman for the packaging. As elsewhere in the EU, the General Product Safety Regulation requires the name and contact details of an EU-based responsible operator on the product or its packaging. Send us your Triman artwork and operator details and they are printed with the French labelling.',
     ],
     buyers: [
       'Hotel groups, resorts and hospitality linen suppliers',
@@ -498,6 +509,10 @@ const PAGES = {
       {
         q: 'Is labelling prepared in French?',
         a: 'Yes — fibre content, care instructions and country of origin are prepared in French as part of the order, and your own brand artwork is applied to the same specification.',
+      },
+      {
+        q: 'Do towels sold in France need the Triman logo?',
+        a: 'Towels sold to households fall under the French textile scheme run by Refashion, which requires the Triman logo and its sorting information on the product. The French importer or brand registers with the scheme and supplies the artwork; we print it with the French labelling and you approve it on the sample.',
       },
       MOQ_FAQ,
       MATCH_FAQ,
@@ -751,6 +766,7 @@ const PAGES = {
     intro: [
       'New Zealand orders are usually smaller than Australian ones and the freight leg is longer, which makes what goes into a container matter more than how often one ships. A single order can combine several specifications — bath, pool and beach, bathrobes, bath mats — so a season\'s range travels together instead of arriving in pieces across three shipments.',
       'Everything is built to your brief at our manufacturing partner V P Mundada in Solapur, with a physical sample approved before bulk and lab-dip colour approval before bulk dyeing, so next season\'s repeat matches this one. Certificate of origin, commercial invoice and packing list are prepared with each shipment.',
+      'Two New Zealand consumer information standards apply to textiles sold to consumers: the Consumer Information Standards (Care Labelling) Regulations 2000, which make care labels mandatory for many new textile goods including household fabrics, and the Consumer Information Standards (Fibre Content Labelling) Regulations 2000. The Commerce Commission enforces both, so the care and fibre-content labels are printed to them as part of the order and checked on the sample. New Zealand and Australian labelling share AS/NZS standards, so if your range is sold in both countries, tell us and the labels can be planned for both from the start.',
     ],
     buyers: [
       'Importers and wholesale distributors supplying NZ retail',
@@ -766,6 +782,10 @@ const PAGES = {
       {
         q: 'Can we combine several products in one shipment?',
         a: 'Yes — a single order can carry several specifications across bath, pool, beach, robes and mats. Because colour is lab-dip approved before bulk dyeing, the whole range still arrives consistent with what you approved.',
+      },
+      {
+        q: 'What labels do towels need in New Zealand?',
+        a: 'Towels and other household textiles sold to consumers generally need a care label under the Consumer Information Standards (Care Labelling) Regulations 2000 and fibre-content labelling under the Consumer Information Standards (Fibre Content Labelling) Regulations 2000. Both are printed to your artwork and approved on the sample.',
       },
       MOQ_FAQ,
       MATCH_FAQ,
