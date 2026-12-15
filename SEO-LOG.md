@@ -3,6 +3,33 @@
 One entry per session: what changed, and what is still pending. Newest
 first. The routine itself is in SEO-ROUTINE.md.
 
+## 2026-12-15 (country pages: Italy, Poland, Israel)
+
+### Done (code; live after the next deploy)
+- One new paragraph and one new FAQ each, on a rule specific to that
+  country (so the EU pages do not repeat each other):
+  - Italy: environmental labelling of packaging, Legislative Decree
+    116/2020, mandatory since 1 Jan 2023: material code (Decision
+    97/129/EC) on all packaging, disposal instructions in Italian on
+    consumer packaging.
+  - Poland: Act on the Polish Language: consumer information in Polish;
+    EU fibre composition in the language of sale.
+  - Israel: Consumer Protection (Marking of Goods) Order: origin,
+    manufacturer and Israeli importer, in Hebrew; for some products the
+    marking can be added after arrival, for others it must be done at
+    origin.
+- Unique text (local vs live): Italy 29% -> 43%, Poland 37% -> 47%,
+  Israel 31% -> 43%.
+
+### Still open: needs owner
+- OEKO-TEX STANDARD 100, MADE IN GREEN, GRS and BSCI are named in 12
+  places in seoLandingPages.js (Israel, Jaipur, the shared "How we
+  supply" block and others) but are not confirmed in OWNER_INPUTS.md.
+  Not changed piecemeal; waiting for Raj sir to confirm or say remove.
+
+### Next
+- Sweden, Norway, Denmark.
+
 ## 2026-12-14 (country pages: New Zealand, South Africa, Netherlands, France)
 
 ### Done (code; live after the next deploy)

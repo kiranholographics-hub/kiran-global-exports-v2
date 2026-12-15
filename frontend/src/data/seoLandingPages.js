@@ -351,6 +351,7 @@ const PAGES = {
     intro: [
       'Israel\'s hotel sector runs from business properties in Tel Aviv to resort hotels along the Red Sea in Eilat, and both buy on the same basis: a specification that holds up to repeated commercial laundering, not just a good first impression. Colour is approved by lab dip before bulk dyeing and every batch is checked against the sample you approved, so a reorder a year later still matches what is already in service.',
       'Towels are woven at our manufacturing partner V P Mundada in Solapur, under OEKO-TEX STANDARD 100, MADE IN GREEN and STeP, ISO 9001:2015, GRS and amfori BSCI certification, and quoted FOB direct — not through a trading chain. A physical sample is approved before anything goes to bulk production.',
+      'Israeli marking rules come from the Consumer Protection (Marking of Goods) Order. Imported goods are marked with the country of origin, the manufacturer and the Israeli importer, in Hebrew. For some product groups the Hebrew marking may be added after the goods arrive, while for others it must be on the goods before they leave the country of origin, so confirm with your importer which applies to your towels. Where it has to be done at origin, the Hebrew label text you supply is printed at the mill and approved on the sample, so the shipment does not wait for relabelling in Haifa or Ashdod.',
     ],
     buyers: [
       'Hotel groups and resort operators',
@@ -366,6 +367,10 @@ const PAGES = {
       {
         q: 'Can labels and packaging be printed in Hebrew?',
         a: 'Yes. Send the Hebrew label text and your packaging artwork and we print them on the woven labels and packaging, laid out right to left as supplied. You approve a proof, and the labelled sample, before bulk production.',
+      },
+      {
+        q: 'Who must be named on towels imported into Israel?',
+        a: 'Israel’s Marking of Goods Order requires imported goods to show the country of origin, the manufacturer and the Israeli importer, in Hebrew. Send us your importer details and Hebrew text, and they are printed on the label or packaging before shipment if your importer needs the marking done at origin.',
       },
       MOQ_FAQ,
       MATCH_FAQ,
@@ -565,6 +570,7 @@ const PAGES = {
     intro: [
       'Italian buyers tend to arrive with a design rather than a product code, which is the kind of brief this mill is set up for. Jacquard and dobby patterns are woven in, not printed, so the design holds through the wash instead of fading out of step with the towel; waffle and one-side-terry constructions are available where the look matters as much as the absorbency.',
       'Send a drawing, a photograph or a towel you already buy, and we will develop a matching specification — construction, border, GSM, colour — and quote against it before you commit. Colour is approved by lab dip before bulk dyeing, labelling is prepared in Italian, and goods are REACH and GPSR compliant.',
+      'Italy adds a packaging rule of its own. Since 1 January 2023, under Legislative Decree 116/2020, all packaging placed on the Italian market must identify its material with the code set by EU Decision 97/129/EC, and packaging that reaches consumers must also tell them, in Italian, how to dispose of it; in some cases that information can sit behind a QR code or a website. For a retail towel range this touches the polybag, the belly band, the gift box and the carton, so send us the CONAI-style marking your brand uses, or tell us the packaging and we will set out the materials for you to mark.',
     ],
     buyers: [
       'Retail and private-label brands developing own designs',
@@ -580,6 +586,10 @@ const PAGES = {
       {
         q: 'Can you weave our own jacquard design?',
         a: 'Yes — jacquard and dobby designs are developed to your artwork and woven into the towel rather than printed on it. Send the design and we will produce a sample for your approval before any bulk production begins.',
+      },
+      {
+        q: 'What must the packaging of towels sold in Italy show?',
+        a: 'Under Italy’s environmental labelling rules for packaging, in force since 1 January 2023, every packaging component must carry its material identification code, and consumer packaging must give disposal instructions in Italian. Tell us the packaging you need and we list its materials, so your marking can be printed on it before shipment.',
       },
       MOQ_FAQ,
       MATCH_FAQ,
@@ -804,6 +814,7 @@ const PAGES = {
     intro: [
       "Poland's hotel and hospitality sector has expanded faster than its neighbours over the last decade, and a fair share of that growth is in mid-market and business hotels rather than five-star flagships — which puts a premium on towels that hold a consistent standard across a large property count rather than a single showpiece property. As an EU member state, Poland sits in the same regulatory framework as our existing German, Dutch and French buyers, so the same certification and documentation set already answers most compliance questions before they're asked.",
       "Towels are woven at our manufacturing partner V P Mundada in Solapur, weaving since 1972, and quoted FOB direct. Bath towels, hotel and border ranges, bathrobes and bath mats are built to your GSM, size, colour and border, with a physical sample approved and colour fixed by lab dip before anything goes to bulk — the sequence that keeps a hundred-property rollout consistent rather than assembled from whatever shipped closest to on time.",
+      'For goods sold to consumers in Poland, language is the rule to plan for. The Act on the Polish Language requires information addressed to consumers, such as the name of the product, instructions and warranty terms, to be given in Polish, and the EU Textile Regulation adds that the fibre composition must appear in the language of the member state where the towel is sold. Hotel and hospitality orders bought for a property\'s own use are a different case from retail, so tell us how the towels will be sold and the labels and packaging are planned accordingly, with Polish text supplied by you or your importer.',
     ],
     buyers: [
       'Importers and distributors supplying Polish and Central European retail',
@@ -819,6 +830,10 @@ const PAGES = {
       {
         q: 'Can you support a rollout across multiple properties at once?',
         a: 'Yes — one order can be built to a single specification and shipped as one consignment, with colour fixed by lab dip so every property in the rollout receives the same standard rather than a batch-to-batch drift.',
+      },
+      {
+        q: 'Do labels for towels sold in Poland have to be in Polish?',
+        a: 'For towels sold to consumers, yes: Polish law requires consumer information in Polish, and EU rules require the fibre composition in the language of the country of sale. Send the Polish text, or have your importer approve ours, and it is printed on the label and packaging before bulk production.',
       },
       MOQ_FAQ,
       MATCH_FAQ,
