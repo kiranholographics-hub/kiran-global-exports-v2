@@ -138,6 +138,12 @@ None at the moment.
   landing pages; library audit clean (40 drafts, titles/excerpts/landing
   pages all match). Live check: 387 ok, all passed.
 
+- 2026-12-14: HS code guide retitled "Towel HS code: 6302.60 for cotton terry
+  towels" for the query "towel hs code" (Search Console, 3 months: the guide
+  had 2,058 impressions and 5 clicks; the query 350 impressions, 0 clicks) and
+  given a quick-answer table. Live check: 395 ok, all passed. Re-check clicks
+  in 2-3 weeks.
+
 ## Queued
 
 9. Bath towel vs bath sheet vs beach towel — the sizing conventions
