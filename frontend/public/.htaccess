@@ -17,6 +17,12 @@ Options -MultiViews
   RewriteCond %{HTTP_HOST} ^kiranglobal-exports\.com$ [NC]
   RewriteRule ^ https://www.kiranglobal-exports.com%{REQUEST_URI} [L,R=301]
 
+  # Posts deleted in /hq whose prerendered folder is still on the server.
+  # Each goes to the closest live page, and the same path is in the FTP
+  # step's exclude list in .github/workflows/deploy.yml, so the deploy no
+  # longer tries to delete a folder it cannot (FTP 550 failed run 116).
+  RewriteRule ^updates/bamboo-towels-manufacturer-in-india-soft-absorbent-honestly-labelled/?$ /towels/bamboo-specialty/ [L,R=301]
+
   # A language prefix only has pages of its own for the translated pages
   # (LOCALIZED_PAGES in src/data/localeRoutes.js — keep the two lists in
   # step). Anything else under a prefix, /de/export/... or /es/towels/x, is

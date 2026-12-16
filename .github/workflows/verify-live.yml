@@ -818,6 +818,14 @@ jobs:
           has /llms.txt \
             "llms.txt names the comparison tool" "/tools/towel-quotation-comparison"
 
+          echo "── Posts deleted in /hq redirect to a live page ──"
+          bamboo_code=$(curl -s -o /dev/null -w '%{http_code} %{redirect_url}' --max-time 30 \
+            "$SITE/updates/bamboo-towels-manufacturer-in-india-soft-absorbent-honestly-labelled/")
+          case "$bamboo_code" in
+            "301 $SITE/towels/bamboo-specialty/") echo "  ok       deleted bamboo post redirects to the bamboo range" ;;
+            *) echo "  BAD      deleted bamboo post answered: $bamboo_code"; failed=1 ;;
+          esac
+
           echo "── The towel glossary ──"
           has /resources/towel-glossary/ \
             "glossary page is rendered" "Towel glossary."

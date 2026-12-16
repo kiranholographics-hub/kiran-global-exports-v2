@@ -403,10 +403,16 @@ jobs:
           # run since while the live site served none of them.
           state-name: .ftp-deploy-sync-state-add-only-v4.json
           dry-run: ${{ env.DRY_RUN }}
+          # Posts deleted in /hq: their folders stay on the server and are
+          # 301-redirected in frontend/public/.htaccess. Excluded here so the
+          # deploy does not try to remove them; deleting this one failed with
+          # FTP 550 and stopped the run before the sync state was saved.
           exclude: |
             **/.git*
             **/.git*/**
             **/node_modules/**
+            updates/bamboo-towels-manufacturer-in-india-soft-absorbent-honestly-labelled
+            updates/bamboo-towels-manufacturer-in-india-soft-absorbent-honestly-labelled/**
 
       # The action reports "Sync complete" for whatever FTP endpoint it is
       # given, even one that is not the filesystem serving this domain —
