@@ -1079,7 +1079,7 @@ const PAGES = {
     eyebrow: 'Sourcing from India',
     // "Manufacturer" and "exporter" are searched about equally for this —
     // covering both here, rather than picking one, is why both appear.
-    seoTitle: 'Cotton Towel Manufacturer & Exporter in India',
+    seoTitle: 'Cotton Terry Towel Manufacturer & Exporter in India',
     seoDescription:
       'Cotton towel manufacturer and exporter in Solapur since 1972 — OEKO-TEX, ISO, BSCI certified, plus GOTS organic linen via our Karur partner.',
     heading: 'Cotton towel manufacturer in India.',

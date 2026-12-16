@@ -572,6 +572,10 @@ jobs:
             "oldest post zero-twist-towels-supplier-to-the-usa-sp serves its own page" \
             'rel="canonical" href="https://www.kiranglobal-exports.com/updates/zero-twist-towels-supplier-to-the-usa-specification-guide/"'
 
+          echo "── Keyword titles ──"
+          has /collections/ "the collection page title names cotton towels" "Cotton Towel Collection"
+          has /solutions/cotton-towel-manufacturer-india/ \
+            "the India page title says terry towel manufacturer" "Cotton Terry Towel Manufacturer"
           echo "── Solapur page ──"
           has /solutions/solapur-towel-manufacturer/ \
             "the Solapur page is rendered" "Towel manufacturer in Solapur."
