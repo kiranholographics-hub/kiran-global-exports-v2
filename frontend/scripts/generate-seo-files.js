@@ -129,12 +129,16 @@ const API_BASE = process.env.VITE_API_URL || 'https://api.kiranglobal-exports.co
 async function fetchJson(apiPath) {
   for (let attempt = 1; ; attempt++) {
     try {
-      const res = await fetch(`${API_BASE}${apiPath}`, { signal: AbortSignal.timeout(10_000) });
+      const res = await fetch(`${API_BASE}${apiPath}`, { signal: AbortSignal.timeout(30_000) });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       return await res.json();
     } catch (err) {
-      if (attempt >= 3) throw err;
-      await new Promise((resolve) => setTimeout(resolve, 5_000));
+      // Two deploys on 2026-12-16 failed here with "fetch failed" while the
+      // API answered normally from elsewhere: the runner's connection drops
+      // now and then. Five tries over about a minute and a quarter.
+      if (attempt >= 5) throw err;
+      console.warn(`[generate-seo-files] ${apiPath}: ${err.message}, retrying (${attempt}/4)`);
+      await new Promise((resolve) => setTimeout(resolve, 5_000 * 2 ** (attempt - 1)));
     }
   }
 }
