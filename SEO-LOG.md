@@ -21,10 +21,17 @@ first. The routine itself is in SEO-ROUTINE.md.
 - `deploy.yml`: those folders are excluded from the FTP sync.
 - verify-live: checks all four redirects.
 
+- Two more copies (hand-and-face-...-2, pool-towel-...-2) turned up on
+  the next dry run, so the fix is now automatic: a deploy step reads the
+  last sync state (public at the docroot) and, for every updates/ folder
+  the build no longer has, ships a small noindex page that sends visitors
+  to /updates/. Nothing is deleted, so the FTP 550 cannot recur. Tested
+  against the live state and API: exactly the 6 deleted posts matched.
+
 ### Rule from now on
-- Deleting a published post in /hq: add a 301 for its URL in
-  `frontend/public/.htaccess` and its folder to the FTP `exclude` list in
-  `deploy.yml`, or the next deploy fails.
+- Deleting a published post in /hq is handled by the deploy. For a post
+  that had real traffic, also add a 301 to the closest page in
+  `frontend/public/.htaccess` (and the folder to the FTP `exclude` list).
 
 ## 2026-12-15 (country pages: Italy, Poland, Israel)
 

@@ -374,6 +374,46 @@ jobs:
             echo "  ok  copied dist/$dir/ ($(find dist_add_only/$dir -type f | wc -l) files) into ADD-ONLY package"
           done
 
+      # A post deleted in /hq leaves its folder on the server. The FTP sync
+      # then tries to delete that folder and, on this host, fails with 550
+      # and stops before saving its state (runs 116-118). Instead, read the
+      # last sync state (public, at the docroot), and for every updates/
+      # folder it lists that this build no longer has, ship a small page in
+      # its place that sends visitors to /updates/ and tells search engines
+      # not to index it. Nothing is then deleted, and the old article text
+      # stops being served. Paths already 301-redirected in .htaccess are in
+      # the FTP exclude list and are skipped by the sync either way.
+      - name: Keep the folders of posts deleted in /hq (redirect page)
+        working-directory: ./frontend
+        run: |
+          set -e
+          if ! curl -sf --max-time 60 "https://www.kiranglobal-exports.com/.ftp-deploy-sync-state-add-only-v4.json?cachebust=${GITHUB_RUN_ID}" -o last-sync-state.json; then
+            echo "::warning::Could not read the last sync state; deleted posts are not handled this run."
+            exit 0
+          fi
+          python3 - <<'PY'
+          import json, os, re
+          state = json.load(open('last-sync-state.json'))
+          folders = [i['name'] for i in state.get('data', []) if i.get('type') == 'folder']
+          gone = [f for f in folders
+                  if re.fullmatch(r'(?:[a-z]{2}/)?updates/[^/]+', f)
+                  and not os.path.isdir(os.path.join('dist_add_only', f))]
+          page = """<!doctype html>
+          <html lang="en"><head><meta charset="utf-8">
+          <meta name="robots" content="noindex, follow">
+          <link rel="canonical" href="https://www.kiranglobal-exports.com/updates/">
+          <meta http-equiv="refresh" content="0; url=/updates/">
+          <title>This article has moved | Kiran Global Exports</title></head>
+          <body><p>This article is no longer available. <a href="/updates/">See all buyer guides</a>.</p></body></html>
+          """
+          for f in gone:
+              os.makedirs(os.path.join('dist_add_only', f), exist_ok=True)
+              with open(os.path.join('dist_add_only', f, 'index.html'), 'w') as fh:
+                  fh.write(page)
+              print('  kept with redirect page:', f)
+          print(f'{len(gone)} deleted post folder(s) kept.')
+          PY
+
       # What the live sitemap said before this upload, so the IndexNow step
       # after it can send only the URLs that are new or changed.
       - name: Save the live sitemap
