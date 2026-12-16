@@ -3,6 +3,63 @@
 One entry per session: what changed, and what is still pending. Newest
 first. The routine itself is in SEO-ROUTINE.md.
 
+## 2026-12-16 (deploy fix: posts deleted in /hq)
+
+### Found
+- Deploy run 116 (Italy, Poland, Israel) uploaded every file but failed
+  on its last step: the FTP sync tried to delete the folder of a post
+  removed in /hq (bamboo towels) and got 550. The sync state is only saved
+  on success, so every later deploy would have failed the same way.
+- Four posts were deleted in /hq after being deployed, none of them in
+  content-drafts: bamboo-towels-manufacturer-in-india-soft-absorbent-
+  honestly-labelled (and its -2 copy), hand-and-face-towel-manufacturer-
+  in-india, pool-towel-supplier-in-india. Their old pages were still live.
+
+### Done
+- `.htaccess`: each URL 301s to the closest live page (bamboo range,
+  /towels/, the hotel pool towels page).
+- `deploy.yml`: those folders are excluded from the FTP sync.
+- verify-live: checks all four redirects.
+
+- Two more copies (hand-and-face-...-2, pool-towel-...-2) turned up on
+  the next dry run, so the fix is now automatic: a deploy step reads the
+  last sync state (public at the docroot) and, for every updates/ folder
+  the build no longer has, ships a small noindex page that sends visitors
+  to /updates/. Nothing is deleted, so the FTP 550 cannot recur. Tested
+  against the live state and API: exactly the 6 deleted posts matched.
+
+### Rule from now on
+- Deleting a published post in /hq is handled by the deploy. For a post
+  that had real traffic, also add a 301 to the closest page in
+  `frontend/public/.htaccess` (and the folder to the FTP `exclude` list).
+
+## 2026-12-15 (country pages: Italy, Poland, Israel)
+
+### Done (code; live after the next deploy)
+- One new paragraph and one new FAQ each, on a rule specific to that
+  country (so the EU pages do not repeat each other):
+  - Italy: environmental labelling of packaging, Legislative Decree
+    116/2020, mandatory since 1 Jan 2023: material code (Decision
+    97/129/EC) on all packaging, disposal instructions in Italian on
+    consumer packaging.
+  - Poland: Act on the Polish Language: consumer information in Polish;
+    EU fibre composition in the language of sale.
+  - Israel: Consumer Protection (Marking of Goods) Order: origin,
+    manufacturer and Israeli importer, in Hebrew; for some products the
+    marking can be added after arrival, for others it must be done at
+    origin.
+- Unique text (local vs live): Italy 29% -> 43%, Poland 37% -> 47%,
+  Israel 31% -> 43%.
+
+### Still open: needs owner
+- OEKO-TEX STANDARD 100, MADE IN GREEN, GRS and BSCI are named in 12
+  places in seoLandingPages.js (Israel, Jaipur, the shared "How we
+  supply" block and others) but are not confirmed in OWNER_INPUTS.md.
+  Not changed piecemeal; waiting for Raj sir to confirm or say remove.
+
+### Next
+- Sweden, Norway, Denmark.
+
 ## 2026-12-14 (country pages: New Zealand, South Africa, Netherlands, France)
 
 ### Done (code; live after the next deploy)
