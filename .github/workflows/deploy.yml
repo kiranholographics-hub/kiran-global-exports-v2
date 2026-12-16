@@ -413,6 +413,12 @@ jobs:
             **/node_modules/**
             updates/bamboo-towels-manufacturer-in-india-soft-absorbent-honestly-labelled
             updates/bamboo-towels-manufacturer-in-india-soft-absorbent-honestly-labelled/**
+            updates/bamboo-towels-manufacturer-in-india-soft-absorbent-honestly-labelled-2
+            updates/bamboo-towels-manufacturer-in-india-soft-absorbent-honestly-labelled-2/**
+            updates/hand-and-face-towel-manufacturer-in-india
+            updates/hand-and-face-towel-manufacturer-in-india/**
+            updates/pool-towel-supplier-in-india
+            updates/pool-towel-supplier-in-india/**
 
       # The action reports "Sync complete" for whatever FTP endpoint it is
       # given, even one that is not the filesystem serving this domain —

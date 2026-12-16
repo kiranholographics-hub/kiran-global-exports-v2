@@ -819,11 +819,29 @@ jobs:
             "llms.txt names the comparison tool" "/tools/towel-quotation-comparison"
 
           echo "── Posts deleted in /hq redirect to a live page ──"
-          bamboo_code=$(curl -s -o /dev/null -w '%{http_code} %{redirect_url}' --max-time 30 \
+          gone_code=$(curl -s -o /dev/null -w '%{http_code} %{redirect_url}' --max-time 30 \
             "$SITE/updates/bamboo-towels-manufacturer-in-india-soft-absorbent-honestly-labelled/")
-          case "$bamboo_code" in
-            "301 $SITE/towels/bamboo-specialty/") echo "  ok       deleted bamboo post redirects to the bamboo range" ;;
-            *) echo "  BAD      deleted bamboo post answered: $bamboo_code"; failed=1 ;;
+          case "$gone_code" in
+            "301 $SITE/towels/bamboo-specialty/") echo "  ok       deleted post bamboo-towels-manufacturer-in-india-soft redirects to /towels/bamboo-specialty/" ;;
+            *) echo "  BAD      deleted post bamboo-towels-manufacturer-in-india-soft answered: $gone_code"; failed=1 ;;
+          esac
+          gone_code=$(curl -s -o /dev/null -w '%{http_code} %{redirect_url}' --max-time 30 \
+            "$SITE/updates/bamboo-towels-manufacturer-in-india-soft-absorbent-honestly-labelled-2/")
+          case "$gone_code" in
+            "301 $SITE/towels/bamboo-specialty/") echo "  ok       deleted post bamboo-towels-manufacturer-in-india-soft redirects to /towels/bamboo-specialty/" ;;
+            *) echo "  BAD      deleted post bamboo-towels-manufacturer-in-india-soft answered: $gone_code"; failed=1 ;;
+          esac
+          gone_code=$(curl -s -o /dev/null -w '%{http_code} %{redirect_url}' --max-time 30 \
+            "$SITE/updates/hand-and-face-towel-manufacturer-in-india/")
+          case "$gone_code" in
+            "301 $SITE/towels/") echo "  ok       deleted post hand-and-face-towel-manufacturer-in-indi redirects to /towels/" ;;
+            *) echo "  BAD      deleted post hand-and-face-towel-manufacturer-in-indi answered: $gone_code"; failed=1 ;;
+          esac
+          gone_code=$(curl -s -o /dev/null -w '%{http_code} %{redirect_url}' --max-time 30 \
+            "$SITE/updates/pool-towel-supplier-in-india/")
+          case "$gone_code" in
+            "301 $SITE/solutions/hotel-pool-towels/") echo "  ok       deleted post pool-towel-supplier-in-india redirects to /solutions/hotel-pool-towels/" ;;
+            *) echo "  BAD      deleted post pool-towel-supplier-in-india answered: $gone_code"; failed=1 ;;
           esac
 
           echo "── The towel glossary ──"

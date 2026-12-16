@@ -22,6 +22,9 @@ Options -MultiViews
   # step's exclude list in .github/workflows/deploy.yml, so the deploy no
   # longer tries to delete a folder it cannot (FTP 550 failed run 116).
   RewriteRule ^updates/bamboo-towels-manufacturer-in-india-soft-absorbent-honestly-labelled/?$ /towels/bamboo-specialty/ [L,R=301]
+  RewriteRule ^updates/bamboo-towels-manufacturer-in-india-soft-absorbent-honestly-labelled-2/?$ /towels/bamboo-specialty/ [L,R=301]
+  RewriteRule ^updates/hand-and-face-towel-manufacturer-in-india/?$ /towels/ [L,R=301]
+  RewriteRule ^updates/pool-towel-supplier-in-india/?$ /solutions/hotel-pool-towels/ [L,R=301]
 
   # A language prefix only has pages of its own for the translated pages
   # (LOCALIZED_PAGES in src/data/localeRoutes.js — keep the two lists in

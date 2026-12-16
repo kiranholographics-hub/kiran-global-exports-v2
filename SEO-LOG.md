@@ -3,6 +3,29 @@
 One entry per session: what changed, and what is still pending. Newest
 first. The routine itself is in SEO-ROUTINE.md.
 
+## 2026-12-16 (deploy fix: posts deleted in /hq)
+
+### Found
+- Deploy run 116 (Italy, Poland, Israel) uploaded every file but failed
+  on its last step: the FTP sync tried to delete the folder of a post
+  removed in /hq (bamboo towels) and got 550. The sync state is only saved
+  on success, so every later deploy would have failed the same way.
+- Four posts were deleted in /hq after being deployed, none of them in
+  content-drafts: bamboo-towels-manufacturer-in-india-soft-absorbent-
+  honestly-labelled (and its -2 copy), hand-and-face-towel-manufacturer-
+  in-india, pool-towel-supplier-in-india. Their old pages were still live.
+
+### Done
+- `.htaccess`: each URL 301s to the closest live page (bamboo range,
+  /towels/, the hotel pool towels page).
+- `deploy.yml`: those folders are excluded from the FTP sync.
+- verify-live: checks all four redirects.
+
+### Rule from now on
+- Deleting a published post in /hq: add a 301 for its URL in
+  `frontend/public/.htaccess` and its folder to the FTP `exclude` list in
+  `deploy.yml`, or the next deploy fails.
+
 ## 2026-12-15 (country pages: Italy, Poland, Israel)
 
 ### Done (code; live after the next deploy)
