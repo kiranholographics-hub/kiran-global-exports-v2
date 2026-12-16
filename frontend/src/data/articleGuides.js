@@ -446,6 +446,7 @@ const ARTICLE_GUIDES = [
     title: 'Where towels are made in India: Solapur, Karur, Panipat',
     pages: [
       'solutions/cotton-towel-manufacturer-india',
+      'solutions/solapur-towel-manufacturer',
       'solutions/towel-exporter-jaipur',
       'solutions/organic-cotton-linen-manufacturer',
       'solutions/bathrobe-manufacturer',

@@ -1600,6 +1600,59 @@ const PAGES = {
     ],
     relatedMarket: { href: '/about', label: 'About Kiran Global Exports and our partner mills' },
   },
+
+  // Where the towels are actually woven. Not a city page in the sense
+  // SEO-ROUTINE.md rules out: Solapur has a real, checkable reason of its
+  // own (the partner mill, V P Mundada, weaves there; "Solapur Terry Towel"
+  // is a registered Geographical Indication), and buyers search for it by
+  // name ("solapur towel manufacturers" in Search Console, Dec 2026). The
+  // page does not claim that any of our ranges is sold under the GI.
+  'solutions/solapur-towel-manufacturer': {
+    section: 'solutions',
+    eyebrow: 'Solapur, Maharashtra',
+    seoTitle: 'Towel Manufacturer in Solapur, India',
+    seoDescription:
+      'Cotton terry towels woven in Solapur at our partner mill V P Mundada, weaving since 1972. Made to your specification, sample first, shipped FOB.',
+    heading: 'Towel manufacturer in Solapur.',
+    lead: 'Our towels and bathrobes are woven in Solapur, Maharashtra, at our manufacturing partner V P Mundada, weaving there since 1972. Kiran Global Exports quotes, samples and ships them FOB from our export office in Jaipur.',
+    intro: [
+      'Solapur, in southern Maharashtra, is one of India\'s best-known centres for cotton terry towels. "Solapur Terry Towel" is registered in India as a Geographical Indication: the IP India register records the certificate in 2005, in the name of the Textile Development Foundation, Solapur. The city also gave its name to the Solapur chaddar, a woven cotton bedsheet with a Geographical Indication of its own.',
+      'Our mill in Solapur is V P Mundada, a terry weaver working there since 1972. Bath towels and bath sheets, hotel and border towels, zero-twist, waffle and jacquard towels, pool and beach towels, bath mats and bathrobes are woven there to your specification, and nothing goes into bulk until you have approved a physical sample.',
+      'A Geographical Indication protects the name of a product from a place. It is not a quality grade for a particular order, and it is not something we claim for our ranges. What a buyer can check is the specification on the sample, the test report and the reorder, and our guides explain how to do each.',
+    ],
+    buyers: [
+      'Importers who want to buy towels from the mill that weaves them, not through a trading chain',
+      'Hotel groups and hospitality suppliers sourcing a matched towel programme',
+      'Private-label and retail brands developing their own terry range',
+      'Buyers comparing Solapur with other Indian towel centres',
+    ],
+    faqs: [
+      {
+        q: 'Is Solapur known for towels?',
+        a: 'Yes. Solapur is one of India\'s best-known centres for cotton terry towels, and "Solapur Terry Towel" is a registered Geographical Indication (certificate recorded in 2005 by IP India). The city is also known for the Solapur chaddar.',
+      },
+      {
+        q: 'Which mill in Solapur makes your towels?',
+        a: 'V P Mundada, our manufacturing partner, weaving in Solapur since 1972. Kiran Global Exports is the export office: we prepare the specification, arrange the sample, handle the documents and ship FOB from the mill.',
+      },
+      {
+        q: 'Are your towels sold under the Solapur Terry Towel GI?',
+        a: 'We do not claim that. Our towels are woven in Solapur, but whether a particular range may use the registered name is a separate question. What we commit to is the specification you approve on the sample.',
+      },
+      {
+        q: 'Which port do shipments from Solapur leave from?',
+        a: 'FOB shipment is coordinated from Nhava Sheva (JNPT) near Mumbai or from Mundra in Gujarat, whichever suits the mill and your destination; your freight forwarder confirms the routing and the onward leg.',
+      },
+      {
+        q: 'Who do I speak to?',
+        a: 'Rajneesh Sharma, Export Head, answers enquiries in English and Hindi by email at exportskiranglobal@gmail.com or on WhatsApp at +91 99839 11181.',
+      },
+      MOQ_FAQ,
+      MATCH_FAQ,
+      SAMPLE_FAQ,
+    ],
+    relatedMarket: { href: '/updates/where-towels-and-linen-are-made-in-india', label: 'Where towels are made in India: Solapur, Karur, Panipat' },
+  },
 };
 
 /* ── Lookups used by the page, prerender and sitemap ── */
