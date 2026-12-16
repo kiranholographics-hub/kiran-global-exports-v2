@@ -144,6 +144,14 @@ None at the moment.
   given a quick-answer table. Live check: 395 ok, all passed. Re-check clicks
   in 2-3 weeks.
 
+- 2026-12-16: New page /solutions/solapur-towel-manufacturer/ for the query
+  "solapur towel manufacturers" (names the mill, V P Mundada; explains the
+  Solapur Terry Towel GI without claiming it for our ranges). Titles: the
+  collection page is now "Cotton Towel Collection — Hotel, Spa, Home & Retail"
+  and the India page "Cotton Terry Towel Manufacturer & Exporter in India".
+  Deploys #141 and #142. Live check: 406 ok, all passed (the first attempt got
+  no reply from the site; the re-run 70 minutes later passed).
+
 ## Queued
 
 9. Bath towel vs bath sheet vs beach towel — the sizing conventions
