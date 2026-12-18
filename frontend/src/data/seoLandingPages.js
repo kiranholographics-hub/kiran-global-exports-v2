@@ -1770,7 +1770,11 @@ const CORE_SOLUTIONS = [
   'solutions/hotel-towel-manufacturer',
   'solutions/private-label-towel-manufacturer',
 ];
-const MAX_SOLUTION_NEIGHBOURS = 10;
+// A solutions page links to every other solutions page. With a cap of 10
+// and 12 pages, the two newest (Jaipur, Solapur) fell off every list, so
+// no landing page linked to the Solapur page at all. Raise this again if
+// the list grows past it, rather than letting new pages drop off.
+const MAX_SOLUTION_NEIGHBOURS = 12;
 
 export function getRelatedLandingPages(section, slug, locale = 'en') {
   const current = `${section}/${slug}`;

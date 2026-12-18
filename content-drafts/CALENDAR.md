@@ -152,6 +152,12 @@ None at the moment.
   Deploys #141 and #142. Live check: 406 ok, all passed (the first attempt got
   no reply from the site; the re-run 70 minutes later passed).
 
+- 2026-12-18: Internal links. Solutions pages list at most N other solutions
+  pages, and with N = 10 and 12 pages the two newest (Jaipur, Solapur) fell
+  off every list, so no landing page linked to the new Solapur page. N is now
+  12. No new article: the queue is empty apart from #9 and #11, which wait on
+  mill figures.
+
 ## Queued
 
 9. Bath towel vs bath sheet vs beach towel — the sizing conventions

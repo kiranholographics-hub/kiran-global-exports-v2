@@ -586,6 +586,8 @@ jobs:
           has /updates/where-towels-and-linen-are-made-in-india/ \
             "the where-towels-are-made guide links to the Solapur page" "/solutions/solapur-towel-manufacturer"
           has /sitemap.xml "the sitemap lists the Solapur page" "/solutions/solapur-towel-manufacturer/"
+          has /solutions/hotel-towel-manufacturer/ "the hotel page links to the Solapur page" 'href="/solutions/solapur-towel-manufacturer'
+          has /solutions/cotton-towel-manufacturer-india/ "the India page links to the Solapur page" 'href="/solutions/solapur-towel-manufacturer'
           echo "── HS code guide ──"
           has /updates/hs-code-for-towels-what-the-code-covers-and-how-to-confirm-it/ \
             "the HS code guide is rendered" "What the six digits fix and what they leave open"
