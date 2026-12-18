@@ -157,6 +157,8 @@ None at the moment.
   off every list, so no landing page linked to the new Solapur page. N is now
   12. No new article: the queue is empty apart from #9 and #11, which wait on
   mill figures.
+  Deploy #143 (first attempt stopped: the API answered 403 to GitHub; the
+  re-run an hour later passed). Live check: 408 ok, all passed.
 
 ## Queued
 
