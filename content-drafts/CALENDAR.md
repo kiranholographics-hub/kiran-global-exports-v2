@@ -165,6 +165,8 @@ None at the moment.
   Regulation (EU) 1007/2011 (viscose; 3% tolerance, Art. 20); UK 2012
   Regulations; 16 CFR 303.43 (3% tolerance). Matches the catalogue's Bamboo
   Blend Towel entry (bamboo viscose; blend confirmed per order).
+  Deploy #144 (first attempt could not reach the API from GitHub; the re-run
+  an hour later passed). Live check: 412 ok, all passed.
 
 ## Queued
 
