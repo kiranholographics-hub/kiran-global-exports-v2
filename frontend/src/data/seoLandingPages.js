@@ -1152,7 +1152,7 @@ const PAGES = {
   'solutions/hotel-towel-manufacturer': {
     section: 'solutions',
     eyebrow: 'Hospitality',
-    seoTitle: 'Hotel Towel Manufacturer & Supplier',
+    seoTitle: 'Hotel Towel Manufacturer & Supplier in India',
     seoDescription:
       'Hotel towel manufacturer for resorts and hospitality distributors — ringspun, zero-twist and vat-dyed ranges matched to your laundry, made in Solapur.',
     heading: 'Hotel towel manufacturer for hospitality buyers.',
@@ -1188,7 +1188,7 @@ const PAGES = {
   'solutions/private-label-towel-manufacturer': {
     section: 'solutions',
     eyebrow: 'Private Label',
-    seoTitle: 'Private Label Towel Manufacturer',
+    seoTitle: 'Private Label Towel Manufacturer in India',
     seoDescription:
       'Private label towel manufacturer for retail brands — your specification, woven labels and branded packaging, made at our Solapur partner mill.',
     heading: 'Private label towel manufacturer.',
@@ -1222,7 +1222,7 @@ const PAGES = {
   'solutions/bulk-hotel-towels': {
     section: 'solutions',
     eyebrow: 'Bulk Orders',
-    seoTitle: 'Bulk Hotel Towels: Sizes, GSM, Materials & Customisation',
+    seoTitle: 'Bulk Hotel Towels Wholesale: Sizes, GSM & Custom Orders',
     seoDescription:
       'Bulk hotel towels by the container load — sizing, GSM and customisation explained, sample-first ordering, FOB shipping from our partner mill in Solapur.',
     heading: 'Bulk hotel towels, ordered right the first time.',

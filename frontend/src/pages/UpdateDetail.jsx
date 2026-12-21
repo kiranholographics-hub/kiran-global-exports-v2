@@ -3,6 +3,7 @@ import { useParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import Link from '@/components/Link/Link';
 import SEO from '@/components/SEO/SEO';
+import CTASection from '@/components/CTASection/CTASection';
 import NotFoundContent from '@/components/NotFoundContent/NotFoundContent';
 import { fetchUpdateBySlug } from '@/lib/updates';
 import { getLandingPagesForArticle, getToolsForArticle } from '@/data/articleGuides';
@@ -38,6 +39,17 @@ const EN_UI = {
   inShort: 'In short',
   related: 'Related sourcing guides',
   back: '← Back to Updates',
+  // Most readers of a guide arrive from a search such as "towel hs code"
+  // and, until now, reached the end of the page with nowhere to go but back
+  // to the list. The same quote section the landing pages end with gives an
+  // importer a direct route to an inquiry, by email as well as the form.
+  ctaEyebrow: 'Sourcing towels from India?',
+  ctaTitle: 'Send us your specification.',
+  ctaLead: 'Tell us the product, size, GSM and quantity you need — our export team replies within 24 hours with an FOB quotation.',
+  ctaEmailSubject: 'Towel sourcing inquiry — Kiran Global Exports',
+  ctaPrimary: 'Contact Our Export Team',
+  ctaSecondary: 'Browse Collections',
+  ctaNote: 'Typical response within 24 hours',
 };
 
 // **bold** becomes <strong>; every other character stays plain text.
@@ -235,6 +247,22 @@ export default function UpdateDetail() {
           )}
         </div>
       </section>
+
+      {/* Only where the article loaded, and only in a language whose
+          interface text carries the quote section's copy. */}
+      {update && ui.ctaTitle && (
+        <CTASection
+          eyebrow={ui.ctaEyebrow}
+          title={ui.ctaTitle}
+          lead={ui.ctaLead}
+          emailSubject={ui.ctaEmailSubject}
+          primaryHref="/contact"
+          primaryLabel={ui.ctaPrimary}
+          secondaryHref="/collections"
+          secondaryLabel={ui.ctaSecondary}
+          note={ui.ctaNote}
+        />
+      )}
     </>
   );
 }

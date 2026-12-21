@@ -168,6 +168,12 @@ None at the moment.
   Deploy #144 (first attempt could not reach the API from GitHub; the re-run
   an hour later passed). Live check: 412 ok, all passed.
 
+- 2026-12-21 (pm): After the user's US Search Console data (617 impressions,
+  2 clicks, position 16.3, mostly HS-code searches): every English guide now
+  ends with the quote section the landing pages use (email or form), and
+  three buyer pages name what buyers search: hotel and private label pages
+  "... in India", bulk page "Bulk Hotel Towels Wholesale".
+
 ## Queued
 
 9. Bath towel vs bath sheet vs beach towel — the sizing conventions

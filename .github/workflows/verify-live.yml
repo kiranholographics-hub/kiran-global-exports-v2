@@ -593,6 +593,12 @@ jobs:
           has /updates/bamboo-towels-what-the-label-must-say/ "it names the FTC wording" "rayon (or viscose) made from bamboo"
           has /updates/bamboo-towels-what-the-label-must-say/ "it links to the private label page" "/solutions/private-label-towel-manufacturer"
           has /solutions/private-label-towel-manufacturer/ "the private label page lists the bamboo guide" "/updates/bamboo-towels-what-the-label-must-say"
+          echo "── Buyer pages and guide quote section ──"
+          has /updates/hs-code-for-towels-what-the-code-covers-and-how-to-confirm-it/ "the HS code guide ends with the quote section" "Sourcing towels from India?"
+          has /updates/bamboo-towels-what-the-label-must-say/ "the bamboo guide ends with the quote section" "Send us your specification."
+          has /solutions/hotel-towel-manufacturer/ "the hotel page title says India" "Hotel Towel Manufacturer &amp; Supplier in India"
+          has /solutions/private-label-towel-manufacturer/ "the private label page title says India" "Private Label Towel Manufacturer in India"
+          has /solutions/bulk-hotel-towels/ "the bulk page title says wholesale" "Bulk Hotel Towels Wholesale"
           echo "── HS code guide ──"
           has /updates/hs-code-for-towels-what-the-code-covers-and-how-to-confirm-it/ \
             "the HS code guide is rendered" "What the six digits fix and what they leave open"
