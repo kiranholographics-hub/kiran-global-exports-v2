@@ -346,6 +346,17 @@ const ARTICLE_GUIDES = [
     ],
   },
   {
+    slug: 'bamboo-towels-what-the-label-must-say',
+    title: 'Bamboo towels — what the label must say, and what a bamboo-cotton blend changes',
+    pages: [
+      'solutions/private-label-towel-manufacturer',
+      'solutions/cotton-towel-manufacturer-india',
+      'export/usa-cotton-towel-supplier',
+      'export/canada-cotton-towel-supplier',
+      'export/uk-cotton-towel-supplier',
+    ],
+  },
+  {
     slug: 'logo-on-towels-woven-embroidered-or-heat-transfer',
     title: 'Putting a logo on towels — woven, embroidered or heat-transfer, and how to choose',
     pages: [
@@ -446,6 +457,7 @@ const ARTICLE_GUIDES = [
     title: 'Where towels are made in India: Solapur, Karur, Panipat',
     pages: [
       'solutions/cotton-towel-manufacturer-india',
+      'solutions/solapur-towel-manufacturer',
       'solutions/towel-exporter-jaipur',
       'solutions/organic-cotton-linen-manufacturer',
       'solutions/bathrobe-manufacturer',
