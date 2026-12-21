@@ -608,6 +608,7 @@ const PAGES = {
     intro: [
       'Swedish buyers ask about the mill before they ask about the towel, and they ask for it in writing. The certification exists: OEKO-TEX STANDARD 100, MADE IN GREEN and STeP, ISO 9001:2015, GRS and amfori BSCI at our manufacturing partner V P Mundada in Solapur, and GOTS Version 7.0 for organic cotton linen through our partner Cotonex in Karur.',
       'Beyond the paperwork, the commercial relationship is direct — quotations and shipment come FOB from the mill, not through a trading chain — so a question about the dyehouse or the working conditions is answered by the people running the floor. Labelling is prepared in Swedish, and goods are REACH and GPSR compliant.',
+      'In the Nordic market an ecolabel can decide the order. The Nordic Swan Ecolabel has product criteria for textiles that include home textiles such as towels, and separate criteria for textile services, the laundries that supply hotels and restaurants; under those, a licensed laundry has to buy most of its textiles ecolabelled or compliant with OEKO-TEX STANDARD 100. If your towels go into a Swan-licensed laundry or onto the shelf as an ecolabelled product, tell us which criteria and documents your licence asks for at the quotation stage, and we will confirm what can be supplied against them before you commit.',
     ],
     buyers: [
       'Importers and distributors supplying Swedish retail',
@@ -623,6 +624,10 @@ const PAGES = {
       {
         q: 'Can you supply organic or recycled cotton?',
         a: 'Organic cotton linen is made by our partner Cotonex in Karur under GOTS Version 7.0, and the towel mill holds Global Recycled Standard certification. Tell us which standard your programme needs and we will confirm what can be supplied against it.',
+      },
+      {
+        q: 'Our hotel laundry holds the Nordic Swan Ecolabel. What do we need from a towel supplier?',
+        a: 'A Swan-licensed textile service has to buy most of its textiles ecolabelled or compliant with OEKO-TEX STANDARD 100, and keep the evidence. Send us the requirement and the documents your licence needs, and we confirm, before you order, which can be provided for the towels you want.',
       },
       MOQ_FAQ,
       MATCH_FAQ,
@@ -642,6 +647,7 @@ const PAGES = {
     intro: [
       'Norway sits outside the EU customs union, so a shipment clears differently from one going to Sweden or Denmark next door — and the paperwork is where that difference shows up. Certificate of origin, commercial invoice, packing list and the supporting compliance documentation your customs agent asks for are prepared as a standard part of every shipment, not assembled after the container has sailed.',
       'The towels are made to your brief at our manufacturing partner V P Mundada in Solapur, weaving since 1972, under OEKO-TEX, ISO 9001:2015, GRS and amfori BSCI certification. A physical sample is approved before bulk, and colour is fixed by lab dip before bulk dyeing so repeat orders match.',
+      'The trade terms changed in 2025. The India–EFTA Trade and Economic Partnership Agreement, signed in New Delhi in March 2024, entered into force on 1 October 2025, and Norway is one of its four EFTA members. The EFTA states cut or removed duty on most tariff lines for goods originating in India, some at once and some over a period of years, so the rate for your towels depends on their tariff code and on the agreement\'s schedule. The preference is claimed with proof that the goods meet the rules of origin, which is why the origin documentation is prepared with each shipment and your customs agent confirms the rate before you order.',
     ],
     buyers: [
       'Importers and distributors supplying Norwegian retail',
@@ -657,6 +663,10 @@ const PAGES = {
       {
         q: 'Does Norway being outside the EU change anything for us?',
         a: 'It changes the clearance paperwork rather than the product. Certificate of origin, commercial invoice, packing list and supporting compliance documentation are prepared for each shipment — tell us what your customs agent requires and we will confirm it before dispatch.',
+      },
+      {
+        q: 'Does the India–EFTA agreement lower duty on towels imported into Norway?',
+        a: 'It can. The India–EFTA Trade and Economic Partnership Agreement has been in force since 1 October 2025 and cuts or removes duty on most tariff lines for goods originating in India, some immediately and some in stages. Your customs agent confirms the current rate for the towel\'s tariff code and claims the preference; we supply the origin documentation it needs.',
       },
       MOQ_FAQ,
       MATCH_FAQ,
@@ -676,6 +686,7 @@ const PAGES = {
     intro: [
       'Danish retail buys textiles on design and on provenance, usually in that order, and expects both to be verifiable. Weave, border, colour and finish are developed to your brief rather than picked from a range — waffle, dobby border, jacquard, zero-twist — and the mill\'s OEKO-TEX STANDARD 100, MADE IN GREEN and STeP certification, along with ISO 9001:2015, GRS and amfori BSCI, is the provenance side of that answered in documents rather than assurances.',
       'A physical sample is approved before bulk on every order, and colour is fixed by lab dip before bulk dyeing so the second production run matches the first. Labelling is prepared in Danish, and goods are REACH and GPSR compliant.',
+      'Producer responsibility for textiles is coming to Denmark. The EU adopted rules in 2025 that require every member state to set up extended producer responsibility for textiles, and Danish business organisations expect the national rules to be sent for consultation in 2026 and put before the Folketing in spring 2027. When they apply, the company that first places towels on the Danish market, usually the importer or brand, will have to register and pay into a scheme for their collection and recycling. Nothing changes on the towel itself yet, but labelling, fibre content and product data kept per article will make the registration easier, so they are prepared with each order.',
     ],
     buyers: [
       'Design-led retail and private-label brands',
@@ -691,6 +702,10 @@ const PAGES = {
       {
         q: 'Can you develop a towel to our own design?',
         a: 'Yes — weave, border, GSM, colour and finish are built to your brief, and a physical sample is developed for your approval before any bulk production. Send a design, a reference product or a towel you already buy and we will quote against it.',
+      },
+      {
+        q: 'Will Danish producer responsibility for textiles affect towels we import?',
+        a: 'It is expected to. EU rules adopted in 2025 require Denmark to introduce extended producer responsibility for textiles, with the Danish rules expected to go before the Folketing in spring 2027. The importer or brand that places towels on the Danish market will then register and pay into a scheme; we supply the fibre content and product data per article that registration asks for.',
       },
       MOQ_FAQ,
       MATCH_FAQ,

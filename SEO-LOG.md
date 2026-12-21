@@ -3,6 +3,27 @@
 One entry per session: what changed, and what is still pending. Newest
 first. The routine itself is in SEO-ROUTINE.md.
 
+## 2026-12-17 (country pages: Sweden, Norway, Denmark; all English-only pages done)
+
+### Done (code; live after the next deploy)
+- One new paragraph and one new FAQ each, a different rule per country:
+  - Norway: India–EFTA TEPA, signed 10 Mar 2024, in force 1 Oct 2025
+    (Norwegian government); EFTA duty cut or removed on most lines, some
+    phased; preference needs proof of origin.
+  - Sweden: Nordic Swan Ecolabel: textile criteria cover towels; licensed
+    textile services (hotel laundries) must buy most textiles ecolabelled
+    or OEKO-TEX STANDARD 100 compliant. Stated as the buyer's requirement,
+    not as a claim about our towels.
+  - Denmark: textile EPR: EU rules adopted 2025; Danish rules expected for
+    consultation in 2026 and before the Folketing in spring 2027 (Dansk
+    Erhverv). Stated as expected, not in force.
+- Unique text (local vs live): Sweden 25% -> 39%, Norway 25% -> 39%,
+  Denmark 28% -> 43%.
+- With this, all 13 English-only country pages have country-specific,
+  sourced copy. Translated country pages (Germany, UAE, Saudi Arabia,
+  Qatar, Oman, Japan, South Korea, Brazil, Spain, Mexico, Chile, Colombia,
+  Peru, South America) and USA were not part of this pass.
+
 ## 2026-12-16 (deploy fix: posts deleted in /hq)
 
 ### Found
