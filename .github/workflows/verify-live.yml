@@ -599,6 +599,10 @@ jobs:
           has /solutions/hotel-towel-manufacturer/ "the hotel page title says India" "Hotel Towel Manufacturer &amp; Supplier in India"
           has /solutions/private-label-towel-manufacturer/ "the private label page title says India" "Private Label Towel Manufacturer in India"
           has /solutions/bulk-hotel-towels/ "the bulk page title says wholesale" "Bulk Hotel Towels Wholesale"
+          has /solutions/hotel-towel-manufacturer/ "the hotel page answers the GSM question" "What GSM should hotel towels be?"
+          has /solutions/hotel-towel-manufacturer/ "the hotel page answers the quantity question" "How many towels should a hotel order?"
+          has /solutions/private-label-towel-manufacturer/ "the private label page answers the logo question" "How can our logo go on the towel?"
+          has /solutions/bulk-hotel-towels/ "the bulk page answers the container question" "How many towels fit in a container?"
           echo "── HS code guide ──"
           has /updates/hs-code-for-towels-what-the-code-covers-and-how-to-confirm-it/ \
             "the HS code guide is rendered" "What the six digits fix and what they leave open"

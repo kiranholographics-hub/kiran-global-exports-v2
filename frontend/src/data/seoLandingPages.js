@@ -1180,9 +1180,22 @@ const PAGES = {
         q: 'Will a reorder match the towels we already have in service?',
         a: 'Colour is approved by lab dip before bulk dyeing and every batch is checked against the approved sample, so a later shipment matches the one already in your linen room.',
       },
+      {
+        q: 'What GSM should hotel towels be?',
+        a: 'Most full-service hotels specify 500–600 GSM: it absorbs comfortably and holds up to repeated commercial laundering. 300–400 GSM dries faster and costs less to launder, which suits high-occupancy properties where laundry turnaround is tight; 600–900 GSM is the luxury and spa end. We confirm the GSM against a sample you have approved, together with the yarn and construction, rather than quote a number before we know how the towel will be used.',
+      },
+      {
+        q: 'How many towels should a hotel order?',
+        a: 'Work it out per product: rooms × towels per room × par level, where par is the number of complete sets that exist for each room at once. A par of around 3 (one set in the room, one in the laundry, one on the shelf) suits an on-site laundry; 4 or 5 suits an outsourced one. For example, 100 rooms with 2 bath towels each at a par of 3 is 600 bath towels, before an allowance for loss and rejects. Our guide to par levels works through a full example.',
+      },
+      {
+        q: 'Which port do you ship from?',
+        a: 'FOB shipment is coordinated from Nhava Sheva (JNPT) near Mumbai or from Mundra in Gujarat, whichever suits the mill and your destination; your freight forwarder confirms the routing and the onward leg.',
+      },
       MOQ_FAQ,
       SAMPLE_FAQ,
     ],
+    relatedMarket: { href: '/updates/how-many-towels-does-a-hotel-need-par-levels-and-quantity', label: 'How many towels does a hotel need? Par levels, worked through' },
   },
 
   'solutions/private-label-towel-manufacturer': {
@@ -1212,6 +1225,18 @@ const PAGES = {
         q: 'Do you produce under our own brand name?',
         a: 'Yes — the goods ship under your label and packaging. Your customers see your brand, not ours.',
       },
+      {
+        q: 'How can our logo go on the towel?',
+        a: 'Three ways. Woven — a woven label, or the design woven into the cloth itself as a jacquard border or band — is the most durable. Embroidery sits in the middle and needs care on looped terry so the pile does not pucker. Heat-transfer is the cheapest and quickest to sample, and the first to show wear after repeated washing, so it suits a short run or a trial rather than a towel laundered every day.',
+      },
+      {
+        q: 'What do you need from us to quote a private label range?',
+        a: 'What the towel is for, the finished size, the weight (GSM) or the feel you want, the construction if you know it, the colours, the quantity, and how it will be branded and packed — labels, hang tags, packaging and carton marking. With those we can quote; without them we will ask, because each one changes the price.',
+      },
+      {
+        q: 'Who decides what our retail labels say?',
+        a: 'You do, as the brand owner, and the wording has to follow the rules of the country you sell in — fibre content, care instructions and any origin marking. We produce the labels to your artwork. If the range includes a bamboo blend, our guide on bamboo labelling sets out what the fibre has to be called in the US, Canada, the EU and the UK.',
+      },
       MATCH_FAQ,
       MOQ_FAQ,
       SAMPLE_FAQ,
@@ -1222,15 +1247,16 @@ const PAGES = {
   'solutions/bulk-hotel-towels': {
     section: 'solutions',
     eyebrow: 'Bulk Orders',
-    seoTitle: 'Bulk Hotel Towels Wholesale: Sizes, GSM & Custom Orders',
+    seoTitle: 'Bulk Hotel Towels Wholesale: GSM, Packing & Custom Orders',
     seoDescription:
-      'Bulk hotel towels by the container load — sizing, GSM and customisation explained, sample-first ordering, FOB shipping from our partner mill in Solapur.',
+      'Bulk hotel towels by the container load — GSM, packing and customisation explained, sample-first ordering, FOB shipping from our partner mill in Solapur.',
     heading: 'Bulk hotel towels, ordered right the first time.',
     lead: 'A container-load order behaves differently to a trial order — the sizing, packing and sampling sequence all change once quantity is real. Here is what to lock down before you place one, and how the process runs at our partner mill in Solapur.',
     intro: [
       "Buying towels by the container load is a different exercise to buying a case for a trial. Carton weight and packing efficiency start to matter — how many pieces fold into a standard carton, how that carton stacks in a container, and whether the size and fold you've specified actually uses the space efficiently or leaves a container part-empty on a fixed freight cost. None of this shows up on a small sample order, which is exactly why it's worth raising before the bulk order, not after the container is already booked.",
       'The sequence that protects a bulk order is the same one regardless of quantity, just with more at stake if a step is skipped: a physical sample approved first, colour fixed by lab dip before the bulk dyeing run, then production against the approved reference, followed by in-line quality checks before packing rather than only at the end. Skipping the lab-dip step on a large order is the single most common way a buyer ends up with a container of towels that technically match the sample but visibly do not sit right next to it.',
       'Customisation scales into bulk orders the same way it does into smaller ones — woven labels, hang tags, branded packaging and carton marking are all built into the production run rather than added afterward, which is both cheaper and more consistent than a separate branding pass on finished stock. Buyers building a private label range at bulk volume should also see our dedicated private-label page, which covers what can and cannot be customised in more depth.',
+      'GSM matters more on a bulk order than on a trial, because it changes three costs at once. Most full-service hotels specify 500–600 GSM; 300–400 GSM dries faster and is cheaper to launder; 600–900 GSM is the luxury and spa end. A heavier towel also takes more space per piece, and for towels a container fills by volume long before it reaches its weight limit, so a 600 GSM range fits fewer pieces into the same container than a 400 GSM range of the same size. The GSM decision therefore moves the freight cost per piece as well as the laundry bill.',
     ],
     buyers: [
       'Hotel groups and procurement teams placing container-load orders',
@@ -1250,6 +1276,14 @@ const PAGES = {
       {
         q: 'Can a bulk order still be customised, or only standard stock?',
         a: 'Customisation is built into the production run itself — GSM, size, colour, border, woven labels and packaging are all specified upfront for the full order, the same way they would be for a smaller batch.',
+      },
+      {
+        q: 'How many towels fit in a container?',
+        a: 'It depends on the towel and the packing, so we confirm it against your specification rather than quote a general figure. A 20ft container holds roughly 33 cubic metres inside, a 40ft roughly 67 and a 40ft high-cube roughly 76. Towels fill a container by volume, so carton size, fold and compression and the GSM decide the count. Our free container calculator shows how those figures change what a container holds.',
+      },
+      {
+        q: 'What GSM is usual for bulk hotel towels?',
+        a: '500–600 GSM for most full-service hotels, 300–400 GSM where laundry turnaround is tight, and 600–900 GSM for luxury and spa properties. The number that goes on your specification is confirmed against an approved sample, together with the yarn and construction.',
       },
       MOQ_FAQ,
       MATCH_FAQ,

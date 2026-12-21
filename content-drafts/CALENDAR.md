@@ -173,6 +173,11 @@ None at the moment.
   ends with the quote section the landing pages use (email or form), and
   three buyer pages name what buyers search: hotel and private label pages
   "... in India", bulk page "Bulk Hotel Towels Wholesale".
+  The user then asked to focus on those three pages. Added FAQs drawn from the
+  published guides: hotel (GSM, quantity by par level, port), private label
+  (logo methods, what a quote needs, who decides label wording), bulk (GSM
+  and freight, container count). Bulk title now 'GSM, Packing & Custom
+  Orders': the page never covered sizes, and sizes wait on the mill (#9).
 
 ## Queued
 
