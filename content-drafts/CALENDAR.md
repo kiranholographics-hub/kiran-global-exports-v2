@@ -160,6 +160,12 @@ None at the moment.
   Deploy #143 (first attempt stopped: the API answered 403 to GitHub; the
   re-run an hour later passed). Live check: 408 ok, all passed.
 
+- 2026-12-21: #41 Bamboo towels — what the label must say. Sources: FTC
+  guidance and the 2022 Kohl's/Walmart penalties; Competition Bureau Canada;
+  Regulation (EU) 1007/2011 (viscose; 3% tolerance, Art. 20); UK 2012
+  Regulations; 16 CFR 303.43 (3% tolerance). Matches the catalogue's Bamboo
+  Blend Towel entry (bamboo viscose; blend confirmed per order).
+
 ## Queued
 
 9. Bath towel vs bath sheet vs beach towel — the sizing conventions

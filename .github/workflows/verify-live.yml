@@ -588,6 +588,11 @@ jobs:
           has /sitemap.xml "the sitemap lists the Solapur page" "/solutions/solapur-towel-manufacturer/"
           has /solutions/hotel-towel-manufacturer/ "the hotel page links to the Solapur page" 'href="/solutions/solapur-towel-manufacturer'
           has /solutions/cotton-towel-manufacturer-india/ "the India page links to the Solapur page" 'href="/solutions/solapur-towel-manufacturer'
+          echo "── Bamboo labelling guide ──"
+          has /updates/bamboo-towels-what-the-label-must-say/ "the bamboo guide is rendered" "what the label must say"
+          has /updates/bamboo-towels-what-the-label-must-say/ "it names the FTC wording" "rayon (or viscose) made from bamboo"
+          has /updates/bamboo-towels-what-the-label-must-say/ "it links to the private label page" "/solutions/private-label-towel-manufacturer"
+          has /solutions/private-label-towel-manufacturer/ "the private label page lists the bamboo guide" "/updates/bamboo-towels-what-the-label-must-say"
           echo "── HS code guide ──"
           has /updates/hs-code-for-towels-what-the-code-covers-and-how-to-confirm-it/ \
             "the HS code guide is rendered" "What the six digits fix and what they leave open"

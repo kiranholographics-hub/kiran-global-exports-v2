@@ -346,6 +346,17 @@ const ARTICLE_GUIDES = [
     ],
   },
   {
+    slug: 'bamboo-towels-what-the-label-must-say',
+    title: 'Bamboo towels — what the label must say, and what a bamboo-cotton blend changes',
+    pages: [
+      'solutions/private-label-towel-manufacturer',
+      'solutions/cotton-towel-manufacturer-india',
+      'export/usa-cotton-towel-supplier',
+      'export/canada-cotton-towel-supplier',
+      'export/uk-cotton-towel-supplier',
+    ],
+  },
+  {
     slug: 'logo-on-towels-woven-embroidered-or-heat-transfer',
     title: 'Putting a logo on towels — woven, embroidered or heat-transfer, and how to choose',
     pages: [
