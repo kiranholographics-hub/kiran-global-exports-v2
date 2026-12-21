@@ -178,6 +178,8 @@ None at the moment.
   (logo methods, what a quote needs, who decides label wording), bulk (GSM
   and freight, container count). Bulk title now 'GSM, Packing & Custom
   Orders': the page never covered sizes, and sizes wait on the mill (#9).
+  Deploy #148 (first attempt could not reach the API from GitHub; the re-run
+  50 minutes later passed). Live check: 421 ok, all passed.
 
 ## Queued
 
