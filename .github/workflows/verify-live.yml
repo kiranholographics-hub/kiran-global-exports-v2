@@ -603,6 +603,19 @@ jobs:
           has /solutions/hotel-towel-manufacturer/ "the hotel page answers the quantity question" "How many towels should a hotel order?"
           has /solutions/private-label-towel-manufacturer/ "the private label page answers the logo question" "How can our logo go on the towel?"
           has /solutions/bulk-hotel-towels/ "the bulk page answers the container question" "How many towels fit in a container?"
+          echo "── December duplicate posts point at their landing page ──"
+          has /updates/towel-manufacturers-in-india/ "India post canonical = India manufacturer page" \
+            'rel="canonical" href="https://www.kiranglobal-exports.com/solutions/cotton-towel-manufacturer-india/"'
+          has /updates/wholesale-towels-from-india/ "wholesale post canonical = bulk page" \
+            'rel="canonical" href="https://www.kiranglobal-exports.com/solutions/bulk-hotel-towels/"'
+          dsm=$(curl -sL --max-time 30 "$SITE/sitemap.xml" 2>/dev/null || true)
+          if printf '%s' "$dsm" | grep -qF "/updates/towel-manufacturers-in-india/"; then
+            echo "  BAD      sitemap still lists a consolidated December post"
+            failed=1
+          else
+            echo "  ok       sitemap leaves the consolidated December posts out"
+          fi
+
           echo "── HS code guide ──"
           has /updates/hs-code-for-towels-what-the-code-covers-and-how-to-confirm-it/ \
             "the HS code guide is rendered" "What the six digits fix and what they leave open"
