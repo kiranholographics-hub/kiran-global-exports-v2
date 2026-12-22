@@ -199,3 +199,4 @@ SEO-ROUTINE.md), so publishing happens whenever that is open — daily if
 you want to open it daily, or in a batch every week or two. Either way
 Google records the real date the article actually went live; there is
 nothing to fake and nothing gained by trying to.
+- 22 Dec (audit): GSC Pages 255 indexed / 130 not (63 discovered-not-indexed). 22 December /hq posts that repeat a landing page now canonical to it; 34 posts under 250 words noindex,follow and out of sitemap (thinUpdates.js); contact form email/WhatsApp fallback; GA4 G-CYQ9YM2S8J with generate_lead and contact_click. Deploy #152 (#150/#151 were dry runs by mistake: always pass inputs[dry_run]=false), live check 428 ok. Sitemap 295 -> 240. Plan in SEO-PLAN.md.
