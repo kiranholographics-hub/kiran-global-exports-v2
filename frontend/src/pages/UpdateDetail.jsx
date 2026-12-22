@@ -8,6 +8,7 @@ import NotFoundContent from '@/components/NotFoundContent/NotFoundContent';
 import { fetchUpdateBySlug } from '@/lib/updates';
 import { getLandingPagesForArticle, getToolsForArticle } from '@/data/articleGuides';
 import { consolidatedTarget } from '@/data/consolidatedUpdates';
+import { isThinUpdate } from '@/data/thinUpdates';
 import { GUIDE_TRANSLATIONS } from '@/data/guideTranslations';
 import { LANDING_TRANSLATIONS } from '@/data/landingTranslations';
 import { siteConfig } from '@/data/config';
@@ -161,6 +162,7 @@ export default function UpdateDetail() {
           type="article"
           article={{ datePublished: update.publishedAt, dateModified: update.updatedAt }}
           canonicalPath={consolidatedTarget(update.slug) || undefined}
+          noindex={!consolidatedTarget(update.slug) && isThinUpdate(update) ? 'follow' : false}
         />
       )}
 

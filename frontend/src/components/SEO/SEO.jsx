@@ -165,7 +165,8 @@ function truncate(str, max = 155) {
  *  title       — page title (appended with brand name)
  *  description — meta description (auto-truncated to 155ch)
  *  image       — OG image path or URL
- *  noindex     — set robots to noindex, nofollow
+ *  noindex     — true: robots noindex, nofollow. 'follow': noindex, follow
+ *                (the page stays out of search, its links still count)
  *  type        — OG type: 'website' | 'article' | 'product'
  *  product     — optional product data for Product schema
  *  article     — optional article data for Article schema
@@ -266,7 +267,11 @@ export default function SEO({
     setMeta(
       'name',
       'robots',
-      noindex ? 'noindex, nofollow' : 'index, follow, max-image-preview:large'
+      noindex === 'follow'
+        ? 'noindex, follow'
+        : noindex
+          ? 'noindex, nofollow'
+          : 'index, follow, max-image-preview:large'
     );
 
     /* ── Open Graph ──────────────────────────── */

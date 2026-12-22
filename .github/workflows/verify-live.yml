@@ -616,6 +616,18 @@ jobs:
             echo "  ok       sitemap leaves the consolidated December posts out"
           fi
 
+          echo "── Short posts stay out of the index (thinUpdates.js) ──"
+          has /updates/towel-quality-beyond-gsm/ "a 76-word post is noindex, follow" 'content="noindex, follow"'
+          has /updates/hotel-towel-gsm-guide/ "a full guide stays indexable" 'content="index, follow, max-image-preview:large"'
+          has /updates/how-to-order-towels-and-linen-from-india-our-sample-first-process/ \
+            "a 279-word post stays indexable" 'content="index, follow, max-image-preview:large"'
+          if printf '%s' "$dsm" | grep -qF "/updates/towel-quality-beyond-gsm/"; then
+            echo "  BAD      sitemap still lists a noindex short post"
+            failed=1
+          else
+            echo "  ok       sitemap leaves the noindex short posts out"
+          fi
+
           echo "── HS code guide ──"
           has /updates/hs-code-for-towels-what-the-code-covers-and-how-to-confirm-it/ \
             "the HS code guide is rendered" "What the six digits fix and what they leave open"
