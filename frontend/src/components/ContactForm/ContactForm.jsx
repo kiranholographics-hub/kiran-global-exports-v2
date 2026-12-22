@@ -4,6 +4,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
 import { siteConfig, mailtoLink, waLink } from '@/data/config';
 import { submitEnquiry, ApiError } from '@/lib/api';
+import { trackEvent } from '@/lib/analytics';
 import styles from './ContactForm.module.css';
 
 /* ── Empty State ───────────────────────────────── */
@@ -76,6 +77,7 @@ export default function ContactForm() {
     try {
       await submitEnquiry({ ...values, productSlug, source: 'website' });
       setStatus('success');
+      trackEvent('generate_lead', { method: 'form', page_path: window.location.pathname });
       setValues(EMPTY);
     } catch (err) {
       setStatus('error');
