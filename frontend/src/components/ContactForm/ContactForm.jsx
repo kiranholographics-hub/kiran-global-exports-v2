@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
-import { siteConfig } from '@/data/config';
+import { siteConfig, mailtoLink, waLink } from '@/data/config';
 import { submitEnquiry, ApiError } from '@/lib/api';
 import styles from './ContactForm.module.css';
 
@@ -17,6 +17,20 @@ const EMPTY = {
   estimatedQuantity: '',
   message:           '',
 };
+
+/** The form's fields as plain text, for the email and WhatsApp fallback. */
+function enquiryText(v) {
+  return [
+    v.name && `Name: ${v.name}`,
+    v.company && `Company: ${v.company}`,
+    v.country && `Country: ${v.country}`,
+    v.email && `Email: ${v.email}`,
+    v.phone && `Phone: ${v.phone}`,
+    v.productInterest && `Product: ${v.productInterest}`,
+    v.estimatedQuantity && `Quantity: ${v.estimatedQuantity}`,
+    v.message && `\n${v.message}`,
+  ].filter(Boolean).join('\n');
+}
 
 /* ── Animation Variants ────────────────────────── */
 const formVariants = {
@@ -272,6 +286,23 @@ export default function ContactForm() {
           </motion.p>
         )}
       </AnimatePresence>
+
+      {/* ── Fallback when the server cannot be reached ──
+          The form posts to the API; if that is down the visitor's
+          enquiry must not be lost. Both links carry what they typed. */}
+      {status === 'error' && (
+        <p className={styles.fallback}>
+          {t('contact.form.fallbackLead', 'Or send the same enquiry directly:')}{' '}
+          <a href={mailtoLink('Enquiry — Kiran Global Exports', enquiryText(values))}>
+            {t('contact.form.fallbackEmail', 'by email')}
+          </a>{' '}
+          {t('contact.form.fallbackOr', 'or')}{' '}
+          <a href={waLink(enquiryText(values))} target="_blank" rel="noopener noreferrer">
+            {t('contact.form.fallbackWhatsapp', 'on WhatsApp')}
+          </a>
+          .
+        </p>
+      )}
 
       {/* ── Submit ──────────────────────────── */}
       <button

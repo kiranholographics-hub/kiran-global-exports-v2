@@ -416,3 +416,14 @@
     border-top-color: var(--color-ivory);
   }
 }
+/* Shown under the error banner: email and WhatsApp links that carry the
+   visitor's enquiry, so a server outage does not lose it. */
+.fallback {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.fallback a {
+  font-weight: 600;
+  text-decoration: underline;
+}
