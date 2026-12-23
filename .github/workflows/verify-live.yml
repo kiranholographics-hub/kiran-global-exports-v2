@@ -628,6 +628,11 @@ jobs:
             echo "  ok       sitemap leaves the noindex short posts out"
           fi
 
+          echo "── Bathrobe page ──"
+          has /solutions/bathrobe-manufacturer/ "bathrobe title names India" "Cotton Bathrobe Manufacturer in India for Hotels"
+          has /solutions/bathrobe-manufacturer/ "bathrobe weight FAQ" "What weight should a hotel bathrobe be?"
+          has /solutions/bathrobe-manufacturer/ "bathrobe shrinkage FAQ" "Will a cotton bathrobe shrink in the laundry?"
+
           echo "── HS code guide ──"
           has /updates/hs-code-for-towels-what-the-code-covers-and-how-to-confirm-it/ \
             "the HS code guide is rendered" "What the six digits fix and what they leave open"

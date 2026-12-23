@@ -1521,9 +1521,9 @@ const PAGES = {
   'solutions/bathrobe-manufacturer': {
     section: 'solutions',
     eyebrow: 'Bathrobes',
-    seoTitle: 'Cotton Bathrobe Manufacturer for Hotels & Spas',
+    seoTitle: 'Cotton Bathrobe Manufacturer in India for Hotels & Spas',
     seoDescription:
-      'Cotton bathrobe manufacturer for hotels, spas and retail — shawl or kimono collar, terry or waffle, custom sizing and embroidery, made in Solapur.',
+      'Cotton bathrobe manufacturer in India for hotels, spas and retail — shawl or kimono collar, terry or waffle, custom sizing and embroidery, made in Solapur.',
     heading: 'Cotton bathrobe manufacturer.',
     lead: 'Terry and waffle cotton bathrobes for hotels, spas and retail brands — collar, construction, sizing and embroidery built to your brief at our partner mill in Solapur, and approved as a physical sample before bulk.',
     meta: [
@@ -1558,6 +1558,22 @@ const PAGES = {
       {
         q: 'Can bathrobes match our towel programme?',
         a: 'Yes — robes are made at the same mill as our towels, so collar, colour and embroidery can be specified alongside bath towels, hand towels and bath mats as one matched order.',
+      },
+      {
+        q: 'What weight should a hotel bathrobe be?',
+        a: 'First ask whether a quote means fabric GSM or the weight of the finished robe: GSM says nothing about how much fabric the pattern uses. As a common industry range, waffle robes are often specified at around 200 to 300 GSM and terry robes at around 350 to 500 GSM. Heavier feels generous on the hook but costs more per piece, per wash and per shipment, and may suit a warm climate less. We confirm the weight of your robe on quotation, against your brief.',
+      },
+      {
+        q: 'One size or a size range for hotel rooms?',
+        a: 'One generous size is the usual choice for in-room robes: it is the simplest for housekeeping and stock, but check it on a tall guest as well as an average one. A size range fits better and suits spas, retail and gift shops, though every size is another stock line to launder and reorder. Either way, state the finished measurements you expect, not only a size letter, because size letters differ between factories and countries.',
+      },
+      {
+        q: 'Will a cotton bathrobe shrink in the laundry?',
+        a: 'Cotton shrinks in its first washes, and commercial laundries wash hot. Give the finished measurements you need (length from shoulder to hem, chest width and sleeve length) with a tolerance, ask whether the measurements quoted are before or after washing, and wash the pre-shipment sample the way your laundry will before you approve it.',
+      },
+      {
+        q: 'What should we send for a bathrobe quotation?',
+        a: 'Where the robe is used (in-room, spa, pool or retail), the collar and fabric, the target weight and whether that is fabric GSM or robe weight, sizes with finished measurements, colour, the logo file with its size and position, how you want it packed, quantities per size and the destination port. Our guide to choosing hotel bathrobes walks through each decision.',
       },
       MOQ_FAQ,
       SAMPLE_FAQ,
