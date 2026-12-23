@@ -633,6 +633,18 @@ jobs:
           has /solutions/bathrobe-manufacturer/ "bathrobe weight FAQ" "What weight should a hotel bathrobe be?"
           has /solutions/bathrobe-manufacturer/ "bathrobe shrinkage FAQ" "Will a cotton bathrobe shrink in the laundry?"
 
+          echo "── Kitchen, bath mat and beach towel pages ──"
+          has /solutions/kitchen-towel-manufacturer/ "kitchen page title" "Kitchen Towel Manufacturer in India"
+          has /solutions/kitchen-towel-manufacturer/ "kitchen page tea towel FAQ" "Do you make tea towels?"
+          has /solutions/bath-mat-manufacturer/ "bath mat page title" "Cotton Bath Mat Manufacturer in India"
+          has /solutions/bath-mat-manufacturer/ "bath mat page backing FAQ" "What fails first on a hotel bath mat?"
+          has /solutions/beach-towel-manufacturer/ "beach page title" "Beach Towel Manufacturer in India"
+          has /solutions/beach-towel-manufacturer/ "beach page links to the pool page" "/solutions/hotel-pool-towels"
+          has /solutions/hotel-towel-manufacturer/ "hotel page links to the bath mat page" "/solutions/bath-mat-manufacturer"
+          has /updates/cotton-bath-mat-manufacturer-in-india/ "bath mat post canonical = bath mat page" \
+            'rel="canonical" href="https://www.kiranglobal-exports.com/solutions/bath-mat-manufacturer/"'
+          has /sitemap.xml "sitemap lists the kitchen page" "/solutions/kitchen-towel-manufacturer/"
+
           echo "── HS code guide ──"
           has /updates/hs-code-for-towels-what-the-code-covers-and-how-to-confirm-it/ \
             "the HS code guide is rendered" "What the six digits fix and what they leave open"

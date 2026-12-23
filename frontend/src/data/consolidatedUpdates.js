@@ -79,6 +79,10 @@ export const CONSOLIDATED_UPDATES = {
   'organic-cotton-bed-linen-wholesale': '/solutions/organic-cotton-linen-manufacturer',
   'bed-sheet-manufacturers-in-india-organic-cotton-made-to-spec': '/solutions/organic-cotton-linen-manufacturer',
   'organic-table-linen-exporter-in-india': '/solutions/organic-cotton-linen-manufacturer',
+  // Kitchen towels, bath mats and beach towels (pages added 23 Dec 2026)
+  'kitchen-towel-exporter-in-india-cotton-kitchen-towels-for-importers': '/solutions/kitchen-towel-manufacturer',
+  'cotton-bath-mat-manufacturer-in-india': '/solutions/bath-mat-manufacturer',
+  'beach-towel-exports-from-india-cotton-beach-and-pool-towels-for-importers': '/solutions/beach-towel-manufacturer',
   // Country and city posts
   'terry-towel-supplier-for-new-york-hotels-importers-made-in-india': '/export/usa-cotton-towel-supplier',
   'bath-towel-supplier-for-london-hotels-retailers-made-in-india': '/export/uk-cotton-towel-supplier',

@@ -33,6 +33,7 @@ const ARTICLE_GUIDES = [
       'export/saudi-arabia-cotton-towel-supplier',
       'export/qatar-cotton-towel-supplier',
       'export/france-cotton-towel-supplier',
+      'solutions/bath-mat-manufacturer',
     ],
   },
   {
@@ -46,6 +47,7 @@ const ARTICLE_GUIDES = [
       'export/denmark-cotton-towel-supplier',
       'export/italy-cotton-towel-supplier',
       'export/israel-cotton-towel-supplier',
+      'solutions/kitchen-towel-manufacturer',
     ],
   },
   {
@@ -104,6 +106,8 @@ const ARTICLE_GUIDES = [
       'export/japan-cotton-towel-supplier',
       'export/saudi-arabia-cotton-towel-supplier',
       'export/france-cotton-towel-supplier',
+      'solutions/kitchen-towel-manufacturer',
+      'solutions/bath-mat-manufacturer',
     ],
   },
   {
@@ -135,6 +139,7 @@ const ARTICLE_GUIDES = [
       'export/new-zealand-cotton-towel-supplier',
       'export/netherlands-cotton-towel-supplier',
       'export/south-america-cotton-towel-supplier',
+      'solutions/beach-towel-manufacturer',
     ],
   },
   {
@@ -168,6 +173,7 @@ const ARTICLE_GUIDES = [
       'export/oman-cotton-towel-supplier',
       'export/netherlands-cotton-towel-supplier',
       'export/canada-cotton-towel-supplier',
+      'solutions/bath-mat-manufacturer',
     ],
   },
   {
@@ -177,6 +183,8 @@ const ARTICLE_GUIDES = [
       'export/usa-cotton-towel-supplier',
       'solutions/cotton-towel-manufacturer-india',
       'solutions/private-label-towel-manufacturer',
+      'solutions/beach-towel-manufacturer',
+      'solutions/kitchen-towel-manufacturer',
     ],
   },
   {
@@ -189,6 +197,8 @@ const ARTICLE_GUIDES = [
       'solutions/zero-twist-towel-manufacturer',
       'export/spain-cotton-towel-supplier',
       'export/brazil-cotton-towel-supplier',
+      'solutions/kitchen-towel-manufacturer',
+      'solutions/bath-mat-manufacturer',
     ],
   },
   {
@@ -223,6 +233,8 @@ const ARTICLE_GUIDES = [
       'export/usa-cotton-towel-supplier',
       'export/uk-cotton-towel-supplier',
       'export/canada-cotton-towel-supplier',
+      'solutions/kitchen-towel-manufacturer',
+      'solutions/beach-towel-manufacturer',
     ],
   },
   {
@@ -365,6 +377,7 @@ const ARTICLE_GUIDES = [
       'solutions/bulk-hotel-towels',
       'solutions/hotel-pool-towels',
       'solutions/dobby-border-towel-manufacturer',
+      'solutions/beach-towel-manufacturer',
     ],
   },
   {

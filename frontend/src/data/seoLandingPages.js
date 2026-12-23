@@ -1581,6 +1581,159 @@ const PAGES = {
     relatedMarket: { href: '/towels/bathrobe-spa', label: 'See our bathrobes & spa range' },
   },
 
+  'solutions/kitchen-towel-manufacturer': {
+    section: 'solutions',
+    eyebrow: 'Kitchen Towels',
+    seoTitle: 'Kitchen Towel Manufacturer in India: Terry & Waffle',
+    seoDescription:
+      'Cotton kitchen towels from India for importers, retail brands and food service — terry or waffle weave, custom colours, labels and packaging, sample-first.',
+    heading: 'Kitchen towel manufacturer in India.',
+    lead: 'Cotton kitchen towels in terry and waffle weave for importers, retail home brands and food-service suppliers — construction, colour, labels and packaging built to your brief at our partner mill in Solapur, and approved as a physical sample before bulk.',
+    meta: [
+      { label: 'Mill Direct, FOB' },
+      { label: '100% Cotton' },
+      { label: 'Sample First' },
+    ],
+    intro: [
+      'A kitchen towel does one of two jobs, and the specification follows from which. Back-of-house, it dries dishes, handles hot cookware and meets grease every day, so it needs a heavier construction and a reinforced hem that survive daily commercial-kitchen washing. Front-of-house, it is a hand napkin used at the table, where a soft hand-feel and presentation matter as much as absorbency. We make both, so a restaurant group or a retail range can order them as one programme and keep the two visually consistent.',
+      'Construction is the second decision. Waffle weave dries faster between uses, which is why busy commercial kitchens choose it; terry holds more water, which suits heavy spills and home use. Tell us how the towel will be used and washed and we will recommend one, or quote both side by side so you can compare them on a sample.',
+      'The word itself changes by market. In the United States buyers usually say dish towel or kitchen towel; in the United Kingdom and Australia the usual word is tea towel, which there often means a flat-woven cloth for drying glassware. Our kitchen towels are terry and waffle constructions. If your range needs a flat weave, say so in the enquiry and we will confirm what can be made before we quote, rather than send a terry towel under another name.',
+    ],
+    buyers: [
+      'Importers and distributors of kitchen textiles',
+      'Retail and e-commerce home brands building kitchen ranges',
+      'Restaurant, hotel and catering suppliers',
+      'Private-label brands that need their own labels and packaging',
+    ],
+    faqs: [
+      {
+        q: 'Terry or waffle: which is better for a kitchen towel?',
+        a: 'Waffle if fast turnaround between uses matters, as in a busy commercial kitchen: it dries faster. Terry if raw absorbency for heavy spills is the priority. Both are made in 100% cotton with a reinforced hem for daily washing.',
+      },
+      {
+        q: 'Do you make tea towels?',
+        a: 'Our kitchen towels are terry and waffle weave, which many buyers use as tea towels. In the UK a tea towel often means a flat-woven cloth instead; if that is what your range needs, tell us and we will confirm whether it can be made before quoting.',
+      },
+      {
+        q: 'What colours and finishes are available?',
+        a: 'White and ivory as standard, and a full colour range on request, with the shade approved by lab dip before bulk dyeing. Weave, colour, labels and packaging can all be set to your brief.',
+      },
+      {
+        q: 'Can kitchen towels and napkins be ordered as one programme?',
+        a: 'Yes. The back-of-house kitchen towel and the front-of-house kitchen napkin are made at the same mill, so both can be specified in one order with matching colours.',
+      },
+      {
+        q: 'What should we send for a kitchen towel quotation?',
+        a: 'Where the towel will be used, terry or waffle, the finished size, colours (a Pantone reference or a swatch), quantity per colour, how it should be packed (loose, in sets, banded or with retail labels) and the destination port.',
+      },
+      MOQ_FAQ,
+      SAMPLE_FAQ,
+    ],
+    relatedMarket: { href: '/towels/kitchen', label: 'See our kitchen towel range' },
+  },
+
+  'solutions/bath-mat-manufacturer': {
+    section: 'solutions',
+    eyebrow: 'Bath Mats',
+    seoTitle: 'Cotton Bath Mat Manufacturer in India for Hotels',
+    seoDescription:
+      'Tufted cotton bath mats from India for hotels, spas and home brands — non-slip backing, custom size and colour matched to your towels, sample-first.',
+    heading: 'Cotton bath mat manufacturer in India.',
+    lead: 'Tufted cotton bath mats with a non-slip backing for hotels, spas and retail home brands — size, colour, backing and packaging built to your brief at our partner mill in Solapur, and matched to the towels they will sit next to.',
+    meta: [
+      { label: 'Mill Direct, FOB' },
+      { label: '100% Cotton Pile' },
+      { label: 'Sample First' },
+    ],
+    intro: [
+      'On a bath mat the cotton pile is rarely what fails first. The non-slip backing is: repeated commercial washing is harder on a rubber or latex backing than on the cotton face, and a backing that has started to crack or lose its grip is a problem a hotel notices immediately. So the specification worth settling first, for any hospitality order, is the backing type and how many wash cycles it is rated to survive, ahead of pile weight.',
+      'The second is colour. A bath mat lies next to the bath towels, and a white that is a shade off reads as a mismatch in every bathroom. Our bath mats are developed alongside our bath towel ranges, so a property or a retail set can specify mats and towels as one programme with one colour standard, in white, ivory or a custom colourway.',
+      'Bath mat means two different things in the trade. A tufted mat has a cotton pile on a backing and is what we make. A terry bath mat is a heavy towel-like mat without a backing, often used in hotels on top of a tiled floor. If you need the terry kind, say so in your enquiry and we will confirm the construction before quoting.',
+    ],
+    buyers: [
+      'Hotels and resorts specifying bathroom sets',
+      'Spa and wellness operators',
+      'Retail and e-commerce home brands',
+      'Importers and distributors of bathroom textiles',
+    ],
+    faqs: [
+      {
+        q: 'What fails first on a hotel bath mat?',
+        a: 'Usually the non-slip backing, not the cotton pile. Commercial washing is harder on rubber or latex backings, so confirm the backing type and the number of wash cycles it is rated for before you compare prices.',
+      },
+      {
+        q: 'Tufted or terry bath mat: what is the difference?',
+        a: 'A tufted mat has a cotton pile on a non-slip backing, and is what we make. A terry bath mat is woven like a heavy towel and has no backing. Tell us which you need; for terry we confirm the construction before quoting.',
+      },
+      {
+        q: 'Can the bath mats match our towels?',
+        a: 'Yes. Mats are developed alongside our bath towel ranges, so colourways match order to order, and mats and towels can be specified together in one programme.',
+      },
+      {
+        q: 'What sizes and colours are available?',
+        a: 'Size is set to your brief and confirmed on quotation. Colours are white and ivory as standard, or a custom colourway on request, with private-label packaging available.',
+      },
+      {
+        q: 'What should we tell you about our laundry?',
+        a: 'The wash and dryer temperatures your laundry uses and how often a mat is changed. That decides which backing to choose, and it is the figure to check the backing against before bulk production.',
+      },
+      MOQ_FAQ,
+      SAMPLE_FAQ,
+    ],
+    relatedMarket: { href: '/towels/bath-mats', label: 'See our bath mat range' },
+  },
+
+  'solutions/beach-towel-manufacturer': {
+    section: 'solutions',
+    eyebrow: 'Beach Towels',
+    seoTitle: 'Beach Towel Manufacturer in India for Importers',
+    seoDescription:
+      'Cotton terry beach towels from India for retail brands, importers and promotional buyers — custom stripes, colours, size and branding, sample-first.',
+    heading: 'Beach towel manufacturer in India.',
+    lead: 'Cotton terry beach towels for retail brands, importers and promotional buyers — stripes, colourways, size and branding built to your brief at our partner mill in Solapur, and approved as a physical sample before bulk.',
+    meta: [
+      { label: 'Mill Direct, FOB' },
+      { label: '100% Cotton Terry' },
+      { label: 'Sample First' },
+    ],
+    intro: [
+      'A beach towel bought for a shop shelf is a different product from a pool towel bought for a resort. The resort wants a towel that survives chlorine, sun and a laundry run after every lounger session, and our hotel pool towel page covers that. A retail or promotional buyer is selling a design: the stripes, the colours, the size it opens out to and how it is folded and labelled on the shelf. That is what this page is about.',
+      'Design starts with the colourway. Stripes and solid colours are woven or dyed to your brief, and a pattern can be woven into the cloth itself as a jacquard, so it cannot crack, peel or wash out. Branding lasts longest when it is woven: a woven label or a jacquard border outlasts heat-transfer branding, which is usually the first thing to fade or crack in the sun. If your design needs a full-colour printed image, tell us, and we will confirm per design what can be made before we quote.',
+      'Timing matters more than for any other towel, because beach towels sell in one season. Work back from the date the towels must be on the shelf: sample approval, production and the sea voyage all come before it, and we confirm the lead time on quotation. A buyer selling in the southern hemisphere, where summer runs from December to February, places the order while northern mills are busiest, so planning early pays twice.',
+    ],
+    buyers: [
+      'Retail and e-commerce brands selling beach towels',
+      'Importers and distributors supplying seasonal ranges',
+      'Promotional and corporate gift buyers',
+      'Private-label brands with their own designs',
+    ],
+    faqs: [
+      {
+        q: 'How is a retail beach towel different from a resort pool towel?',
+        a: 'A resort pool towel is chosen to survive chlorine, sun and frequent laundering, usually in stripes that hide staining. A retail beach towel is chosen for its design, size and packaging. We make both in cotton terry; tell us which one you are buying.',
+      },
+      {
+        q: 'Can you make custom stripes or a woven design?',
+        a: 'Yes. Stripes, colourways, size and branding are made to your brief, and a pattern can be woven in as a jacquard rather than printed. Jacquard artwork has to be programmed into the loom, so it takes longer to sample than a stripe: allow for that in the season plan. Send artwork or a reference towel and we will develop a sample from it.',
+      },
+      {
+        q: 'Which branding lasts longest on a beach towel?',
+        a: 'Woven labels and jacquard borders. Heat-transfer branding is usually the first element to crack or fade in direct sun.',
+      },
+      {
+        q: 'When should we order for the summer season?',
+        a: 'Work back from the date the towels must reach your warehouse: allow for sample approval, production and sea freight, and add a margin. We confirm the lead time for your order on quotation, so ask for it before you fix the launch date.',
+      },
+      {
+        q: 'What size should a beach towel be?',
+        a: 'Beach towels are usually larger than bath towels, and the size is set to your brief and confirmed on quotation. State the finished size with a tolerance, because cotton terry shrinks slightly in its first washes.',
+      },
+      MOQ_FAQ,
+      SAMPLE_FAQ,
+    ],
+    relatedMarket: { href: '/solutions/hotel-pool-towels', label: 'Buying for a resort? See hotel pool towels' },
+  },
+
   'solutions/dobby-border-towel-manufacturer': {
     section: 'solutions',
     eyebrow: 'Dobby Border',
@@ -1835,11 +1988,11 @@ const CORE_SOLUTIONS = [
   'solutions/hotel-towel-manufacturer',
   'solutions/private-label-towel-manufacturer',
 ];
-// A solutions page links to every other solutions page. With a cap of 10
-// and 12 pages, the two newest (Jaipur, Solapur) fell off every list, so
+// A solutions page links to every other solutions page (15 pages, Dec
+// 2026). With an earlier cap of 10 and 12 pages, the two newest (Jaipur, Solapur) fell off every list, so
 // no landing page linked to the Solapur page at all. Raise this again if
 // the list grows past it, rather than letting new pages drop off.
-const MAX_SOLUTION_NEIGHBOURS = 12;
+const MAX_SOLUTION_NEIGHBOURS = 15;
 
 export function getRelatedLandingPages(section, slug, locale = 'en') {
   const current = `${section}/${slug}`;
