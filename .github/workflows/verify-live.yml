@@ -645,6 +645,11 @@ jobs:
             'rel="canonical" href="https://www.kiranglobal-exports.com/solutions/bath-mat-manufacturer/"'
           has /sitemap.xml "sitemap lists the kitchen page" "/solutions/kitchen-towel-manufacturer/"
 
+          echo "── Pool towel page ──"
+          has /solutions/hotel-pool-towels/ "pool page title says wholesale" "Hotel Pool Towels Wholesale"
+          has /solutions/hotel-pool-towels/ "pool page size FAQ" "What size should a hotel pool towel be?"
+          has /solutions/hotel-pool-towels/ "pool page stripes FAQ" "Are the stripes woven or printed?"
+
           echo "── HS code guide ──"
           has /updates/hs-code-for-towels-what-the-code-covers-and-how-to-confirm-it/ \
             "the HS code guide is rendered" "What the six digits fix and what they leave open"

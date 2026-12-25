@@ -1336,9 +1336,9 @@ const PAGES = {
   'solutions/hotel-pool-towels': {
     section: 'solutions',
     eyebrow: 'Pool & Resort',
-    seoTitle: 'Hotel Pool Towels: A Practical Buyer’s Guide',
+    seoTitle: 'Hotel Pool Towels Wholesale: Striped Resort Towels',
     seoDescription:
-      'What makes a hotel pool towel hold up — colourway, weight and branding that survive chlorine and sun, supplied from our partner mill in Solapur.',
+      'Wholesale hotel and resort pool towels from India — striped cotton terry that hides chlorine and sun wear, custom colours and woven branding, sample-first.',
     heading: 'Hotel pool towels: built for chlorine, sun and daily turnover.',
     lead: "A pool towel fails differently to every other towel in a hotel — usually by looking worn out long before it actually is. That gap between how it looks and how it performs is mostly a colour decision, not a fabric one, and it's the first thing worth getting right.",
     intro: [
@@ -1368,6 +1368,18 @@ const PAGES = {
       {
         q: 'Can pool towels be supplied alongside a bath towel programme from the same order?',
         a: 'Yes — pool and beach towels can be produced to match a property’s existing bath towel programme in border, branding and quality standard, or specified separately if the pool programme needs a different colourway.',
+      },
+      {
+        q: 'What size should a hotel pool towel be?',
+        a: 'Larger than the bath towel in the room, because a pool towel is also laid over a sun lounger. The size is set to your brief and confirmed on quotation: measure the loungers you have, and state the finished size with a tolerance, since cotton terry shrinks slightly in its first washes.',
+      },
+      {
+        q: 'Are the stripes woven or printed?',
+        a: 'Ask this of any supplier, because it decides how the stripes age. A stripe woven from dyed yarn goes through the whole towel and cannot wash or peel off; a printed stripe sits on the surface. We confirm how your colourway will be made on the quotation and on the sample, before bulk.',
+      },
+      {
+        q: 'What should we send for a pool towel quotation?',
+        a: 'The colourway (a photo of a towel you like, or Pantone references for each stripe), the finished size, any logo and where it goes, quantity per colourway, how the towels should be packed, and the destination port. If the pool towels must match an existing bath towel programme, send one of those towels too.',
       },
       MOQ_FAQ,
       SAMPLE_FAQ,
