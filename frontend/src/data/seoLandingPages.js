@@ -1746,6 +1746,159 @@ const PAGES = {
     relatedMarket: { href: '/solutions/hotel-pool-towels', label: 'Buying for a resort? See hotel pool towels' },
   },
 
+  'solutions/spa-towel-manufacturer': {
+    section: 'solutions',
+    eyebrow: 'Spa & Salon',
+    seoTitle: 'Spa & Salon Towels Wholesale: Manufacturer in India',
+    seoDescription:
+      'Wholesale spa and salon towels from India — soft terry, waffle, hair-wrap towels, bath sheets, robes and terry gloves in one programme, sample-first.',
+    heading: 'Spa and salon towels, wholesale from India.',
+    lead: 'Towels for day spas, hotel spas, wellness centres and hair salons, made at our partner mill in Solapur — soft terry and waffle towels, hair-wrap towels, bath sheets, bathrobes and terry gloves that can be specified as one matching programme and approved as a physical sample before bulk.',
+    meta: [
+      { label: 'Mill Direct, FOB' },
+      { label: '100% Cotton' },
+      { label: 'Sample First' },
+    ],
+    intro: [
+      'A spa towel is judged at close range. It is wrapped around bare skin straight out of a treatment, so softness and absorbency register in the first few seconds in a way that a hotel guest drying off after a shower rarely notices. That is why spas often choose a softer construction than a hotel would, such as zero-twist yarn or a waffle weave, and accept that it will not survive the very high wash counts of a full hotel laundry. Our zero-twist and waffle pages explain the trade-offs; the point here is to choose for the treatment room, not copy a hotel specification.',
+      'A salon towel does a narrower job: it wraps wet hair and wipes product off a client’s shoulders, and the salon goes through dozens in a shift. Our hair spa towel is cut and finished for turban-style wrapping, narrower and lighter than a bath towel, with a lower-pile terry that grips damp hair. Because salons use colour, bleach and other treatments, many choose a mid-tone over white so that staining shows less. If your treatments include bleach or strong chemicals, tell us, and colourfastness is checked on the sample before bulk.',
+      'Most spas buy more than one item, and the order is easier to run as one programme: treatment and hand towels, an oversized bath sheet (ours is 60 × 120 cm at 400 GSM), hair-wrap towels, bathrobes, and terry gloves for exfoliation, which are usually added to a towel or robe order rather than bought on their own. Made together, they share one colour standard, one branding method and one packing plan, which matters when a guest sees several of them in the same room.',
+    ],
+    buyers: [
+      'Day spas, hotel spas and wellness centres',
+      'Hair and beauty salons',
+      'Distributors supplying spa and salon linen',
+      'Spa and amenity brands building retail sets',
+    ],
+    faqs: [
+      {
+        q: 'What is the best towel construction for a spa?',
+        a: 'It depends on what the guest should feel and how often the towel is washed. Zero-twist feels plushest but its pile wears faster under very frequent laundering; waffle dries fast and packs flat; ringspun terry is the most durable. Tell us the treatments and the laundry routine and we will propose one, with a sample to compare.',
+      },
+      {
+        q: 'Do you make hair towels for salons?',
+        a: 'Yes. Our hair spa towel is cut and finished for turban-style wrapping: narrower and lighter than a bath towel, with a lower-pile terry and a reinforced hem. It comes in white, sage or a custom colourway, with embroidered branding on request.',
+      },
+      {
+        q: 'Are the towels bleach-proof?',
+        a: 'We do not make a general bleach-proof claim. Tell us which chemicals your salon or spa uses and how the towels are washed; colour and shade are then checked on the sample before bulk, so you see how the towel behaves before you order.',
+      },
+      {
+        q: 'Can towels, robes and gloves be ordered as one spa programme?',
+        a: 'Yes. Spa towels, bath sheets, hair towels, bathrobes and terry gloves can be specified together with one colour standard and one branding method. Gloves are usually added to a towel or robe order, which also helps meet the minimum quantity.',
+      },
+      {
+        q: 'What should we send for a spa or salon towel quotation?',
+        a: 'Each item you need with its size, the feel you want (plush, light, quick-drying), colours, any logo and where it goes, quantity per item and colour, how the towels are laundered, and the destination port.',
+      },
+      MOQ_FAQ,
+      SAMPLE_FAQ,
+    ],
+    relatedMarket: { href: '/towels/bathrobe-spa', label: 'See our bathrobe and spa range' },
+  },
+
+  'solutions/waffle-towel-manufacturer': {
+    section: 'solutions',
+    eyebrow: 'Waffle Towels',
+    seoTitle: 'Waffle Towel Manufacturer in India: Wholesale & Custom',
+    seoDescription:
+      'Cotton waffle weave towels from India for spas, retail brands and kitchens — fast-drying, flat-packing, custom size, colour and branding, sample-first.',
+    heading: 'Waffle towel manufacturer in India.',
+    lead: 'Cotton waffle weave towels for spas, wellness and retail home brands, and waffle kitchen towels for food service — size, colour, branding and packaging built to your brief at our partner mill in Solapur, and approved as a physical sample before bulk.',
+    meta: [
+      { label: 'Mill Direct, FOB' },
+      { label: '100% Cotton' },
+      { label: 'Sample First' },
+    ],
+    intro: [
+      'The honeycomb grid of a waffle weave is not just a texture. It exposes more of the fabric to the air than a flat weave or a terry loop pile does, which is why a waffle towel dries faster on the line and folds flatter in a spa cabinet, a gym bag or a retail box. What it gives up is absorbency per square centimetre, because there is less pile to hold water. So waffle is the right towel where dry time and pack size matter more than maximum absorbency, and the wrong one for a heavy-use hotel bath programme, where terry is still the better choice.',
+      'There are two waffle constructions to choose between. A full waffle weave is light and flat on both sides. A one-side waffle terry has a waffle face and a terry back, which keeps some of the absorbency of terry while still drying faster. Tell us how the towel will be used and we will recommend one, or quote both so you can compare them on a sample.',
+      'The same weave is used in kitchens, where a waffle towel turns around faster between uses than terry, so a busy commercial kitchen often prefers it. Our kitchen towel page covers that range. For spa and retail ranges, waffle towels can be made in white, ivory or a custom colourway, with labels and packaging to your brief.',
+    ],
+    buyers: [
+      'Spa and wellness operators',
+      'Retail and e-commerce home brands',
+      'Restaurant and food-service suppliers (waffle kitchen towels)',
+      'Importers and distributors of cotton towels',
+    ],
+    faqs: [
+      {
+        q: 'Are waffle towels better than terry towels?',
+        a: 'Not better, different. Waffle dries faster and packs flatter; terry holds more water. Choose waffle where quick drying and pack size matter, such as spas, travel and kitchen use, and terry for heavy-use hotel bathrooms.',
+      },
+      {
+        q: 'What is a one-side waffle terry towel?',
+        a: 'A towel with a waffle face on one side and terry on the other. It keeps more absorbency than a full waffle weave while still drying faster than a full terry towel.',
+      },
+      {
+        q: 'Do you make waffle kitchen towels and tea towels?',
+        a: 'Yes, our kitchen towel range includes waffle weave, which dries faster between uses in a busy kitchen. See the kitchen towel page for that range.',
+      },
+      {
+        q: 'What colours and branding are available?',
+        a: 'White and ivory as standard, or a custom colourway on request, with the shade approved before bulk dyeing. Size, colour, branding and packaging are set to your brief.',
+      },
+      {
+        q: 'What should we send for a waffle towel quotation?',
+        a: 'Full waffle or one-side waffle terry, the finished size, colours, any logo or label, quantity per size and colour, how the towels should be packed, and the destination port.',
+      },
+      MOQ_FAQ,
+      SAMPLE_FAQ,
+    ],
+    relatedMarket: { href: '/towels/waffle', label: 'See our waffle towel range' },
+  },
+
+  'solutions/custom-logo-towels': {
+    section: 'solutions',
+    eyebrow: 'Logo Towels',
+    seoTitle: 'Custom Logo Towels in Bulk: Woven, Embroidered, Jacquard',
+    seoDescription:
+      'Custom logo towels in bulk from India for hotels, clubs, gyms and corporate buyers — woven label, embroidery, jacquard or heat transfer, sample-first.',
+    heading: 'Custom logo towels in bulk.',
+    lead: 'Cotton towels carrying your logo for hotels, resorts, clubs, gyms and corporate buyers — the branding method, towel, colour and packing chosen to your brief at our partner mill in Solapur, and approved as a physical sample before bulk.',
+    meta: [
+      { label: 'Mill Direct, FOB' },
+      { label: '100% Cotton Terry' },
+      { label: 'Sample First' },
+    ],
+    intro: [
+      'There are four ways to put a logo on a towel, and they are not interchangeable. A woven label is made on a separate small loom and sewn on: it is the most durable and the most expensive to set up. Embroidery sits in the middle on both cost and durability, and can pucker the terry pile slightly around a dense design. A jacquard logo is woven into the towel itself, so it cannot crack, peel or fade, but the artwork has to be programmed into the loom and takes longer to sample. Heat transfer is the cheapest and fastest to sample, and the first to show wear after repeated commercial washing.',
+      'The right method follows from how the towel will be used. A hotel or club towel that goes through a commercial laundry hundreds of times needs a woven or jacquard logo; a pool or beach towel in the sun also does better with woven branding. A promotional or event towel used a handful of times can carry a printed or heat-transfer logo. We tell you which fits your quantity and budget rather than defaulting to whichever is easiest to produce.',
+      'If you are building your own retail brand, with labels, swing tags and retail packaging, our private label page covers that. This page is for buyers who need a logo on a towel they will use or give away: hotels, resorts, spas, golf and sports clubs, gyms, and corporate gift buyers.',
+    ],
+    buyers: [
+      'Hotels, resorts and spas',
+      'Golf, sports and leisure clubs and gyms',
+      'Corporate gift and promotional buyers',
+      'Distributors supplying branded towel programmes',
+    ],
+    faqs: [
+      {
+        q: 'Which logo method lasts longest on a towel?',
+        a: 'A jacquard logo woven into the towel, or a woven label, lasts longest through commercial washing. Embroidery is in the middle. Heat transfer wears first.',
+      },
+      {
+        q: 'Embroidered or jacquard logo: which should we choose?',
+        a: 'Embroidery suits smaller logos and shorter set-up, and can pucker the pile slightly around dense designs. Jacquard builds the logo into the weave, so it cannot crack or peel, but the artwork takes longer to sample because it is programmed into the loom.',
+      },
+      {
+        q: 'Can you put our logo on pool, beach or gym towels?',
+        a: 'Yes. Logos can go on bath, hand, pool and beach towels and other towels in our range. For pool and beach towels, woven labels and jacquard borders hold up best in sun and chlorine.',
+      },
+      {
+        q: 'What artwork do you need?',
+        a: 'Your logo as a vector file (AI, EPS, PDF or SVG), the colours as Pantone references, the logo size and where it goes on the towel. We confirm on the sample how the artwork will look in the chosen method.',
+      },
+      {
+        q: 'What is the difference between logo towels and private label?',
+        a: 'Logo towels carry your logo on a towel you will use or give away. Private label means producing a towel range under your own retail brand, with labels and packaging for sale; see our private label page for that.',
+      },
+      MOQ_FAQ,
+      SAMPLE_FAQ,
+    ],
+    relatedMarket: { href: '/towels/logo-custom', label: 'See our custom logo towel range' },
+  },
+
   'solutions/dobby-border-towel-manufacturer': {
     section: 'solutions',
     eyebrow: 'Dobby Border',
@@ -2000,11 +2153,11 @@ const CORE_SOLUTIONS = [
   'solutions/hotel-towel-manufacturer',
   'solutions/private-label-towel-manufacturer',
 ];
-// A solutions page links to every other solutions page (15 pages, Dec
+// A solutions page links to every other solutions page (18 pages, Dec
 // 2026). With an earlier cap of 10 and 12 pages, the two newest (Jaipur, Solapur) fell off every list, so
 // no landing page linked to the Solapur page at all. Raise this again if
 // the list grows past it, rather than letting new pages drop off.
-const MAX_SOLUTION_NEIGHBOURS = 15;
+const MAX_SOLUTION_NEIGHBOURS = 18;
 
 export function getRelatedLandingPages(section, slug, locale = 'en') {
   const current = `${section}/${slug}`;

@@ -83,6 +83,11 @@ export const CONSOLIDATED_UPDATES = {
   'kitchen-towel-exporter-in-india-cotton-kitchen-towels-for-importers': '/solutions/kitchen-towel-manufacturer',
   'cotton-bath-mat-manufacturer-in-india': '/solutions/bath-mat-manufacturer',
   'beach-towel-exports-from-india-cotton-beach-and-pool-towels-for-importers': '/solutions/beach-towel-manufacturer',
+  // Spa and salon, waffle and logo towels (pages added 25 Dec 2026)
+  'spa-towels-wholesale': '/solutions/spa-towel-manufacturer',
+  'salon-towel-supplier-in-india': '/solutions/spa-towel-manufacturer',
+  'waffle-towel-manufacturer-in-india': '/solutions/waffle-towel-manufacturer',
+  'jacquard-towels-in-india-woven-logo-vs-print-vs-embroidery': '/solutions/custom-logo-towels',
   // Country and city posts
   'terry-towel-supplier-for-new-york-hotels-importers-made-in-india': '/export/usa-cotton-towel-supplier',
   'bath-towel-supplier-for-london-hotels-retailers-made-in-india': '/export/uk-cotton-towel-supplier',

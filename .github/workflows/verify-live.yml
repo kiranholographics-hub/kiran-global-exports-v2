@@ -650,6 +650,18 @@ jobs:
           has /solutions/hotel-pool-towels/ "pool page size FAQ" "What size should a hotel pool towel be?"
           has /solutions/hotel-pool-towels/ "pool page stripes FAQ" "Are the stripes woven or printed?"
 
+          echo "── Spa, waffle and logo towel pages ──"
+          has /solutions/spa-towel-manufacturer/ "spa page title" "Spa &amp; Salon Towels Wholesale"
+          has /solutions/spa-towel-manufacturer/ "spa page hair towel FAQ" "Do you make hair towels for salons?"
+          has /solutions/waffle-towel-manufacturer/ "waffle page title" "Waffle Towel Manufacturer in India"
+          has /solutions/waffle-towel-manufacturer/ "waffle page one-side FAQ" "What is a one-side waffle terry towel?"
+          has /solutions/custom-logo-towels/ "logo page title" "Custom Logo Towels in Bulk"
+          has /solutions/custom-logo-towels/ "logo page links to private label" "/solutions/private-label-towel-manufacturer"
+          has /updates/spa-towels-wholesale/ "spa post canonical = spa page" \
+            'rel="canonical" href="https://www.kiranglobal-exports.com/solutions/spa-towel-manufacturer/"'
+          has /sitemap.xml "sitemap lists the logo page" "/solutions/custom-logo-towels/"
+          lacks /sitemap.xml "sitemap drops the spa post" "/updates/spa-towels-wholesale/"
+
           echo "── HS code guide ──"
           has /updates/hs-code-for-towels-what-the-code-covers-and-how-to-confirm-it/ \
             "the HS code guide is rendered" "What the six digits fix and what they leave open"

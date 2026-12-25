@@ -48,6 +48,8 @@ const ARTICLE_GUIDES = [
       'export/italy-cotton-towel-supplier',
       'export/israel-cotton-towel-supplier',
       'solutions/kitchen-towel-manufacturer',
+      'solutions/waffle-towel-manufacturer',
+      'solutions/spa-towel-manufacturer',
     ],
   },
   {
@@ -94,6 +96,7 @@ const ARTICLE_GUIDES = [
       'export/spain-cotton-towel-supplier',
       'export/mexico-cotton-towel-supplier',
       'export/colombia-cotton-towel-supplier',
+      'solutions/spa-towel-manufacturer',
     ],
   },
   {
@@ -108,6 +111,7 @@ const ARTICLE_GUIDES = [
       'export/france-cotton-towel-supplier',
       'solutions/kitchen-towel-manufacturer',
       'solutions/bath-mat-manufacturer',
+      'solutions/custom-logo-towels',
     ],
   },
   {
@@ -199,6 +203,7 @@ const ARTICLE_GUIDES = [
       'export/brazil-cotton-towel-supplier',
       'solutions/kitchen-towel-manufacturer',
       'solutions/bath-mat-manufacturer',
+      'solutions/waffle-towel-manufacturer',
     ],
   },
   {
@@ -378,6 +383,7 @@ const ARTICLE_GUIDES = [
       'solutions/hotel-pool-towels',
       'solutions/dobby-border-towel-manufacturer',
       'solutions/beach-towel-manufacturer',
+      'solutions/custom-logo-towels',
     ],
   },
   {
@@ -453,6 +459,7 @@ const ARTICLE_GUIDES = [
       'solutions/hotel-towel-manufacturer',
       'solutions/private-label-towel-manufacturer',
       'export/uae-cotton-towel-supplier',
+      'solutions/spa-towel-manufacturer',
     ],
   },
   {
