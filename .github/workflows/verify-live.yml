@@ -662,6 +662,18 @@ jobs:
           has /sitemap.xml "sitemap lists the logo page" "/solutions/custom-logo-towels/"
           lacks /sitemap.xml "sitemap drops the spa post" "/updates/spa-towels-wholesale/"
 
+          echo "── Bath, hand/face, one side terry, jacquard, bamboo, coloured pages ──"
+          has /solutions/bath-towel-manufacturer/ "bath towel page title" "Bath Towel Manufacturer in India"
+          has /solutions/bath-towel-manufacturer/ "bath towel page bath sheet size" "60 × 120 cm"
+          has /solutions/hand-face-towels-wholesale/ "hand towel page title" "Hand Towels &amp; Face Towels Wholesale"
+          has /solutions/one-side-terry-towel-manufacturer/ "one side terry page title" "One Side Terry Towel Manufacturer in India"
+          has /solutions/jacquard-towel-manufacturer/ "jacquard page title" "Jacquard Towel Manufacturer in India"
+          has /solutions/bamboo-towel-manufacturer/ "bamboo page names viscose" "bamboo viscose"
+          has /solutions/coloured-towel-manufacturer/ "coloured page title" "Coloured Towels Wholesale"
+          has /updates/bath-sheet-manufacturer-in-india/ "bath sheet post canonical = bath towel page" \
+            'rel="canonical" href="https://www.kiranglobal-exports.com/solutions/bath-towel-manufacturer/"'
+          has /sitemap.xml "sitemap lists the coloured page" "/solutions/coloured-towel-manufacturer/"
+
           echo "── HS code guide ──"
           has /updates/hs-code-for-towels-what-the-code-covers-and-how-to-confirm-it/ \
             "the HS code guide is rendered" "What the six digits fix and what they leave open"

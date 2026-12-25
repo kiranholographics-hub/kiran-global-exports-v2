@@ -1899,6 +1899,312 @@ const PAGES = {
     relatedMarket: { href: '/towels/logo-custom', label: 'See our custom logo towel range' },
   },
 
+  'solutions/bath-towel-manufacturer': {
+    section: 'solutions',
+    eyebrow: 'Bath Towels',
+    seoTitle: 'Bath Towel Manufacturer in India: Towels & Bath Sheets',
+    seoDescription:
+      'Cotton bath towels and bath sheets from India for hotels, retailers and importers — ringspun or zero-twist terry, custom size, GSM, colour, sample-first.',
+    heading: 'Bath towel manufacturer in India.',
+    lead: 'Cotton bath towels and bath sheets for hotels, retail brands and importers, woven at our partner mill V P Mundada in Solapur — construction, size, weight, colour and border built to your brief, and approved as a physical sample before bulk.',
+    meta: [
+      { label: 'Mill Direct, FOB' },
+      { label: '100% Cotton Terry' },
+      { label: 'Sample First' },
+    ],
+    intro: [
+      'Most bath towel orders start with the yarn. Our standard bath towel is woven from ringspun cotton, combed and twisted tighter than carded cotton, which is what lets it go through hundreds of commercial wash cycles without the pile matting down. It is the workhorse of the range: not the softest towel we make, but the one that still looks and feels right after a year of hotel laundry. If softness on the first touch matters more than wash life, as in a retail or spa range, the zero-twist towel is softer, and our zero-twist page explains the trade-off.',
+      'A bath sheet is not a scaled-up bath towel. Ours is 60 × 120 cm at 400 GSM, large enough to wrap a full adult torso, which a standard bath towel does not. 400 GSM keeps it substantial without making it slow to dry, which matters more at this size because a heavier sheet takes noticeably longer through a hotel dryer. Bath sheets are usually specified by five-star and boutique properties, where guests notice towel size as a sign of quality.',
+      'Everything else is set to your brief: the finished size of each item, GSM, white, ivory or a custom colour, a dobby border, and how the towels are folded and packed. For a hotel, bath towels, bath sheets, hand towels, face towels and bath mats are usually ordered together so that they match in one bathroom; our hotel towel page covers that programme.',
+    ],
+    buyers: [
+      'Hotels, resorts and hotel suppliers',
+      'Retail and e-commerce home brands',
+      'Importers and wholesalers of cotton towels',
+      'Private-label brands with their own specification',
+    ],
+    faqs: [
+      {
+        q: 'What is the difference between a bath towel and a bath sheet?',
+        a: 'Size, mainly. Our bath sheet is 60 × 120 cm at 400 GSM and wraps a full adult torso; a bath towel is smaller. Bath towel sizes are set to your brief and confirmed on quotation.',
+      },
+      {
+        q: 'Ringspun or zero-twist: which bath towel should we choose?',
+        a: 'Ringspun for durability through commercial laundering, which is why hotels choose it. Zero-twist for softness on the first touch, which suits retail and spa ranges; its pile wears faster under very frequent industrial washing.',
+      },
+      {
+        q: 'What GSM should a bath towel be?',
+        a: 'It depends on the market and how the towel is washed. Our bath sheet is 400 GSM; for bath towels the weight is set to your brief and confirmed on quotation. Our GSM guide explains how to choose.',
+      },
+      {
+        q: 'Can bath towels be made in our colours?',
+        a: 'Yes. White and ivory are standard, and custom colours are dyed to your reference after a lab dip is approved, so later orders match the first.',
+      },
+      {
+        q: 'What should we send for a bath towel quotation?',
+        a: 'Each item with its finished size, the GSM or feel you want, colours, border or logo, quantity per size and colour, how the towels are packed, and the destination port.',
+      },
+      MOQ_FAQ,
+      SAMPLE_FAQ,
+    ],
+    relatedMarket: { href: '/towels/bath-towels', label: 'See our bath towel range' },
+  },
+
+  'solutions/hand-face-towels-wholesale': {
+    section: 'solutions',
+    eyebrow: 'Hand & Face Towels',
+    seoTitle: 'Hand Towels & Face Towels Wholesale from India',
+    seoDescription:
+      'Wholesale cotton hand towels and face towels from India for hotels, gyms, salons and retailers — matched to your bath towels, custom size and colour.',
+    heading: 'Hand towels and face towels, wholesale from India.',
+    lead: 'Cotton terry hand towels and face towels for hotels, spas, salons and retail ranges, woven at our partner mill V P Mundada in Solapur — size, weight, colour and border set to your brief, and matched to the bath towels they are used with.',
+    meta: [
+      { label: 'Mill Direct, FOB' },
+      { label: '100% Cotton Terry' },
+      { label: 'Sample First' },
+    ],
+    intro: [
+      'Hand towels and face towels are changed often and used at close range, so two things matter more than on a bath towel. The first is that they match the bath towels exactly, in shade, border and feel, because a guest sees them side by side. The second is that housekeeping can tell them apart at a glance when several sizes come back from the laundry together; a woven dobby border in a different width, or a different border design, does that job.',
+      'Most buyers order hand and face towels as part of a set with bath towels, bath sheets and bath mats, and they are easier to make that way: one yarn, one colour standard, one lab dip. They can also be ordered on their own, for example by a salon or gym that needs a large number of small towels, or by a retailer adding a hand towel to an existing bath range. In that case send one of the existing towels, and we match the new item to it.',
+      'Size and weight are set to your brief and confirmed on quotation. Tell us what the towel is for (guest bathroom, salon station, gym, kitchen) and how often it is washed, and we will suggest a weight that dries fast enough for your laundry cycle.',
+    ],
+    buyers: [
+      'Hotels, resorts and hotel suppliers',
+      'Spas, salons and gyms',
+      'Retail and e-commerce home brands',
+      'Importers and wholesalers of cotton towels',
+    ],
+    faqs: [
+      {
+        q: 'Can hand and face towels match our existing bath towels?',
+        a: 'Yes. Send one of your bath towels or its specification, and the hand and face towels are developed to match in colour, border and feel, with the shade approved by lab dip before bulk dyeing.',
+      },
+      {
+        q: 'How does housekeeping tell face, hand and bath towels apart?',
+        a: 'Usually by the border. A woven dobby border in a different width or design for each size makes them easy to sort when they come back from the laundry together.',
+      },
+      {
+        q: 'Can we order only hand towels or face towels?',
+        a: 'Yes. They are often part of a bath set, but they can be ordered on their own, for example for a salon, gym or a retail range.',
+      },
+      {
+        q: 'What sizes and weights are available?',
+        a: 'Sizes and GSM are set to your brief and confirmed on quotation. Tell us how the towel is used and washed, and we will suggest a weight.',
+      },
+      {
+        q: 'What should we send for a quotation?',
+        a: 'The finished size of each item, GSM or the feel you want, colours, border or logo, quantity per size and colour, how they are packed, and the destination port.',
+      },
+      MOQ_FAQ,
+      MATCH_FAQ,
+    ],
+    relatedMarket: { href: '/solutions/hotel-towel-manufacturer', label: 'See the full hotel towel programme' },
+  },
+
+  'solutions/one-side-terry-towel-manufacturer': {
+    section: 'solutions',
+    eyebrow: 'One Side Terry',
+    seoTitle: 'One Side Terry Towel Manufacturer in India',
+    seoDescription:
+      'One side terry towels from India — terry loop on one face, smooth flat weave on the other, thinner and flatter than double-sided terry, made to your spec.',
+    heading: 'One side terry towel manufacturer in India.',
+    lead: 'Cotton towels with terry loops on one face and a smooth flat weave on the other, woven at our partner mill V P Mundada in Solapur for hotels, spas and retail ranges — size, colour and branding set to your brief, and approved as a sample before bulk.',
+    meta: [
+      { label: 'Mill Direct, FOB' },
+      { label: '100% Cotton' },
+      { label: 'Sample First' },
+    ],
+    intro: [
+      'Standard terry has loop pile on both faces. A one side terry towel keeps the loops on one side, for absorbency, and finishes the other side in a flat, smooth weave. That makes it noticeably thinner and easier to fold flat than double-sided terry of the same weight, which is why hotels with a minimal, low-bulk bathroom often choose it, and why it packs well for retail and travel.',
+      'The trade-off is absorbency. With loops on only one side, the towel has roughly half the absorbent surface of a fully double-sided towel. So it suits a display, amenity or hand-towel role better than the main bath towel in a busy hotel. If you need a light towel that dries fast with some terry feel, compare it with a one-side waffle terry, which has a waffle face instead of a flat one; our waffle page covers that construction.',
+      'The smooth face is also a good surface for branding, because embroidery and labels sit flatter on it than on loop pile. One side terry towels are made in white, ivory or a custom colourway, with size and branding set to your brief.',
+    ],
+    buyers: [
+      'Hotels and resorts with a minimal bathroom style',
+      'Spa and wellness operators',
+      'Retail and travel brands that need a flat-packing towel',
+      'Importers and wholesalers of cotton towels',
+    ],
+    faqs: [
+      {
+        q: 'What is a one side terry towel?',
+        a: 'A cotton towel with terry loops on one face and a smooth, flat weave on the other. It is thinner and folds flatter than double-sided terry of the same weight.',
+      },
+      {
+        q: 'Is a one side terry towel as absorbent as normal terry?',
+        a: 'No. It has roughly half the absorbent surface of a double-sided towel, so it suits hand, amenity and display use better than the main bath towel in a busy hotel.',
+      },
+      {
+        q: 'One side terry or waffle: which is better?',
+        a: 'One side terry keeps a terry feel on one face; a waffle or one-side waffle terry towel dries faster and packs flatter still. Tell us how the towel is used and we will suggest one, or sample both.',
+      },
+      {
+        q: 'Can you put a logo on a one side terry towel?',
+        a: 'Yes. The smooth face is a good surface for embroidery or a woven label. Branding, size and colour are set to your brief.',
+      },
+      {
+        q: 'What should we send for a quotation?',
+        a: 'The finished size, colours, any logo and where it goes, quantity per size and colour, how the towels are packed, and the destination port.',
+      },
+      MOQ_FAQ,
+      SAMPLE_FAQ,
+    ],
+    relatedMarket: { href: '/towels/bath-towels', label: 'See our bath towel range' },
+  },
+
+  'solutions/jacquard-towel-manufacturer': {
+    section: 'solutions',
+    eyebrow: 'Jacquard Towels',
+    seoTitle: 'Jacquard Towel Manufacturer in India: Wholesale',
+    seoDescription:
+      'Woven jacquard cotton towels from India for retail, hotel and private-label ranges — the pattern is built into the weave, so it cannot crack or wash out.',
+    heading: 'Jacquard towel manufacturer in India.',
+    lead: 'Cotton towels with the pattern woven into the cloth on a jacquard loom, for retail brands, hotels and private-label ranges — artwork, size, colour and branding developed to your brief at our partner mill V P Mundada in Solapur, a town long known for jacquard and dobby weaving.',
+    meta: [
+      { label: 'Mill Direct, FOB' },
+      { label: '100% Cotton' },
+      { label: 'Sample First' },
+    ],
+    intro: [
+      'A jacquard loom changes which threads sit on top at each point of the weave, so the pattern is built into the structure of the towel. There is no ink or dye layer on the surface to crack, peel or fade unevenly, as a printed pattern eventually does. That is the whole case for jacquard over print for a retail or private-label towel meant to last: the pattern is as durable as the towel itself.',
+      'The trade-off is development time. A jacquard pattern has to be programmed into the loom, so custom artwork takes longer to sample than a printed design. Plan for it: send the artwork early, approve the sample, then fix the delivery date. Once the pattern is set up, repeat orders run from the same programme, which keeps later orders consistent with the first.',
+      'Jacquard is used in two ways. A retail or private-label range uses an all-over pattern or a woven design as the product itself. A hotel or club uses a jacquard border or a woven name as its branding, which lasts through commercial laundering better than heat transfer; our custom logo towel page covers that use. A dobby border, a simpler woven band, is the other common choice for hotels, and has its own page.',
+    ],
+    buyers: [
+      'Retail and e-commerce home brands',
+      'Private-label brands with their own designs',
+      'Hotels, resorts and clubs wanting woven branding',
+      'Importers and wholesalers of patterned towels',
+    ],
+    faqs: [
+      {
+        q: 'What is a jacquard towel?',
+        a: 'A towel whose pattern is woven into the cloth on a jacquard loom, rather than printed on the surface. The pattern cannot crack, peel or wash out.',
+      },
+      {
+        q: 'Jacquard or printed towels: which should we choose?',
+        a: 'Jacquard for a towel meant to last and be washed often; a printed design for a full-colour image or a short promotional run. Jacquard takes longer to sample because the artwork is programmed into the loom.',
+      },
+      {
+        q: 'Can you weave our own design or logo?',
+        a: 'Yes. Custom jacquard artwork, size, colour and branding are developed to your brief. Send your artwork as a vector file with Pantone references, and we develop a sample from it.',
+      },
+      {
+        q: 'What is the difference between a jacquard and a dobby border?',
+        a: 'A dobby border is a simpler woven band, common on hotel towels. A jacquard border or pattern can carry a detailed design or a name. Both are woven in, not printed.',
+      },
+      {
+        q: 'What should we send for a quotation?',
+        a: 'Your artwork or a reference towel, the finished size, colours, quantity per design and colour, how the towels are packed, and the destination port.',
+      },
+      MOQ_FAQ,
+      SAMPLE_FAQ,
+    ],
+    relatedMarket: { href: '/towels/jacquard', label: 'See our jacquard towel range' },
+  },
+
+  'solutions/bamboo-towel-manufacturer': {
+    section: 'solutions',
+    eyebrow: 'Bamboo Towels',
+    seoTitle: 'Bamboo Cotton Towel Manufacturer in India',
+    seoDescription:
+      'Bamboo-cotton blend towels from India for spa, wellness and retail ranges — composition confirmed per order so your label is accurate, sample-first.',
+    heading: 'Bamboo cotton towel manufacturer in India.',
+    lead: 'Bamboo-cotton blend towels for spa, wellness and retail brands, made at our partner mill V P Mundada in Solapur — composition, size, colour and branding set to your brief, with the exact blend confirmed per order so the product can be labelled accurately.',
+    meta: [
+      { label: 'Mill Direct, FOB' },
+      { label: 'Blend Confirmed per Order' },
+      { label: 'Sample First' },
+    ],
+    intro: [
+      'Most textiles sold as bamboo, ours included, use bamboo viscose. The bamboo plant is pulped and chemically processed into a rayon-type fibre; it is not spun from raw bamboo the way cotton is spun from raw cotton. That is standard across the industry and not a defect, but it decides how the towel can be described where you sell it, and it is where most bamboo products get into trouble.',
+      'In the United States, Canada, the European Union and the United Kingdom, the fibre on the label has to be named for what it is, which for bamboo viscose means viscose or rayon, with bamboo named only as its source. Claims such as natural, eco-friendly or antibacterial need evidence. Our guide on what a bamboo towel label must say sets out the rules market by market, with the cases regulators have brought.',
+      'So the composition is the first thing we confirm on every order: the blend ratio of bamboo viscose to cotton and how the fibre was processed, in writing, so your product listing and care label can be accurate rather than aspirational. Size, colour and branding are then set to your brief, and the towel is approved as a sample before bulk.',
+    ],
+    buyers: [
+      'Spa and wellness operators',
+      'Retail and e-commerce home brands',
+      'Private-label brands launching a bamboo range',
+      'Importers and wholesalers of speciality towels',
+    ],
+    faqs: [
+      {
+        q: 'Are bamboo towels made from bamboo fibre?',
+        a: 'Almost always from bamboo viscose: bamboo pulp processed into a rayon-type fibre, then blended with cotton. Ours are bamboo-cotton blends, and the exact composition is confirmed per order.',
+      },
+      {
+        q: 'What should the label on a bamboo towel say?',
+        a: 'The fibre content by its generic name, such as viscose or rayon made from bamboo, with percentages. Our guide on bamboo towel labels covers the US, Canadian, EU and UK rules.',
+      },
+      {
+        q: 'What blend ratio do you make?',
+        a: 'The composition is set to your brief and confirmed in writing per order, so your label matches what is in the towel.',
+      },
+      {
+        q: 'Can bamboo towels be made in our colours and with our logo?',
+        a: 'Yes. Composition, size, colour and branding are available to your brief, with the shade approved before bulk.',
+      },
+      {
+        q: 'What should we send for a quotation?',
+        a: 'The blend you want, the finished size, colours, any logo, quantity per size and colour, how the towels are packed, the market where they will be sold, and the destination port.',
+      },
+      MOQ_FAQ,
+      SAMPLE_FAQ,
+    ],
+    relatedMarket: { href: '/towels/bamboo-specialty', label: 'See our bamboo and speciality range' },
+  },
+
+  'solutions/coloured-towel-manufacturer': {
+    section: 'solutions',
+    eyebrow: 'Coloured Towels',
+    seoTitle: 'Coloured Towels Wholesale: Custom Dyed Towels from India',
+    seoDescription:
+      'Coloured cotton towels wholesale from India, dyed to your Pantone reference — reactive piece-dyed terry, lab dip approval, colour matched on every reorder.',
+    heading: 'Coloured towels, dyed to your shade.',
+    lead: 'Cotton terry towels in any colour for retail brands, hotels, spas and private-label ranges, dyed at our partner mill V P Mundada in Solapur to your Pantone reference, with the shade approved by lab dip before bulk dyeing.',
+    meta: [
+      { label: 'Pantone Matching' },
+      { label: '100% Cotton Terry' },
+      { label: 'Lab Dip First' },
+    ],
+    intro: [
+      'Our plain-dyed towels are piece-dyed with reactive dyes. Reactive dyes bond chemically to the cotton fibre rather than sitting on it as a coating, as pigment dyes do. The difference shows after the twentieth commercial wash, when a reactive-dyed towel is still close to its original shade and a pigment-dyed one has visibly dulled. That is why plain-dyed terry is the standard choice for retail and private-label ranges that need a colour to still match the approval sample a year into a repeat-order relationship.',
+      'The colour is fixed before production, not after. You send a Pantone reference or a physical swatch; the mill dyes small lab dips to it, you approve one, and bulk dyeing is matched to that approved dip. Every later order is checked against the same standard, so the second container matches the first. Our lab dip guide explains the steps and what to check when the dips arrive.',
+      'Two other decisions sit next to the colour. Whether the towel is piece-dyed (the woven cloth is dyed) or yarn-dyed (the yarn is dyed before weaving, which is how stripes, coloured borders and woven designs are made) is explained in our dyeing guide. And if your laundry uses chlorine bleach, say so: a coloured towel and a bleach cycle are a poor match, and it is better to decide that before you choose the shade.',
+    ],
+    buyers: [
+      'Retail and e-commerce home brands',
+      'Private-label brands with their own colour palette',
+      'Hotels, spas and salons using coloured towels',
+      'Importers and wholesalers of cotton towels',
+    ],
+    faqs: [
+      {
+        q: 'Can you dye towels to our Pantone colour?',
+        a: 'Yes. Send a Pantone reference or a swatch; lab dips are dyed to it, and bulk is matched to the dip you approve. Full Pantone matching is available for private-label colour development.',
+      },
+      {
+        q: 'Will the colour stay the same after washing?',
+        a: 'Our plain-dyed towels use reactive dyes, which bond to the cotton fibre and hold their shade through commercial washing far better than pigment dyes. Tell us how the towels will be washed, and colour is checked on the sample.',
+      },
+      {
+        q: 'Will a reorder match the first order?',
+        a: 'Every batch is checked against the approved lab dip and sample, so later orders match the first. Keep one approved towel as your reference.',
+      },
+      {
+        q: 'Piece-dyed or yarn-dyed: what is the difference?',
+        a: 'Piece-dyed towels are dyed after weaving, for solid colours. Yarn-dyed towels are woven from dyed yarn, which is how stripes, coloured borders and woven designs are made. Our dyeing guide explains both.',
+      },
+      {
+        q: 'What should we send for a quotation?',
+        a: 'Pantone references or swatches for each colour, the finished size, GSM or feel, quantity per size and colour, any logo, how the towels are packed, and the destination port.',
+      },
+      MOQ_FAQ,
+      SAMPLE_FAQ,
+    ],
+    relatedMarket: { href: '/solutions/private-label-towel-manufacturer', label: 'Building your own range? See private label' },
+  },
+
   'solutions/dobby-border-towel-manufacturer': {
     section: 'solutions',
     eyebrow: 'Dobby Border',
@@ -2153,11 +2459,11 @@ const CORE_SOLUTIONS = [
   'solutions/hotel-towel-manufacturer',
   'solutions/private-label-towel-manufacturer',
 ];
-// A solutions page links to every other solutions page (18 pages, Dec
+// A solutions page links to every other solutions page (24 pages, Dec
 // 2026). With an earlier cap of 10 and 12 pages, the two newest (Jaipur, Solapur) fell off every list, so
 // no landing page linked to the Solapur page at all. Raise this again if
 // the list grows past it, rather than letting new pages drop off.
-const MAX_SOLUTION_NEIGHBOURS = 18;
+const MAX_SOLUTION_NEIGHBOURS = 24;
 
 export function getRelatedLandingPages(section, slug, locale = 'en') {
   const current = `${section}/${slug}`;

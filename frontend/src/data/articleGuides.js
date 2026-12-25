@@ -34,6 +34,8 @@ const ARTICLE_GUIDES = [
       'export/qatar-cotton-towel-supplier',
       'export/france-cotton-towel-supplier',
       'solutions/bath-mat-manufacturer',
+      'solutions/bath-towel-manufacturer',
+      'solutions/hand-face-towels-wholesale',
     ],
   },
   {
@@ -50,6 +52,8 @@ const ARTICLE_GUIDES = [
       'solutions/kitchen-towel-manufacturer',
       'solutions/waffle-towel-manufacturer',
       'solutions/spa-towel-manufacturer',
+      'solutions/bath-towel-manufacturer',
+      'solutions/one-side-terry-towel-manufacturer',
     ],
   },
   {
@@ -84,6 +88,8 @@ const ARTICLE_GUIDES = [
       'export/qatar-cotton-towel-supplier',
       'export/poland-cotton-towel-supplier',
       'export/peru-cotton-towel-supplier',
+      'solutions/bath-towel-manufacturer',
+      'solutions/hand-face-towels-wholesale',
     ],
   },
   {
@@ -112,6 +118,8 @@ const ARTICLE_GUIDES = [
       'solutions/kitchen-towel-manufacturer',
       'solutions/bath-mat-manufacturer',
       'solutions/custom-logo-towels',
+      'solutions/coloured-towel-manufacturer',
+      'solutions/hand-face-towels-wholesale',
     ],
   },
   {
@@ -178,6 +186,7 @@ const ARTICLE_GUIDES = [
       'export/netherlands-cotton-towel-supplier',
       'export/canada-cotton-towel-supplier',
       'solutions/bath-mat-manufacturer',
+      'solutions/coloured-towel-manufacturer',
     ],
   },
   {
@@ -204,6 +213,8 @@ const ARTICLE_GUIDES = [
       'solutions/kitchen-towel-manufacturer',
       'solutions/bath-mat-manufacturer',
       'solutions/waffle-towel-manufacturer',
+      'solutions/one-side-terry-towel-manufacturer',
+      'solutions/jacquard-towel-manufacturer',
     ],
   },
   {
@@ -349,6 +360,8 @@ const ARTICLE_GUIDES = [
       'solutions/dobby-border-towel-manufacturer',
       'solutions/hotel-pool-towels',
       'solutions/cotton-towel-manufacturer-india',
+      'solutions/coloured-towel-manufacturer',
+      'solutions/jacquard-towel-manufacturer',
     ],
   },
   {
@@ -371,6 +384,7 @@ const ARTICLE_GUIDES = [
       'export/usa-cotton-towel-supplier',
       'export/canada-cotton-towel-supplier',
       'export/uk-cotton-towel-supplier',
+      'solutions/bamboo-towel-manufacturer',
     ],
   },
   {
@@ -384,6 +398,7 @@ const ARTICLE_GUIDES = [
       'solutions/dobby-border-towel-manufacturer',
       'solutions/beach-towel-manufacturer',
       'solutions/custom-logo-towels',
+      'solutions/jacquard-towel-manufacturer',
     ],
   },
   {

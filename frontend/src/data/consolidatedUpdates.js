@@ -88,6 +88,11 @@ export const CONSOLIDATED_UPDATES = {
   'salon-towel-supplier-in-india': '/solutions/spa-towel-manufacturer',
   'waffle-towel-manufacturer-in-india': '/solutions/waffle-towel-manufacturer',
   'jacquard-towels-in-india-woven-logo-vs-print-vs-embroidery': '/solutions/custom-logo-towels',
+  // Bath, hand/face, bamboo and coloured towel pages (added 25 Dec 2026)
+  'bath-sheet-manufacturer-in-india': '/solutions/bath-towel-manufacturer',
+  'bamboo-check-towels-with-fringe-lightweight-quick-drying-made-in-india': '/solutions/bamboo-towel-manufacturer',
+  'plain-dyed-cotton-towel-manufacturer-india-any-colour': '/solutions/coloured-towel-manufacturer',
+  'coloured-bath-towels-wholesale-turquoise-teal-custom-shades-from-india': '/solutions/coloured-towel-manufacturer',
   // Country and city posts
   'terry-towel-supplier-for-new-york-hotels-importers-made-in-india': '/export/usa-cotton-towel-supplier',
   'bath-towel-supplier-for-london-hotels-retailers-made-in-india': '/export/uk-cotton-towel-supplier',
