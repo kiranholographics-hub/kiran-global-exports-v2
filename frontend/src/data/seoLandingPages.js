@@ -2205,6 +2205,98 @@ const PAGES = {
     relatedMarket: { href: '/solutions/private-label-towel-manufacturer', label: 'Building your own range? See private label' },
   },
 
+  // Oshibori is supplied by Kiran Global Exports (owner confirmed 25 Dec
+  // 2026) but is not in towelCatalog.js. Specs come from the owner's own
+  // product listing on kiranglobalexports.com. Deliberately not stated
+  // here: which mill weaves it, any certificate, GOTS/organic options
+  // (GOTS is only the Cotonex linen line) and absorbency test claims.
+  'solutions/oshibori-towel-manufacturer': {
+    section: 'solutions',
+    eyebrow: 'Oshibori Towels',
+    seoTitle: 'Oshibori Towel Manufacturer in India: Hot & Cold Towels',
+    seoDescription:
+      'Reusable cotton oshibori towels from India for airlines, restaurants, hotels and spas — 27, 28 or 30 cm, light open-weave terry, hot or cold service.',
+    heading: 'Oshibori towels, wholesale from India.',
+    lead: 'Reusable 100% cotton oshibori towels for airlines and airline caterers, restaurants, hotel lobbies, spas and salons — light open-weave terry that heats and cools quickly, in the standard oshibori sizes, packed the way your service needs.',
+    meta: [
+      { label: 'Reusable 100% Cotton' },
+      { label: '27, 28 or 30 cm' },
+      { label: 'Sample First' },
+    ],
+    intro: [
+      'An oshibori is the small towel handed to a guest before a meal or at the start of a service, warm or chilled, so they can refresh their hands and face. The custom comes from Japan, and it is now standard on long-haul flights, in restaurants and at hotel check-in. A cotton oshibori is reusable: it is collected after use, laundered, and heated or cooled again, which is why it is built differently from a bath or hand towel.',
+      'The difference is weight. Our oshibori towels are woven as a light, open terry, about 195 GSM finished, with tall cotton loops on a breathable ground. A light cloth heats up and cools down quickly in a towel warmer or chiller and dries fast between services, while the loops keep it absorbent and soft in the hand. The edge is a flat woven border, folded and lock-stitched so that the hem stays closed through repeated hot-water heating and commercial washing.',
+      'Sizes are the standard oshibori sizes, 27 × 27 cm, 28 × 28 cm and 30 × 30 cm, or a custom size, in white, off-white or natural, with pastel shades on request. To check a quote, work out the weight per towel: a 30 × 30 cm towel is 0.09 m², so at 195 GSM it weighs about 17.6 g, or about 211 g a dozen; a 27 × 27 cm towel at the same GSM weighs about 14.2 g. Packing can be bulk dry bundles, individual polybags or sachets, or retail packs.',
+    ],
+    buyers: [
+      'Airlines and airline caterers',
+      'Restaurant groups and Japanese restaurants',
+      'Hotels for lobby and check-in service',
+      'Spas, salons and barbers using hot towels',
+    ],
+    // Own blocks: the shared CAPABILITIES name the towel mill and its
+    // certificates, which this page does not claim for oshibori.
+    capabilities: [
+      {
+        title: 'Built for reuse',
+        body: 'A light open-weave cotton terry and a folded, lock-stitched border, made to be heated or chilled, laundered and used again, service after service.',
+      },
+      {
+        title: 'Standard sizes, or yours',
+        body: '27 × 27 cm, 28 × 28 cm and 30 × 30 cm in white, off-white or natural, pastel shades on request, or a custom size to fit your warmer or tray.',
+      },
+      {
+        title: 'Packed for the point of service',
+        body: 'Bulk dry bundles for a laundry or rental service, individual polybags or sachets for catering, or retail packs.',
+      },
+      {
+        title: 'Sample and paperwork first',
+        body: 'Specification, weight per dozen and the certificates that apply to your order are confirmed on the quotation, and a sample is approved before bulk.',
+      },
+    ],
+    rangeTitle: 'Where oshibori are used.',
+    range: [
+      'Airline cabin service',
+      'Airline catering',
+      'Restaurants',
+      'Hotel lobby & check-in',
+      'Spas & salons',
+      'Barbers (hot towel)',
+    ],
+    faqs: [
+      {
+        q: 'What is an oshibori towel?',
+        a: 'A small towel offered to a guest, hot or cold, to refresh their hands and face before a meal or a service. A cotton oshibori is reusable: it is laundered and heated or chilled again after each use.',
+      },
+      {
+        q: 'What sizes do oshibori towels come in?',
+        a: 'Our standard sizes are 27 × 27 cm, 28 × 28 cm and 30 × 30 cm, and custom sizes can be made. Choose the size that fits your towel warmer, tray or roll.',
+      },
+      {
+        q: 'Why is an oshibori lighter than a hand towel?',
+        a: 'So that it heats up and cools down quickly and dries fast between services. Ours are a light open-weave terry, about 195 GSM finished, with tall loops so they stay absorbent.',
+      },
+      {
+        q: 'Can oshibori towels be used hot and cold?',
+        a: 'Yes. They are made for hot-towel service, chilled refreshers and scented presentations, and the folded, lock-stitched border is built to survive repeated heating and commercial washing.',
+      },
+      {
+        q: 'Reusable or disposable oshibori: which is better?',
+        a: 'Disposable oshibori need no laundry but are thrown away after one use. Reusable cotton oshibori need a laundry or a rental service, and give guests the feel of a real cotton towel. Ours are reusable cotton.',
+      },
+      {
+        q: 'How can oshibori towels be packed?',
+        a: 'In bulk dry bundles, individually polybagged or in sachets, or in retail packs. Tell us how the towels reach the point of service and we will suggest a packing.',
+      },
+      {
+        q: 'What should we send for a quotation?',
+        a: 'Size, colour, quantity, how the towels are used (hot, cold or both) and laundered, the packing you need, and the destination port. Ask for the weight per dozen on the quotation, and approve a sample before bulk.',
+      },
+      MOQ_FAQ,
+    ],
+    relatedMarket: { href: '/solutions/spa-towel-manufacturer', label: 'See spa and salon towels' },
+  },
+
   'solutions/dobby-border-towel-manufacturer': {
     section: 'solutions',
     eyebrow: 'Dobby Border',
@@ -2459,11 +2551,11 @@ const CORE_SOLUTIONS = [
   'solutions/hotel-towel-manufacturer',
   'solutions/private-label-towel-manufacturer',
 ];
-// A solutions page links to every other solutions page (24 pages, Dec
+// A solutions page links to every other solutions page (25 pages, Dec
 // 2026). With an earlier cap of 10 and 12 pages, the two newest (Jaipur, Solapur) fell off every list, so
 // no landing page linked to the Solapur page at all. Raise this again if
 // the list grows past it, rather than letting new pages drop off.
-const MAX_SOLUTION_NEIGHBOURS = 24;
+const MAX_SOLUTION_NEIGHBOURS = 25;
 
 export function getRelatedLandingPages(section, slug, locale = 'en') {
   const current = `${section}/${slug}`;

@@ -674,6 +674,12 @@ jobs:
             'rel="canonical" href="https://www.kiranglobal-exports.com/solutions/bath-towel-manufacturer/"'
           has /sitemap.xml "sitemap lists the coloured page" "/solutions/coloured-towel-manufacturer/"
 
+          echo "── Oshibori page ──"
+          has /solutions/oshibori-towel-manufacturer/ "oshibori page title" "Oshibori Towel Manufacturer in India"
+          has /solutions/oshibori-towel-manufacturer/ "oshibori page sizes" "27 × 27 cm"
+          lacks /solutions/oshibori-towel-manufacturer/ "oshibori page does not claim the towel mill" "Towels are made at our manufacturing partner"
+          has /sitemap.xml "sitemap lists the oshibori page" "/solutions/oshibori-towel-manufacturer/"
+
           echo "── HS code guide ──"
           has /updates/hs-code-for-towels-what-the-code-covers-and-how-to-confirm-it/ \
             "the HS code guide is rendered" "What the six digits fix and what they leave open"
