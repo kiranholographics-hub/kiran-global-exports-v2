@@ -690,6 +690,15 @@ jobs:
           has /solutions/cushion-cover-manufacturer/ "cushion page title" "Cushion Cover Manufacturer in India"
           has /sitemap.xml "sitemap lists the bed sheet page" "/solutions/bed-sheet-manufacturer/"
 
+          echo "── Hotel linen, luxury towel pages, manufacturing process guide ──"
+          has /solutions/hotel-linen-supplier/ "hotel linen page title" "Hotel Linen Supplier from India"
+          has /solutions/hotel-linen-supplier/ "hotel linen page names both makers" "Two named makers"
+          lacks /solutions/hotel-linen-supplier/ "hotel linen page does not use the towel-only block" "Towels are made at our manufacturing partner"
+          has /solutions/luxury-towel-manufacturer/ "luxury page title" "Luxury Towel Manufacturer in India"
+          has /solutions/luxury-towel-manufacturer/ "luxury page cotton-name caution" "licensed"
+          has /updates/terry-towel-manufacturing-process/ "manufacturing process guide is live" "Terry towel manufacturing process"
+          has /sitemap.xml "sitemap lists the process guide" "/updates/terry-towel-manufacturing-process/"
+
           echo "── HS code guide ──"
           has /updates/hs-code-for-towels-what-the-code-covers-and-how-to-confirm-it/ \
             "the HS code guide is rendered" "What the six digits fix and what they leave open"

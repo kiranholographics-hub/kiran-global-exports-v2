@@ -36,6 +36,7 @@ const ARTICLE_GUIDES = [
       'solutions/bath-mat-manufacturer',
       'solutions/bath-towel-manufacturer',
       'solutions/hand-face-towels-wholesale',
+      'solutions/hotel-linen-supplier',
     ],
   },
   {
@@ -54,6 +55,7 @@ const ARTICLE_GUIDES = [
       'solutions/spa-towel-manufacturer',
       'solutions/bath-towel-manufacturer',
       'solutions/one-side-terry-towel-manufacturer',
+      'solutions/luxury-towel-manufacturer',
     ],
   },
   {
@@ -91,6 +93,8 @@ const ARTICLE_GUIDES = [
       'export/peru-cotton-towel-supplier',
       'solutions/bath-towel-manufacturer',
       'solutions/hand-face-towels-wholesale',
+      'solutions/luxury-towel-manufacturer',
+      'solutions/hotel-linen-supplier',
     ],
   },
   {
@@ -379,6 +383,7 @@ const ARTICLE_GUIDES = [
       'solutions/hotel-towel-manufacturer',
       'solutions/hotel-pool-towels',
       'solutions/cotton-towel-manufacturer-india',
+      'solutions/hotel-linen-supplier',
     ],
   },
   {
@@ -417,6 +422,7 @@ const ARTICLE_GUIDES = [
       'solutions/hotel-towels-supplier-what-to-check',
       'solutions/private-label-towel-manufacturer',
       'export/usa-cotton-towel-supplier',
+      'solutions/luxury-towel-manufacturer',
     ],
   },
   {
@@ -492,6 +498,7 @@ const ARTICLE_GUIDES = [
       'solutions/zero-twist-towel-manufacturer',
       'solutions/hotel-towel-manufacturer',
       'solutions/private-label-towel-manufacturer',
+      'solutions/luxury-towel-manufacturer',
     ],
   },
   {
@@ -506,6 +513,18 @@ const ARTICLE_GUIDES = [
       'solutions/bed-sheet-manufacturer',
       'solutions/table-linen-manufacturer',
       'solutions/cushion-cover-manufacturer',
+      'solutions/hotel-linen-supplier',
+    ],
+  },
+  {
+    slug: 'terry-towel-manufacturing-process',
+    title: 'Terry towel manufacturing process — from yarn to carton, and what to check at each stage',
+    pages: [
+      'solutions/cotton-towel-manufacturer-india',
+      'solutions/solapur-towel-manufacturer',
+      'solutions/bath-towel-manufacturer',
+      'solutions/one-side-terry-towel-manufacturer',
+      'solutions/hotel-towel-manufacturer',
     ],
   },
 ];

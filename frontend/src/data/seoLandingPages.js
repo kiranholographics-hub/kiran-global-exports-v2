@@ -2547,6 +2547,140 @@ const PAGES = {
     relatedMarket: { href: '/linen/home-textile', label: 'See our home textile range' },
   },
 
+  // Hub for "hotel linen suppliers" searches (26 Dec 2026). Towels come
+  // from the Solapur mill and bed/table linen from Cotonex, so the page
+  // names both rather than inheriting the towel-only CAPABILITIES.
+  'solutions/hotel-linen-supplier': {
+    section: 'solutions',
+    eyebrow: 'Hotel Linen',
+    seoTitle: 'Hotel Linen Supplier from India: Towels, Sheets & Robes',
+    seoDescription:
+      'Hotel linen from India in one order: towels, bathrobes and bath mats from our Solapur mill, bed and table linen from our Karur partner. Sample-first, FOB.',
+    heading: 'Hotel linen supplier from India.',
+    lead: 'Towels, bathrobes, bath mats, bed sheets, pillow covers and table linen for hotels, resorts, serviced apartments and the linen distributors who supply them — two named makers, one export team, one enquiry.',
+    meta: [
+      { label: 'Towels & Linen' },
+      { label: 'Two Named Mills' },
+      { label: 'Sample First' },
+    ],
+    intro: [
+      'A hotel buys linen as a set, but no single mill makes all of it well. Our towels, bathrobes and bath mats are woven at our manufacturing partner V P Mundada in Solapur, weaving since 1972. Bed sheets, pillow covers and table linen are made by our linen partner Cotonex in Karur, Tamil Nadu. We name both, quote each against its own specification, and ship them together, so you deal with one export team without being told that one factory makes everything.',
+      'Each part of the set is specified differently. For towels, the question is how they are laundered: ringspun terry for high-volume commercial laundering, zero twist only where gentler handling allows it, with weight and size per item and a woven dobby border so housekeeping can tell a bath towel from a hand towel at a glance. For bed linen, it is the weave and the bed: percale for most hotels, thread count read together with yarn count and ply, and fitted sheets cut to the mattress depth with an allowance for shrinkage. For table linen, it is the table: the table size plus the drop, and a hem that holds through constant washing and ironing.',
+      'What ties the set together is the order itself. Quantities are worked out per item from rooms, items per room and par level. Colours are approved by lab dip before bulk dyeing, white stays the default because it can be bleached, and a physical sample of each item is approved before bulk. Certificates are named per product: the towel mill’s certificates cover towels, and our linen partner’s GOTS certificate covers organic linen within its scope, never towels.',
+    ],
+    buyers: [
+      'Hotels, resorts and serviced apartments',
+      'Hotel linen distributors and wholesalers',
+      'Hospitality procurement companies',
+      'New properties furnishing before opening',
+    ],
+    capabilities: [
+      {
+        title: 'Two named makers',
+        body: 'Towels, bathrobes and bath mats from V P Mundada in Solapur; bed and table linen from Cotonex in Karur. Each is quoted against its own specification.',
+      },
+      {
+        title: 'One export team',
+        body: 'One enquiry, one point of contact and one set of shipping documents for the whole order, whichever mill makes each item.',
+      },
+      {
+        title: 'Certificates per product',
+        body: 'The towel mill holds OEKO-TEX STANDARD 100, ISO 9001:2015 and amfori BSCI among others; Cotonex holds GOTS for organic linen. We tell you which applies to which item.',
+      },
+      {
+        title: 'Sample first',
+        body: 'A physical sample of each item is approved by you before bulk production, and colour is fixed by lab dip, so a reorder matches what is in service.',
+      },
+    ],
+    rangeTitle: 'What a hotel linen order can include.',
+    range: ['Bath towels and bath sheets', 'Hand and face towels', 'Bath mats and bathrobes', 'Pool towels', 'Bed sheets and pillow covers', 'Tablecloths and napkins'],
+    faqs: [
+      {
+        q: 'Can we order towels and bed linen together?',
+        a: 'Yes. Towels are made at our Solapur mill and bed and table linen by our partner in Karur; we quote both, approve a sample of each, and ship them under one set of documents.',
+      },
+      {
+        q: 'Which towels suit hotel laundry?',
+        a: 'Ringspun terry for high-volume commercial laundering. Zero twist is softer but rewards gentler handling, so it suits suites and spas, not tunnel washing.',
+      },
+      {
+        q: 'Percale or sateen sheets for a hotel?',
+        a: 'Percale for most hotels: it feels crisp and stands up well to commercial laundering. Sateen is smoother but snags and pills more easily under heavy use.',
+      },
+      {
+        q: 'How much linen does a hotel need?',
+        a: 'Per item: rooms × items per room × par level. A par of around 3 suits an on-site laundry and 4 or 5 an outsourced one. 100 rooms with 2 bath towels each at a par of 3 is 600 bath towels, before an allowance for loss.',
+      },
+      {
+        q: 'Are all items certified?',
+        a: 'Certificates are product-specific. The towel mill’s certificates cover towels; GOTS applies only to organic linen made by our linen partner, within the certificate’s scope.',
+      },
+      {
+        q: 'What should we send for a quotation?',
+        a: 'Each item with its size, weight or weave, colour, branding and quantity, how the linen is laundered, the packing you need, and the destination port.',
+      },
+      MOQ_FAQ,
+    ],
+    relatedMarket: { href: '/solutions/hotel-towel-manufacturer', label: 'See our hotel towel page' },
+  },
+
+  'solutions/luxury-towel-manufacturer': {
+    section: 'solutions',
+    eyebrow: 'Luxury Towels',
+    seoTitle: 'Luxury Towel Manufacturer in India: Premium Cotton Towels',
+    seoDescription:
+      'Luxury cotton towels from India for boutique hotels, spas and premium retail brands — heavy GSM, zero twist or ringspun pile, woven borders, gift packing.',
+    heading: 'Luxury towel manufacturer in India.',
+    lead: 'Heavy, soft cotton towels for boutique hotels, suites and spas, premium home-textile retailers and private-label brands, woven at our manufacturing partner V P Mundada in Solapur — yarn, weight, border and packing built to your brief and approved as a sample before bulk.',
+    meta: [
+      { label: '100% Cotton' },
+      { label: 'Zero Twist Option' },
+      { label: 'Sample First' },
+    ],
+    intro: [
+      'A luxury towel is not one specification, and the word on its own guarantees nothing. What a buyer feels is the result of four choices. The yarn: a zero twist pile is the softest and absorbs fastest, a combed ringspun pile is smoother and sheds less lint than a carded one, and a two-ply pile gives a fuller, more durable loop at a higher cost. The weight: 600 to 900 GSM is the luxury and spa end, heavier and thicker but slower to dry. The border: a dobby or jacquard border woven into the towel rather than printed on. And the finish and packing: how the towel is softened, folded and presented.',
+      'The right combination depends on how the towel is used and washed. Zero twist is the first choice for hand-feel, but its untwisted pile rewards gentler handling, so for a hotel with commercial or tunnel laundering a heavy ringspun towel is the better luxury towel. A heavier towel also costs more to launder and takes longer to dry, which matters to a hotel running tight laundry cycles. For retail and gifting, where the towel is judged in the hand and in the box, the balance shifts towards softness and presentation.',
+      'Be careful with cotton names. Names such as Egyptian, Pima or Supima are claims about the fibre, not measurements of the towel, and some are registered trademarks whose use is licensed. Our guide to cotton origin names explains what each one proves. If your range needs a named cotton, say so in the enquiry and it is confirmed on quotation, with the documents to support it. Everything else is set to your brief: size and weight per item, piece-dyed colour approved by lab dip, woven or satin labels, embroidery, and packing from individual polybags to belly bands or gift boxes.',
+    ],
+    buyers: [
+      'Boutique and luxury hotels, suites and spas',
+      'Premium home-textile retailers',
+      'Private-label and direct-to-consumer brands',
+      'Corporate gifting buyers',
+    ],
+    rangeTitle: 'What a luxury towel range can include.',
+    range: ['Bath sheets and bath towels', 'Hand, face and guest towels', 'Zero twist pile', 'Combed ringspun pile', 'Dobby or jacquard borders', 'Gift box and belly-band packing'],
+    faqs: [
+      {
+        q: 'What GSM is a luxury towel?',
+        a: '600 to 900 GSM is the luxury and spa end. Heavier towels feel thicker and hold more water but take longer to dry and cost more to launder; the weight is confirmed against a sample you have approved.',
+      },
+      {
+        q: 'Zero twist or ringspun for a luxury hotel towel?',
+        a: 'Zero twist is softer and absorbs faster but rewards gentler handling. For commercial or tunnel laundering, a heavy ringspun towel is the better choice, and we will say so.',
+      },
+      {
+        q: 'Can you make Egyptian or Supima cotton towels?',
+        a: 'A cotton name is a claim about the fibre, and some names are licensed trademarks. Tell us the cotton your range needs and it is confirmed on quotation, with supporting documents, before anything is printed.',
+      },
+      {
+        q: 'Can the border carry our design?',
+        a: 'Yes. A dobby border carries a woven band or stripe; a jacquard border can carry a name or logo woven into the cloth.',
+      },
+      {
+        q: 'How can luxury towels be packed?',
+        a: 'Individual polybags, belly bands or gift boxes, with your branding. Tell us how the towels will be sold and we will propose the packing.',
+      },
+      {
+        q: 'What should we send for a quotation?',
+        a: 'Each item with its size and target weight, the yarn you want, border and colour, branding, packing, quantity per item, how the towels will be laundered, and the destination port.',
+      },
+      MOQ_FAQ,
+      SAMPLE_FAQ,
+    ],
+    relatedMarket: { href: '/solutions/zero-twist-towel-manufacturer', label: 'See our zero twist towel page' },
+  },
+
   'solutions/dobby-border-towel-manufacturer': {
     section: 'solutions',
     eyebrow: 'Dobby Border',
@@ -2801,11 +2935,11 @@ const CORE_SOLUTIONS = [
   'solutions/hotel-towel-manufacturer',
   'solutions/private-label-towel-manufacturer',
 ];
-// A solutions page links to every other solutions page (29 pages, Dec
+// A solutions page links to every other solutions page (31 pages, Dec
 // 2026). With an earlier cap of 10 and 12 pages, the two newest (Jaipur, Solapur) fell off every list, so
 // no landing page linked to the Solapur page at all. Raise this again if
 // the list grows past it, rather than letting new pages drop off.
-const MAX_SOLUTION_NEIGHBOURS = 29;
+const MAX_SOLUTION_NEIGHBOURS = 31;
 
 export function getRelatedLandingPages(section, slug, locale = 'en') {
   const current = `${section}/${slug}`;
