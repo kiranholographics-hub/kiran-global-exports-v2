@@ -77,7 +77,8 @@ export const CONSOLIDATED_UPDATES = {
   'hotel-border-towel-manufacturer-in-india': '/solutions/dobby-border-towel-manufacturer',
   // Organic linen
   'organic-cotton-bed-linen-wholesale': '/solutions/organic-cotton-linen-manufacturer',
-  'bed-sheet-manufacturers-in-india-organic-cotton-made-to-spec': '/solutions/organic-cotton-linen-manufacturer',
+  'bed-sheet-manufacturers-in-india-organic-cotton-made-to-spec': '/solutions/bed-sheet-manufacturer',
+  'percale-vs-sateen-bed-linen-which-do-your-guests-want': '/solutions/bed-sheet-manufacturer',
   'organic-table-linen-exporter-in-india': '/solutions/organic-cotton-linen-manufacturer',
   // Kitchen towels, bath mats and beach towels (pages added 23 Dec 2026)
   'kitchen-towel-exporter-in-india-cotton-kitchen-towels-for-importers': '/solutions/kitchen-towel-manufacturer',

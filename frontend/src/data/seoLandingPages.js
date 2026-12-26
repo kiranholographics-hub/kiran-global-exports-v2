@@ -71,6 +71,27 @@ const SAMPLE_FAQ = {
   a: 'Always. Samples are developed to your specification and approved by you before bulk production begins — that is the standard sequence on every order, not an extra step you have to ask for.',
 };
 
+// Linen product pages: made by Cotonex, not the towel mill, so they must
+// not inherit CAPABILITIES (which names V P Mundada and its certificates).
+const LINEN_CAPABILITIES = [
+  {
+    title: 'A named linen partner',
+    body: 'Linen is made by our partner Cotonex in Karur, Tamil Nadu, named on our About page, not hidden behind "our manufacturing partners".',
+  },
+  {
+    title: 'Organic when you need it',
+    body: 'Cotonex is certified to GOTS Version 7.0 by Bureau Veritas (licence GOTS-BVIN0317). Organic is quoted only on products inside the certificate scope, and never on towels.',
+  },
+  {
+    title: 'Specification before production',
+    body: 'Size, weave, finish, colour and packing are set to your brief, and a physical sample is approved by you before bulk production.',
+  },
+  {
+    title: 'Towels and linen, one enquiry',
+    body: 'Buyers sourcing towels from our Solapur mill can add linen through the same export team, quoted and documented as the separate product it is.',
+  },
+];
+
 /* ── Per-page copy ─────────────────────────────── */
 
 const PAGES = {
@@ -2297,6 +2318,235 @@ const PAGES = {
     relatedMarket: { href: '/solutions/spa-towel-manufacturer', label: 'See spa and salon towels' },
   },
 
+  // Linen pages (26 Dec 2026). Linen is made by Cotonex in Karur, the
+  // site's named linen partner, so these pages replace the shared towel
+  // CAPABILITIES (which name the towel mill) with LINEN_CAPABILITIES.
+  // Specs come from linenCatalog.js only.
+  'solutions/bed-sheet-manufacturer': {
+    section: 'solutions',
+    eyebrow: 'Bed Linen',
+    seoTitle: 'Bed Sheet Manufacturer in India: Hotel & Retail Bed Linen',
+    seoDescription:
+      'Cotton bed sheets and pillow covers from India for hotels, retailers and private-label brands — percale or sateen, custom sizes, organic cotton option.',
+    heading: 'Bed sheet manufacturer in India.',
+    lead: 'Cotton bed sheets and pillow covers for hotels, serviced apartments, home-textile retailers and private-label bedding brands, made by our linen partner Cotonex in Karur, Tamil Nadu — weave, thread count, size and finish set to your brief and approved as a sample before bulk.',
+    meta: [
+      { label: '100% Cotton' },
+      { label: 'Organic Option' },
+      { label: 'Sample First' },
+    ],
+    intro: [
+      'A bed sheet is specified by weave, thread count, size and finish. Percale is a one-over-one plain weave that feels crisp and cool and stands up well to hotel laundering. Sateen floats more yarn on the surface, so it feels smoother and has a soft sheen, but it snags and pills more easily under heavy use. Most hotels choose percale for that reason; retail ranges often offer both.',
+      'Thread count is the number of threads in a square inch, and very high counts are often reached with multi-ply yarn. So ask for the yarn count and ply as well as the number: a sheet with a lower count in single-ply yarn can outlast one with a higher count in multi-ply. For fitted sheets, give the mattress depth as well as its length and width, and allow for shrinkage in the first washes. Sizes are single, double, queen and king, or custom.',
+      'White remains the hotel default because it can be bleached; a colour needs a lab dip approved before dyeing. Pillow covers are ordered with the sheets they must match, so they are specified in the same weave, yarn and colour standard. An envelope closure has no buttons or zips to break in a commercial laundry and is the usual hotel choice, while button and zip closures suit retail. If your market or compliance team needs certified organic bed linen, our partner is GOTS certified; the organic linen page sets out what the certificate covers.',
+    ],
+    buyers: [
+      'Hotels, resorts and serviced apartments',
+      'Home-textile retailers and e-commerce brands',
+      'Private-label bedding brands',
+      'Hospitality linen suppliers and importers',
+    ],
+    capabilities: LINEN_CAPABILITIES,
+    rangeTitle: 'What the bed linen range covers.',
+    range: ['Flat sheets', 'Fitted sheets', 'Pillow covers', 'Percale or sateen', 'Single to king, or custom', 'Organic cotton (GOTS) option'],
+    faqs: [
+      {
+        q: 'Percale or sateen: which is better for hotel bed sheets?',
+        a: 'Percale for most hotels: the plain weave feels crisp and cool and stands up well to commercial laundering. Sateen is smoother with a soft sheen, but snags and pills more easily under heavy use.',
+      },
+      {
+        q: 'What thread count should hotel sheets be?',
+        a: 'Do not choose on the number alone. Very high thread counts are often reached with multi-ply yarn, so ask for the yarn count and ply too. The thread count is set to your brief and confirmed on quotation.',
+      },
+      {
+        q: 'What sizes do you make?',
+        a: 'Single, double, queen and king, or custom sizes. For fitted sheets give the mattress length, width and depth, and allow for shrinkage in the first washes.',
+      },
+      {
+        q: 'Can pillow covers match the sheets?',
+        a: 'Yes. They are made in the same weave, yarn and colour standard and approved on the same lab dip. Envelope closures are the usual hotel choice; button and zip closures suit retail.',
+      },
+      {
+        q: 'Do you make organic cotton bed sheets?',
+        a: 'Our linen partner Cotonex is certified to GOTS Version 7.0. If you need certified organic bed linen, say so in the enquiry; our organic linen page explains the certificate and its scope.',
+      },
+      {
+        q: 'What should we send for a quotation?',
+        a: 'Each item and size (with mattress depth for fitted sheets), weave, thread count, colour, any embroidery, quantity per size, packing, whether you need organic certification, and the destination port.',
+      },
+      MOQ_FAQ,
+    ],
+    relatedMarket: { href: '/linen/bed', label: 'See our bed linen range' },
+  },
+
+  'solutions/table-linen-manufacturer': {
+    section: 'solutions',
+    eyebrow: 'Table Linen',
+    seoTitle: 'Table Linen Manufacturer in India: Tablecloths & Napkins',
+    seoDescription:
+      'Cotton tablecloths, napkins and jacquard runners from India for restaurants, hotels, caterers and retailers — custom sizes and hems, organic option.',
+    heading: 'Table linen manufacturer in India.',
+    lead: 'Cotton tablecloths, table napkins and jacquard table runners for restaurants, hotel banquet teams, caterers and retail table-linen ranges, made by our linen partner Cotonex in Karur, Tamil Nadu — size, hem, colour and branding set to your brief.',
+    meta: [
+      { label: 'Cotton Plain Weave' },
+      { label: 'Organic Option' },
+      { label: 'Sample First' },
+    ],
+    intro: [
+      'A tablecloth is sized from the table: measure the table and add the drop you want on each side. Around 20 to 30 cm suits everyday dining, while banquet and formal settings often use a longer drop, sometimes to the floor, and a round table needs its diameter plus twice the drop. So a 90 cm round table with a 25 cm drop needs a 140 cm round cloth. Give the finished size you need after washing, because cotton tablecloths shrink in their first launders.',
+      'For restaurants and banquets, plain-weave cotton in white or ivory launders well and can be bleached. The hem matters more than buyers expect: a wider, double-stitched hem hangs more evenly and lasts longer under constant washing and ironing. Napkins are usually ordered with the tablecloths they sit on, in the same weave, colour and hem standard. A 45 × 45 cm napkin is a common dinner size; plan on more napkins than covers, because they are lost, stained and replaced faster than tablecloths.',
+      'A jacquard table runner has its pattern woven into the cloth, so it does not fade or wash out the way a print can, and a logo or a property’s own motif can be woven in. A new jacquard design has to be prepared for the loom, so it suits a pattern you intend to keep across seasons. Our runners are 33 × 180 cm with 45 × 45 cm napkins, in cotton or a cotton-polyester blend, which holds colour and shape well under frequent laundering.',
+    ],
+    buyers: [
+      'Restaurants and restaurant groups',
+      'Hotel banquet and events teams',
+      'Caterers and event-hire companies',
+      'Retail table-linen and tableware brands',
+    ],
+    capabilities: LINEN_CAPABILITIES,
+    rangeTitle: 'What the table linen range covers.',
+    range: ['Tablecloths, rectangular and round', 'Table napkins', 'Jacquard table runners', 'Matching napkin sets', 'Woven or embroidered logos', 'Organic cotton (GOTS) option'],
+    faqs: [
+      {
+        q: 'What size tablecloth do we need?',
+        a: 'The table size plus the drop on each side. Around 20 to 30 cm suits everyday dining; banquets often use a longer drop. A round table needs its diameter plus twice the drop, so a 90 cm table with a 25 cm drop needs a 140 cm cloth.',
+      },
+      {
+        q: 'What size are your table napkins?',
+        a: '45 × 45 cm is our standard dinner napkin, and custom sizes can be made. Larger napkins drape better on the lap; smaller ones suit cocktail and casual service.',
+      },
+      {
+        q: 'How should restaurant napkins be branded?',
+        a: 'A woven or embroidered corner logo lasts longer in commercial laundering than a print. A jacquard runner can carry a woven motif or logo.',
+      },
+      {
+        q: 'Will the tablecloths shrink?',
+        a: 'Cotton tablecloths shrink in their first launders, so give the finished size you need after washing, and it is built into the specification.',
+      },
+      {
+        q: 'Do you make organic cotton table linen?',
+        a: 'Our linen partner Cotonex is certified to GOTS Version 7.0, and table and dining linen is within its range. Say in the enquiry if you need the certificate.',
+      },
+      {
+        q: 'What should we send for a quotation?',
+        a: 'Table sizes and the drop you want, the number of covers, colours, hem style, any logo, quantity per item, packing, and the destination port.',
+      },
+      MOQ_FAQ,
+    ],
+    relatedMarket: { href: '/linen/table-dining', label: 'See our table and dining linen' },
+  },
+
+  'solutions/apron-manufacturer': {
+    section: 'solutions',
+    eyebrow: 'Aprons & Kitchen Linen',
+    seoTitle: 'Cotton Apron Manufacturer in India: Kitchen & Staff Aprons',
+    seoDescription:
+      'Cotton bib and waist aprons, oven gloves and potholders from India for restaurants, hotels, cafés and retail kitchen ranges — logo embroidery, custom size.',
+    heading: 'Cotton apron manufacturer in India.',
+    lead: 'Cotton bib and waist aprons, oven gloves and potholders for hotel and restaurant kitchens, café and catering staff, and retail kitchenware ranges, made by our linen partner Cotonex in Karur, Tamil Nadu — style, size, colour and logo set to your brief.',
+    meta: [
+      { label: '100% Cotton' },
+      { label: 'Logo Embroidery' },
+      { label: 'Sample First' },
+    ],
+    intro: [
+      'The first decision is the style. A bib apron covers the chest and suits cooks and kitchen staff; a waist apron suits front-of-house and service staff. After that, specify the length, the strap arrangement (a fixed neck strap, an adjustable buckle, or a cross-back that takes the weight off the neck) and the number and position of the pockets. Two or three lengths fit a team better than one size for everyone.',
+      'Cotton is comfortable and absorbent, and a heavier cloth such as twill or canvas holds up better to commercial laundering than a light one. For staff uniforms an embroidered logo is the most durable branding. Our aprons have reinforced straps and pocket stitching, in natural, charcoal or a custom colourway.',
+      'Oven gloves and potholders protect the hand through their insulating layer, so the questions that matter are about the inside: what the wadding is, how thick it is, and how it is quilted so that it does not shift after washing. A double oven glove joins two pockets with a long insulated panel for lifting trays with both hands; a longer cuff protects the forearm at a commercial oven. If your market expects a heat-protection standard for kitchen textiles, name it at the quotation stage so the sample can be checked against it.',
+    ],
+    buyers: [
+      'Hotel and restaurant kitchens',
+      'Café, catering and hospitality staff uniforms',
+      'Retail kitchenware and home brands',
+      'Corporate and promotional buyers',
+    ],
+    capabilities: LINEN_CAPABILITIES,
+    rangeTitle: 'What the kitchen linen range covers.',
+    range: ['Bib aprons', 'Waist aprons', 'Single oven mitts', 'Double oven gloves', 'Potholders (18 × 18 cm)', 'Logo embroidery'],
+    faqs: [
+      {
+        q: 'Bib or waist apron: which do we need?',
+        a: 'A bib apron covers the chest and suits cooks and kitchen staff. A waist apron suits front-of-house and service staff.',
+      },
+      {
+        q: 'Which fabric lasts longest in a commercial laundry?',
+        a: 'A heavier cotton such as twill or canvas holds up better to commercial laundering than a light one. Tell us how the aprons are washed and we will suggest a cloth.',
+      },
+      {
+        q: 'How should a logo go on staff aprons?',
+        a: 'Embroidery is the most durable branding for staff uniforms. Send the logo as a vector file with thread colours and its position.',
+      },
+      {
+        q: 'What sizes are available?',
+        a: 'Aprons come in one size with custom sizing available; two or three lengths usually fit a team better. Potholders are 18 × 18 cm, and oven gloves are standard or custom size.',
+      },
+      {
+        q: 'Are your oven gloves heat tested?',
+        a: 'If your market expects a heat-protection standard, name it at the quotation stage so the sample can be checked against it. Specify the filling, its thickness and the quilting.',
+      },
+      {
+        q: 'What should we send for a quotation?',
+        a: 'Style, length, straps and pockets, cloth, colour, logo and its position, quantity per size, packing, and the destination port.',
+      },
+      MOQ_FAQ,
+    ],
+    relatedMarket: { href: '/linen/kitchen-linen', label: 'See our kitchen linen range' },
+  },
+
+  'solutions/cushion-cover-manufacturer': {
+    section: 'solutions',
+    eyebrow: 'Cushion Covers',
+    seoTitle: 'Cushion Cover Manufacturer in India: Cotton Home Textiles',
+    seoDescription:
+      'Cotton cushion covers, throws, floor cushions and sit pads from India for home retailers, online brands and hotels — custom size and colour, sample-first.',
+    heading: 'Cushion cover manufacturer in India.',
+    lead: 'Cotton cushion covers, throw blankets, floor cushions and chair sit pads for home and lifestyle retailers, e-commerce home brands and hotels, made by our linen partner Cotonex in Karur, Tamil Nadu — size, closure, fabric and colour set to your brief.',
+    meta: [
+      { label: 'Cotton Home Textiles' },
+      { label: 'Custom Colours' },
+      { label: 'Sample First' },
+    ],
+    intro: [
+      'A cushion cover is specified by its finished size, its closure and its face fabric. Standard sizes are 40 × 40, 45 × 45 and 50 × 50 cm. Covers are often filled with an insert a little larger than the cover for a fuller look, so give the size of the cover itself. A zip closure keeps the cover neat and makes it easy to remove for washing; an envelope back has no hardware and costs less to make.',
+      'Prints, embroidery and woven textures each change the cost and the set-up for every design, so settle the range of designs and colours before asking for a quote. In retail, sets of two or four in coordinated colours are usually easier to sell than single covers. Our standard colours are natural, sand and olive, with custom colours on request.',
+      'The same range covers the rest of a soft-furnishing order. Cotton throws (130 × 170 cm as standard) are bought as much for how they look on a sofa as for warmth, so the weave and the edge lead the specification. Floor cushions (60 × 60 or 70 × 70 cm) need a filling that holds its shape under body weight and a heavier cotton such as canvas. Chair sit pads (40 × 40 cm) start with the fastening, ties or elastic, and a quilted filling that stays in place through washing.',
+    ],
+    buyers: [
+      'Home and lifestyle retailers',
+      'E-commerce home brands',
+      'Hotels refreshing lounge and room soft furnishings',
+      'Importers and distributors of home textiles',
+    ],
+    capabilities: LINEN_CAPABILITIES,
+    rangeTitle: 'What the home textile range covers.',
+    range: ['Cushion covers (40, 45, 50 cm)', 'Throw blankets', 'Floor cushions', 'Chair sit pads', 'Zip or envelope closures', 'Sets of two or four'],
+    faqs: [
+      {
+        q: 'What sizes do cushion covers come in?',
+        a: '40 × 40, 45 × 45 and 50 × 50 cm as standard, and custom sizes on request. Give the size of the cover itself; inserts are often a little larger for a fuller look.',
+      },
+      {
+        q: 'Zip or envelope closure?',
+        a: 'A zip keeps the cover neat and makes it easy to remove for washing. An envelope back has no hardware and costs less to make.',
+      },
+      {
+        q: 'Can you print or embroider our designs?',
+        a: 'Yes. Print, embroidery and woven textures are available, each with its own set-up per design, so settle the range of designs and colours before asking for a quote.',
+      },
+      {
+        q: 'Do you make throws and floor cushions too?',
+        a: 'Yes: cotton throws (130 × 170 cm standard), floor cushions (60 × 60 and 70 × 70 cm) and chair sit pads (40 × 40 cm), all with custom sizes available.',
+      },
+      {
+        q: 'What should we send for a quotation?',
+        a: 'Each item and size, closure, fabric, colours and designs, quantity per design and colour, packing (single or sets), and the destination port.',
+      },
+      MOQ_FAQ,
+      SAMPLE_FAQ,
+    ],
+    relatedMarket: { href: '/linen/home-textile', label: 'See our home textile range' },
+  },
+
   'solutions/dobby-border-towel-manufacturer': {
     section: 'solutions',
     eyebrow: 'Dobby Border',
@@ -2551,11 +2801,11 @@ const CORE_SOLUTIONS = [
   'solutions/hotel-towel-manufacturer',
   'solutions/private-label-towel-manufacturer',
 ];
-// A solutions page links to every other solutions page (25 pages, Dec
+// A solutions page links to every other solutions page (29 pages, Dec
 // 2026). With an earlier cap of 10 and 12 pages, the two newest (Jaipur, Solapur) fell off every list, so
 // no landing page linked to the Solapur page at all. Raise this again if
 // the list grows past it, rather than letting new pages drop off.
-const MAX_SOLUTION_NEIGHBOURS = 25;
+const MAX_SOLUTION_NEIGHBOURS = 29;
 
 export function getRelatedLandingPages(section, slug, locale = 'en') {
   const current = `${section}/${slug}`;

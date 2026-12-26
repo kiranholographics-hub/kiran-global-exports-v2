@@ -680,6 +680,16 @@ jobs:
           lacks /solutions/oshibori-towel-manufacturer/ "oshibori page does not claim the towel mill" "Towels are made at our manufacturing partner"
           has /sitemap.xml "sitemap lists the oshibori page" "/solutions/oshibori-towel-manufacturer/"
 
+          echo "── Linen product pages (Cotonex) ──"
+          has /solutions/bed-sheet-manufacturer/ "bed sheet page title" "Bed Sheet Manufacturer in India"
+          has /solutions/bed-sheet-manufacturer/ "bed sheet page names Cotonex" "made by our linen partner Cotonex"
+          lacks /solutions/bed-sheet-manufacturer/ "bed sheet page does not claim the towel mill" "Towels are made at our manufacturing partner"
+          has /solutions/table-linen-manufacturer/ "table linen page title" "Table Linen Manufacturer in India"
+          has /solutions/table-linen-manufacturer/ "table linen page round cloth arithmetic" "needs a 140 cm"
+          has /solutions/apron-manufacturer/ "apron page title" "Cotton Apron Manufacturer in India"
+          has /solutions/cushion-cover-manufacturer/ "cushion page title" "Cushion Cover Manufacturer in India"
+          has /sitemap.xml "sitemap lists the bed sheet page" "/solutions/bed-sheet-manufacturer/"
+
           echo "── HS code guide ──"
           has /updates/hs-code-for-towels-what-the-code-covers-and-how-to-confirm-it/ \
             "the HS code guide is rendered" "What the six digits fix and what they leave open"

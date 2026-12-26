@@ -76,6 +76,7 @@ const ARTICLE_GUIDES = [
       'solutions/cotton-towel-manufacturer-india',
       'export/germany-cotton-towel-supplier',
       'export/sweden-cotton-towel-supplier',
+      'solutions/bed-sheet-manufacturer',
     ],
   },
   {
@@ -120,6 +121,7 @@ const ARTICLE_GUIDES = [
       'solutions/custom-logo-towels',
       'solutions/coloured-towel-manufacturer',
       'solutions/hand-face-towels-wholesale',
+      'solutions/bed-sheet-manufacturer',
     ],
   },
   {
@@ -161,6 +163,8 @@ const ARTICLE_GUIDES = [
       'solutions/organic-cotton-linen-manufacturer',
       'export/sweden-cotton-towel-supplier',
       'export/germany-cotton-towel-supplier',
+      'solutions/bed-sheet-manufacturer',
+      'solutions/table-linen-manufacturer',
     ],
   },
   {
@@ -251,6 +255,8 @@ const ARTICLE_GUIDES = [
       'export/canada-cotton-towel-supplier',
       'solutions/kitchen-towel-manufacturer',
       'solutions/beach-towel-manufacturer',
+      'solutions/cushion-cover-manufacturer',
+      'solutions/apron-manufacturer',
     ],
   },
   {
@@ -399,6 +405,7 @@ const ARTICLE_GUIDES = [
       'solutions/beach-towel-manufacturer',
       'solutions/custom-logo-towels',
       'solutions/jacquard-towel-manufacturer',
+      'solutions/apron-manufacturer',
     ],
   },
   {
@@ -496,6 +503,9 @@ const ARTICLE_GUIDES = [
       'solutions/towel-exporter-jaipur',
       'solutions/organic-cotton-linen-manufacturer',
       'solutions/bathrobe-manufacturer',
+      'solutions/bed-sheet-manufacturer',
+      'solutions/table-linen-manufacturer',
+      'solutions/cushion-cover-manufacturer',
     ],
   },
 ];
