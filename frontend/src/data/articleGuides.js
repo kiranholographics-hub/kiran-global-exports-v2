@@ -527,6 +527,20 @@ const ARTICLE_GUIDES = [
       'solutions/hotel-towel-manufacturer',
     ],
   },
+  {
+    slug: 'towel-labelling-requirements-uk-eu',
+    title: 'Towel labelling requirements for the UK and EU — fibre content, care symbols and GPSR details',
+    pages: [
+      'solutions/private-label-towel-manufacturer',
+      'solutions/custom-logo-towels',
+      'solutions/bath-towel-manufacturer',
+      'solutions/hand-face-towels-wholesale',
+      'export/uk-cotton-towel-supplier',
+      'export/germany-cotton-towel-supplier',
+      'export/netherlands-cotton-towel-supplier',
+      'export/france-cotton-towel-supplier',
+    ],
+  },
 ];
 
 export function getLandingPagesForArticle(articleSlug) {

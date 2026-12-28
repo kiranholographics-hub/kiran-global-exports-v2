@@ -699,6 +699,12 @@ jobs:
           has /updates/terry-towel-manufacturing-process/ "manufacturing process guide is live" "Terry towel manufacturing process"
           has /sitemap.xml "sitemap lists the process guide" "/updates/terry-towel-manufacturing-process/"
 
+          echo "── UK and EU towel labelling guide ──"
+          has /updates/towel-labelling-requirements-uk-eu/ "labelling guide is live" "Towel labelling requirements for the UK and EU"
+          has /updates/towel-labelling-requirements-uk-eu/ "labelling guide has the worked composition example" "92% cotton, 8% viscose"
+          has /updates/towel-labelling-requirements-uk-eu/ "labelling guide has the summary table" "<table"
+          has /sitemap.xml "sitemap lists the labelling guide" "/updates/towel-labelling-requirements-uk-eu/"
+
           echo "── HS code guide ──"
           has /updates/hs-code-for-towels-what-the-code-covers-and-how-to-confirm-it/ \
             "the HS code guide is rendered" "What the six digits fix and what they leave open"
