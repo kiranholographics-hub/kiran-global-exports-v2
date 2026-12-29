@@ -705,6 +705,14 @@ jobs:
           has /updates/towel-labelling-requirements-uk-eu/ "labelling guide has the summary table" "<table"
           has /sitemap.xml "sitemap lists the labelling guide" "/updates/towel-labelling-requirements-uk-eu/"
 
+          echo "── White towel page, Gulf hotel linen titles ──"
+          has /solutions/white-towel-manufacturer/ "white towel page title" "White Towel Manufacturer in India"
+          has /solutions/white-towel-manufacturer/ "white towel page explains brightener and chlorine" "optical brightener"
+          has /sitemap.xml "sitemap lists the white towel page" "/solutions/white-towel-manufacturer/"
+          has /export/uae-cotton-towel-supplier/ "UAE page targets hotel linen" "Hotel Linen &amp; Towel Supplier for UAE"
+          has /export/saudi-arabia-cotton-towel-supplier/ "Saudi page targets hotel linen" "Hotel Linen &amp; Towel Supplier for Saudi Arabia"
+          has /export/qatar-cotton-towel-supplier/ "Qatar page targets hotel linen" "Hotel Linen &amp; Towel Supplier for Qatar"
+
           echo "── HS code guide ──"
           has /updates/hs-code-for-towels-what-the-code-covers-and-how-to-confirm-it/ \
             "the HS code guide is rendered" "What the six digits fix and what they leave open"

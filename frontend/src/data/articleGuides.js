@@ -37,6 +37,7 @@ const ARTICLE_GUIDES = [
       'solutions/bath-towel-manufacturer',
       'solutions/hand-face-towels-wholesale',
       'solutions/hotel-linen-supplier',
+      'solutions/white-towel-manufacturer',
     ],
   },
   {
@@ -95,6 +96,7 @@ const ARTICLE_GUIDES = [
       'solutions/hand-face-towels-wholesale',
       'solutions/luxury-towel-manufacturer',
       'solutions/hotel-linen-supplier',
+      'solutions/white-towel-manufacturer',
     ],
   },
   {
@@ -372,6 +374,7 @@ const ARTICLE_GUIDES = [
       'solutions/cotton-towel-manufacturer-india',
       'solutions/coloured-towel-manufacturer',
       'solutions/jacquard-towel-manufacturer',
+      'solutions/white-towel-manufacturer',
     ],
   },
   {
@@ -384,6 +387,7 @@ const ARTICLE_GUIDES = [
       'solutions/hotel-pool-towels',
       'solutions/cotton-towel-manufacturer-india',
       'solutions/hotel-linen-supplier',
+      'solutions/white-towel-manufacturer',
     ],
   },
   {

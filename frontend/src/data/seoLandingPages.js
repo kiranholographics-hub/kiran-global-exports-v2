@@ -298,14 +298,15 @@ const PAGES = {
   'export/uae-cotton-towel-supplier': {
     section: 'export',
     eyebrow: 'United Arab Emirates',
-    seoTitle: 'Cotton Towel Supplier for UAE Importers & Hotels',
+    seoTitle: 'Hotel Linen & Towel Supplier for UAE Hotels & Importers',
     seoDescription:
-      'Cotton towel supplier for UAE importers and hotel groups — ringspun towels made at our partner mill in Solapur, sample-first, FOB direct to Jebel Ali.',
-    heading: 'Cotton towel supplier for the United Arab Emirates.',
+      'Hotel towels, bathrobes and bed and table linen from India for UAE hotel groups and importers: sample-first, FOB direct to Jebel Ali or Khalifa Port.',
+    heading: 'Hotel towel and linen supplier for the United Arab Emirates.',
     lead: 'Hotel towels, bath ranges, pool towels and bathrobes in 100% cotton ringspun, made to an approved sample at our partner mill in Solapur — built for UAE hospitality groups, importers and private-label brands, shipped FOB direct.',
     intro: [
       'The UAE buys towels at hospitality volumes, and the specification that matters is the one that survives an industrial laundry — not the one that feels best in a showroom. For hotel groups in Dubai and Abu Dhabi we usually build ringspun terry for the volume programme, with vat-dyed colour that holds through repeated commercial washing rather than greying out over a season — and keep zero-twist for suites and spas, where softness matters more than wash count.',
       'Production is at our manufacturing partner V P Mundada in Solapur, weaving since 1972, and quotations are FOB direct to Jebel Ali, Khalifa Port or Sharjah. The India-UAE Comprehensive Economic Partnership Agreement, in force since May 2022, lowered duty on a large share of Indian textile exports — we confirm the applicable tariff line for your product before you order. Hotel towels, bath ranges, pool towels and bathrobes can be produced to one matched specification across a property.',
+      'Many UAE buyers are looking for a hotel linen supplier rather than a towel supplier: one source for the towels, the bathrobes and the bed and table linen that goes with them. We quote both. Towels and bathrobes are made at V P Mundada, and bed sheets, pillow covers, tablecloths and napkins are made by our linen partner Cotonex in Karur, with one export team handling the specification, samples and shipment for both. Our hotel linen page explains how the two are specified together.',
     ],
     buyers: [
       'Hotel groups, resorts and hospitality supply companies',
@@ -314,6 +315,10 @@ const PAGES = {
       'Spa, pool, gym and serviced-apartment operators',
     ],
     faqs: [
+      {
+        q: 'Do you supply hotel bed linen as well as towels?',
+        a: 'Yes. Bed sheets, pillow covers, tablecloths and napkins are made by our linen partner Cotonex in Karur and can be quoted with your towels in one enquiry. Send the sheet sizes, thread count and weave you use alongside the towel specification.',
+      },
       {
         q: 'Which UAE ports do you ship to?',
         a: 'We coordinate FOB shipment to major UAE ports including Jebel Ali (Dubai), Khalifa Port (Abu Dhabi) and Sharjah; your freight forwarder handles the onward leg from origin.',
@@ -331,14 +336,15 @@ const PAGES = {
   'export/saudi-arabia-cotton-towel-supplier': {
     section: 'export',
     eyebrow: 'Saudi Arabia',
-    seoTitle: 'Cotton Towel Supplier for Saudi Arabia Importers',
+    seoTitle: 'Hotel Linen & Towel Supplier for Saudi Arabia',
     seoDescription:
-      'Cotton towel supplier for Saudi importers and hotels — ringspun towels made at our partner mill in Solapur, sample-first, FOB to Jeddah and Dammam.',
-    heading: 'Cotton towel supplier for Saudi Arabia.',
+      'Hotel towels, bathrobes and bed linen from India for Saudi hotel groups and importers: sample-first, colour fixed by lab dip, FOB to Jeddah and Dammam.',
+    heading: 'Hotel towel and linen supplier for Saudi Arabia.',
     lead: 'Hotel towels, bath ranges, bathrobes and bath mats in 100% cotton ringspun, produced against an approved sample at our partner mill in Solapur and shipped FOB direct to Saudi importers, hospitality groups and retail buyers.',
     intro: [
       'Saudi hospitality buying runs to scale — hotel groups, serviced apartments and institutional contracts ordering the same towel repeatedly for years. That makes consistency the specification, so colour is approved by lab dip before bulk dyeing and every batch is checked against the sample you approved, which is what lets a shipment two years from now match the towels already in service.',
       'Cotton bath towels, hotel and border ranges, bathrobes and bath mats are woven at our manufacturing partner V P Mundada in Solapur and quoted FOB direct to Jeddah Islamic Port or King Abdulaziz Port in Dammam. Certificate of origin, commercial invoice, packing list and the supporting conformity documentation your clearing agent asks for are prepared with each shipment.',
+      'For a hotel or serviced-apartment programme the towels are usually only half the order. Bed sheets, pillow covers and table linen are made by our linen partner Cotonex in Karur and can be quoted in the same enquiry, specified to your colour standard and approved on samples before bulk. One export team handles both, so a property can be supplied from one source. Our hotel linen page sets out how the two are specified.',
     ],
     buyers: [
       'Hotel groups, resorts and serviced-apartment operators',
@@ -347,6 +353,10 @@ const PAGES = {
       'Private-label and retail brands',
     ],
     faqs: [
+      {
+        q: 'Can you supply bed linen for Saudi hotels as well as towels?',
+        a: 'Yes. Bed sheets, pillow covers and table linen are made by our linen partner Cotonex in Karur and quoted with the towels in one enquiry. Tell us the sheet sizes, thread count and weave your properties use.',
+      },
       {
         q: 'Which Saudi ports do you ship to?',
         a: 'We coordinate FOB shipment to major Saudi ports including Jeddah Islamic Port and King Abdulaziz Port in Dammam; your freight forwarder and clearing agent handle the onward leg.',
@@ -881,14 +891,15 @@ const PAGES = {
   'export/qatar-cotton-towel-supplier': {
     section: 'export',
     eyebrow: 'Qatar',
-    seoTitle: 'Cotton Towel Supplier for Qatar Importers & Hotels',
+    seoTitle: 'Hotel Linen & Towel Supplier for Qatar Hotels',
     seoDescription:
-      'Cotton towel supplier for Qatar hotel groups and importers — ringspun towels made at our partner mill in Solapur, sample-first, FOB direct to Hamad Port.',
-    heading: 'Cotton towel supplier for Qatar importers and hotels.',
+      'Hotel towels, bathrobes and bed linen from India for Qatar hotel groups and importers: five-star specifications, sample-first, FOB direct to Hamad Port.',
+    heading: 'Hotel towel and linen supplier for Qatar.',
     lead: 'Bath towels, hotel ranges, bathrobes and bath mats in 100% cotton ringspun, made to your specification at our partner mill in Solapur and shipped FOB direct to Qatar.',
     intro: [
       "Qatar has been building hotel capacity faster than almost anywhere else in the Gulf over the past several years, and a lot of that new supply sits at the upper end — five-star and luxury properties where guests notice towel quality specifically, not just whether one was provided. That raises the bar on GSM, hand-feel and colour consistency compared with a budget or mid-market programme, and it's worth specifying accordingly rather than defaulting to a standard hospitality spec.",
       'Qatar is a member of the Gulf Cooperation Council alongside the UAE and Saudi Arabia, both existing export markets for us, so the certification and compliance documentation we already prepare for those shipments — OEKO-TEX, ISO, BSCI, certificate of origin — covers the same ground here. Production is at our manufacturing partner V P Mundada in Solapur, weaving since 1972, with FOB shipment coordinated to Hamad Port.',
+      'At the upper end, the bed linen is judged as closely as the towels. Bed sheets, pillow covers, tablecloths and napkins are made by our linen partner Cotonex in Karur and can be quoted with the towels in one enquiry: percale or sateen, the thread count and the colour are agreed on samples before bulk, as they are for the towels. Our hotel linen page explains how the two are specified together.',
     ],
     buyers: [
       'Luxury and five-star hotel groups and resort operators',
@@ -900,6 +911,10 @@ const PAGES = {
       {
         q: 'Can you meet the specification expected at a five-star property?',
         a: "Yes — GSM, yarn and finish are built to your brief rather than a fixed standard hospitality spec, and a physical sample is approved before bulk so you can confirm hand-feel and weight match what a luxury property expects before committing.",
+      },
+      {
+        q: 'Do you supply hotel bed linen for Qatar as well as towels?',
+        a: 'Yes. Bed sheets, pillow covers, tablecloths and napkins are made by our linen partner Cotonex in Karur and can be quoted with your towels in one enquiry. Send the sheet sizes, weave and thread count your properties use.',
       },
       {
         q: 'Which port do you ship to for Qatar?',
@@ -2681,6 +2696,64 @@ const PAGES = {
     relatedMarket: { href: '/solutions/zero-twist-towel-manufacturer', label: 'See our zero twist towel page' },
   },
 
+  // White towels: facts from towelCatalog.js (Pure White Towel: shade set
+  // by optical brightener, brightener and chlorine compatibility are two
+  // specs; Cotton Bath Towel: ringspun for hotel laundry; Hotel Border
+  // Towel: dobby border as a size reference; Zero Twist: not for tunnel
+  // washing). GSM bands as on the bulk hotel towels page. No claim of a
+  // bleach-fast guarantee: whiteness after chlorine is checked on sample.
+  'solutions/white-towel-manufacturer': {
+    section: 'solutions',
+    eyebrow: 'White Towels',
+    seoTitle: 'White Towel Manufacturer in India: Hotel Whites Wholesale',
+    seoDescription:
+      'White cotton towels wholesale from India for hotels, spas and retail: the shade of white and chlorine-bleach behaviour specified together, sample-first.',
+    heading: 'White towels, specified to stay white.',
+    lead: 'Pure white 100% cotton terry towels for hotels, spas, laundries and retail ranges, woven at our partner mill V P Mundada in Solapur, with the shade of white and how it behaves in your laundry agreed before the finishing is run.',
+    meta: [
+      { label: '100% Cotton Terry' },
+      { label: 'Shade & Bleach Specified' },
+      { label: 'Sample First' },
+    ],
+    intro: [
+      'Hotels buy white because white can be washed hot and bleached. Stains that would ruin a coloured towel come out, and every white towel in the building can go through the same wash programme. That is why most large hotel laundry programmes rely on chlorine bleach, and why a white towel has to be specified for the laundry it will go through, not only for how it looks on the day it arrives.',
+      '"White" is not one specification. The finishing usually adds an optical brightener, and the brightener can move the shade warmer or cooler. The same treatment affects how the towel responds to chlorine. A towel finished for the cleanest white under shop or fluorescent lighting is not automatically the one that holds its whiteness best after fifty industrial chlorine washes, so tell us which matters more for your programme before the finishing is run, and the sample is checked against it. If you already have a white you need to match, send a towel and the shade is matched to it.',
+      'The rest of the specification follows the laundry. For volume hotel use the pile is ringspun cotton, which takes hundreds of commercial wash cycles without the pile matting down. Zero-twist towels are softer, but they are not built for industrial tunnel washing. A white dobby border is woven into the towel, not printed, and gives housekeeping a reference line for telling bath, hand and face towels apart in a stack. If your laundry uses chlorine, keep the border white as well: a coloured border and a bleach cycle are a poor match.',
+    ],
+    buyers: [
+      'Hotel groups, resorts and serviced apartments',
+      'Laundries and linen-rental services',
+      'Spas, salons and fitness operators',
+      'Retail and private-label brands selling white towels',
+    ],
+    faqs: [
+      {
+        q: 'Why do hotels use white towels?',
+        a: 'Because white towels can be washed hot and bleached, so stains come out and every towel in a property can go through one wash programme. White also shows at a glance that a towel is clean.',
+      },
+      {
+        q: 'Will the towels stay white with chlorine bleach?',
+        a: 'That depends on the finishing, and it is specified, not assumed. The optical brightener that gives the brightest white on delivery is not always the one that holds up best under repeated chlorine washing. Tell us whether your laundry uses chlorine and which matters more, and the sample is checked for it before bulk.',
+      },
+      {
+        q: 'What GSM is usual for white hotel towels?',
+        a: 'Most full-service hotels specify 500 to 600 GSM. 300 to 400 GSM dries faster and costs less to launder, and 600 to 900 GSM is the luxury and spa end. For volume laundry, ringspun terry is the durable choice.',
+      },
+      {
+        q: 'Can a white towel have a coloured border?',
+        a: 'Yes, as a woven yarn-dyed border, but not if the towels will be chlorine bleached, because a bleach cycle can fade the border. For a chlorine programme, a white-on-white dobby border gives the same size reference without the risk.',
+      },
+      {
+        q: 'What should we send for a quotation?',
+        a: 'The towel types and finished sizes, GSM or feel, quantity per size, how the towels will be washed (chlorine or not, and whether by tunnel washer), a white you want to match if you have one, any border or logo, the packing and the destination port.',
+      },
+      MATCH_FAQ,
+      MOQ_FAQ,
+      SAMPLE_FAQ,
+    ],
+    relatedMarket: { href: '/solutions/bulk-hotel-towels', label: 'Ordering by the container? See bulk hotel towels' },
+  },
+
   'solutions/dobby-border-towel-manufacturer': {
     section: 'solutions',
     eyebrow: 'Dobby Border',
@@ -2939,7 +3012,7 @@ const CORE_SOLUTIONS = [
 // 2026). With an earlier cap of 10 and 12 pages, the two newest (Jaipur, Solapur) fell off every list, so
 // no landing page linked to the Solapur page at all. Raise this again if
 // the list grows past it, rather than letting new pages drop off.
-const MAX_SOLUTION_NEIGHBOURS = 31;
+const MAX_SOLUTION_NEIGHBOURS = 32;
 
 export function getRelatedLandingPages(section, slug, locale = 'en') {
   const current = `${section}/${slug}`;
