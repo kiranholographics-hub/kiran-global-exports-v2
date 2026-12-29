@@ -2935,7 +2935,12 @@ export function getSeoLandingPage(section, slug, locale = 'en') {
     [SAMPLE_FAQ, shared.faqs.sample],
   ]);
   const ownFaqs = [...copy.faqs];
-  const faqs = page.faqs.map((faq) => sharedFaqs.get(faq) || ownFaqs.shift());
+  // A page can gain an English FAQ before its translation catches up;
+  // drop the untranslated slot rather than render undefined (which broke
+  // the Arabic Gulf pages in the prerender, deploy #162).
+  const faqs = page.faqs
+    .map((faq) => sharedFaqs.get(faq) || ownFaqs.shift())
+    .filter(Boolean);
 
   return {
     ...page,
