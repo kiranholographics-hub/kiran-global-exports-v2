@@ -545,6 +545,17 @@ const ARTICLE_GUIDES = [
       'export/france-cotton-towel-supplier',
     ],
   },
+  {
+    slug: 'what-do-hotels-use-to-get-towels-white',
+    title: 'What do hotels use to get towels white? The wash process, and what the towel must be built for',
+    pages: [
+      'solutions/white-towel-manufacturer',
+      'solutions/hotel-towel-manufacturer',
+      'solutions/bulk-hotel-towels',
+      'solutions/hotel-pool-towels',
+      'solutions/zero-twist-towel-manufacturer',
+    ],
+  },
 ];
 
 export function getLandingPagesForArticle(articleSlug) {

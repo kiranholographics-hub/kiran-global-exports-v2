@@ -713,6 +713,12 @@ jobs:
           has /export/saudi-arabia-cotton-towel-supplier/ "Saudi page targets hotel linen" "Hotel Linen &amp; Towel Supplier for Saudi Arabia"
           has /export/qatar-cotton-towel-supplier/ "Qatar page targets hotel linen" "Hotel Linen &amp; Towel Supplier for Qatar"
 
+          echo "── Hotel towel whiteness guide ──"
+          has /updates/what-do-hotels-use-to-get-towels-white/ "whiteness guide is live" "What do hotels use to get towels white?"
+          has /updates/what-do-hotels-use-to-get-towels-white/ "whiteness guide has the wash table" "<table"
+          has /updates/what-do-hotels-use-to-get-towels-white/ "whiteness guide has the worked wash count" "122 washes a year"
+          has /sitemap.xml "sitemap lists the whiteness guide" "/updates/what-do-hotels-use-to-get-towels-white/"
+
           echo "── HS code guide ──"
           has /updates/hs-code-for-towels-what-the-code-covers-and-how-to-confirm-it/ \
             "the HS code guide is rendered" "What the six digits fix and what they leave open"
