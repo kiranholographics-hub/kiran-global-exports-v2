@@ -5,7 +5,10 @@ let initialized = false;
 // No-ops entirely when VITE_GA_MEASUREMENT_ID isn't set, so local/dev/CI
 // builds never send real traffic to the production GA4 property.
 export function initGA() {
-  if (!GA_ID || initialized) return;
+  // navigator.webdriver: the build's prerender browser. Without this every
+  // deploy would send a page view per page from GitHub, and the gtag
+  // script tag would be saved into the prerendered HTML.
+  if (!GA_ID || initialized || navigator.webdriver) return;
   initialized = true;
 
   const script = document.createElement('script');
@@ -23,6 +26,28 @@ export function initGA() {
   // route change via trackPageview() instead of relying on the default
   // once-per-load auto pageview.
   window.gtag('config', GA_ID, { send_page_view: false });
+
+  // Email, WhatsApp and phone links are how most buyers make contact.
+  // One listener for the whole site reports each click as a lead event.
+  document.addEventListener('click', (e) => {
+    const link = e.target.closest && e.target.closest('a[href]');
+    if (!link) return;
+    const href = link.getAttribute('href') || '';
+    const method = href.startsWith('mailto:')
+      ? 'email'
+      : href.includes('wa.me/')
+        ? 'whatsapp'
+        : href.startsWith('tel:')
+          ? 'phone'
+          : null;
+    if (method) trackEvent('contact_click', { method, page_path: window.location.pathname });
+  });
+}
+
+/** Send a GA4 event; does nothing when analytics is off. */
+export function trackEvent(name, params = {}) {
+  if (!window.gtag) return;
+  window.gtag('event', name, params);
 }
 
 export function trackPageview(path) {

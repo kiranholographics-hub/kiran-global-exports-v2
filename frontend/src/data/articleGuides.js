@@ -71,6 +71,11 @@ const ARTICLE_GUIDES = [
       'export/saudi-arabia-cotton-towel-supplier',
       'export/qatar-cotton-towel-supplier',
       'export/france-cotton-towel-supplier',
+      'solutions/bath-mat-manufacturer',
+      'solutions/bath-towel-manufacturer',
+      'solutions/hand-face-towels-wholesale',
+      'solutions/hotel-linen-supplier',
+      'solutions/white-towel-manufacturer',
     ],
   },
   {
@@ -84,6 +89,12 @@ const ARTICLE_GUIDES = [
       'export/denmark-cotton-towel-supplier',
       'export/italy-cotton-towel-supplier',
       'export/israel-cotton-towel-supplier',
+      'solutions/kitchen-towel-manufacturer',
+      'solutions/waffle-towel-manufacturer',
+      'solutions/spa-towel-manufacturer',
+      'solutions/bath-towel-manufacturer',
+      'solutions/one-side-terry-towel-manufacturer',
+      'solutions/luxury-towel-manufacturer',
     ],
   },
   {
@@ -106,6 +117,7 @@ const ARTICLE_GUIDES = [
       'solutions/cotton-towel-manufacturer-india',
       'export/germany-cotton-towel-supplier',
       'export/sweden-cotton-towel-supplier',
+      'solutions/bed-sheet-manufacturer',
     ],
   },
   {
@@ -118,6 +130,11 @@ const ARTICLE_GUIDES = [
       'export/qatar-cotton-towel-supplier',
       'export/poland-cotton-towel-supplier',
       'export/peru-cotton-towel-supplier',
+      'solutions/bath-towel-manufacturer',
+      'solutions/hand-face-towels-wholesale',
+      'solutions/luxury-towel-manufacturer',
+      'solutions/hotel-linen-supplier',
+      'solutions/white-towel-manufacturer',
     ],
   },
   {
@@ -130,6 +147,7 @@ const ARTICLE_GUIDES = [
       'export/spain-cotton-towel-supplier',
       'export/mexico-cotton-towel-supplier',
       'export/colombia-cotton-towel-supplier',
+      'solutions/spa-towel-manufacturer',
     ],
   },
   {
@@ -142,6 +160,12 @@ const ARTICLE_GUIDES = [
       'export/japan-cotton-towel-supplier',
       'export/saudi-arabia-cotton-towel-supplier',
       'export/france-cotton-towel-supplier',
+      'solutions/kitchen-towel-manufacturer',
+      'solutions/bath-mat-manufacturer',
+      'solutions/custom-logo-towels',
+      'solutions/coloured-towel-manufacturer',
+      'solutions/hand-face-towels-wholesale',
+      'solutions/bed-sheet-manufacturer',
     ],
   },
   {
@@ -173,6 +197,7 @@ const ARTICLE_GUIDES = [
       'export/new-zealand-cotton-towel-supplier',
       'export/netherlands-cotton-towel-supplier',
       'export/south-america-cotton-towel-supplier',
+      'solutions/beach-towel-manufacturer',
     ],
   },
   {
@@ -182,6 +207,8 @@ const ARTICLE_GUIDES = [
       'solutions/organic-cotton-linen-manufacturer',
       'export/sweden-cotton-towel-supplier',
       'export/germany-cotton-towel-supplier',
+      'solutions/bed-sheet-manufacturer',
+      'solutions/table-linen-manufacturer',
     ],
   },
   {
@@ -206,6 +233,8 @@ const ARTICLE_GUIDES = [
       'export/oman-cotton-towel-supplier',
       'export/netherlands-cotton-towel-supplier',
       'export/canada-cotton-towel-supplier',
+      'solutions/bath-mat-manufacturer',
+      'solutions/coloured-towel-manufacturer',
     ],
   },
   {
@@ -215,6 +244,8 @@ const ARTICLE_GUIDES = [
       'export/usa-cotton-towel-supplier',
       'solutions/cotton-towel-manufacturer-india',
       'solutions/private-label-towel-manufacturer',
+      'solutions/beach-towel-manufacturer',
+      'solutions/kitchen-towel-manufacturer',
     ],
   },
   {
@@ -227,6 +258,11 @@ const ARTICLE_GUIDES = [
       'solutions/zero-twist-towel-manufacturer',
       'export/spain-cotton-towel-supplier',
       'export/brazil-cotton-towel-supplier',
+      'solutions/kitchen-towel-manufacturer',
+      'solutions/bath-mat-manufacturer',
+      'solutions/waffle-towel-manufacturer',
+      'solutions/one-side-terry-towel-manufacturer',
+      'solutions/jacquard-towel-manufacturer',
     ],
   },
   {
@@ -261,6 +297,10 @@ const ARTICLE_GUIDES = [
       'export/usa-cotton-towel-supplier',
       'export/uk-cotton-towel-supplier',
       'export/canada-cotton-towel-supplier',
+      'solutions/kitchen-towel-manufacturer',
+      'solutions/beach-towel-manufacturer',
+      'solutions/cushion-cover-manufacturer',
+      'solutions/apron-manufacturer',
     ],
   },
   {
@@ -370,6 +410,9 @@ const ARTICLE_GUIDES = [
       'solutions/dobby-border-towel-manufacturer',
       'solutions/hotel-pool-towels',
       'solutions/cotton-towel-manufacturer-india',
+      'solutions/coloured-towel-manufacturer',
+      'solutions/jacquard-towel-manufacturer',
+      'solutions/white-towel-manufacturer',
     ],
   },
   {
@@ -381,6 +424,8 @@ const ARTICLE_GUIDES = [
       'solutions/hotel-towel-manufacturer',
       'solutions/hotel-pool-towels',
       'solutions/cotton-towel-manufacturer-india',
+      'solutions/hotel-linen-supplier',
+      'solutions/white-towel-manufacturer',
     ],
   },
   {
@@ -392,6 +437,7 @@ const ARTICLE_GUIDES = [
       'export/usa-cotton-towel-supplier',
       'export/canada-cotton-towel-supplier',
       'export/uk-cotton-towel-supplier',
+      'solutions/bamboo-towel-manufacturer',
     ],
   },
   {
@@ -403,6 +449,10 @@ const ARTICLE_GUIDES = [
       'solutions/bulk-hotel-towels',
       'solutions/hotel-pool-towels',
       'solutions/dobby-border-towel-manufacturer',
+      'solutions/beach-towel-manufacturer',
+      'solutions/custom-logo-towels',
+      'solutions/jacquard-towel-manufacturer',
+      'solutions/apron-manufacturer',
     ],
   },
   {
@@ -414,6 +464,7 @@ const ARTICLE_GUIDES = [
       'solutions/hotel-towels-supplier-what-to-check',
       'solutions/private-label-towel-manufacturer',
       'export/usa-cotton-towel-supplier',
+      'solutions/luxury-towel-manufacturer',
     ],
   },
   {
@@ -478,6 +529,7 @@ const ARTICLE_GUIDES = [
       'solutions/hotel-towel-manufacturer',
       'solutions/private-label-towel-manufacturer',
       'export/uae-cotton-towel-supplier',
+      'solutions/spa-towel-manufacturer',
     ],
   },
   {
@@ -488,6 +540,7 @@ const ARTICLE_GUIDES = [
       'solutions/zero-twist-towel-manufacturer',
       'solutions/hotel-towel-manufacturer',
       'solutions/private-label-towel-manufacturer',
+      'solutions/luxury-towel-manufacturer',
     ],
   },
   {
@@ -499,6 +552,46 @@ const ARTICLE_GUIDES = [
       'solutions/towel-exporter-jaipur',
       'solutions/organic-cotton-linen-manufacturer',
       'solutions/bathrobe-manufacturer',
+      'solutions/bed-sheet-manufacturer',
+      'solutions/table-linen-manufacturer',
+      'solutions/cushion-cover-manufacturer',
+      'solutions/hotel-linen-supplier',
+    ],
+  },
+  {
+    slug: 'terry-towel-manufacturing-process',
+    title: 'Terry towel manufacturing process — from yarn to carton, and what to check at each stage',
+    pages: [
+      'solutions/cotton-towel-manufacturer-india',
+      'solutions/solapur-towel-manufacturer',
+      'solutions/bath-towel-manufacturer',
+      'solutions/one-side-terry-towel-manufacturer',
+      'solutions/hotel-towel-manufacturer',
+    ],
+  },
+  {
+    slug: 'towel-labelling-requirements-uk-eu',
+    title: 'Towel labelling requirements for the UK and EU — fibre content, care symbols and GPSR details',
+    pages: [
+      'solutions/private-label-towel-manufacturer',
+      'solutions/custom-logo-towels',
+      'solutions/bath-towel-manufacturer',
+      'solutions/hand-face-towels-wholesale',
+      'export/uk-cotton-towel-supplier',
+      'export/germany-cotton-towel-supplier',
+      'export/netherlands-cotton-towel-supplier',
+      'export/france-cotton-towel-supplier',
+    ],
+  },
+  {
+    slug: 'what-do-hotels-use-to-get-towels-white',
+    title: 'What do hotels use to get towels white? The wash process, and what the towel must be built for',
+    pages: [
+      'solutions/white-towel-manufacturer',
+      'solutions/hotel-towel-manufacturer',
+      'solutions/bulk-hotel-towels',
+      'solutions/hotel-pool-towels',
+      'solutions/zero-twist-towel-manufacturer',
     ],
   },
 ];

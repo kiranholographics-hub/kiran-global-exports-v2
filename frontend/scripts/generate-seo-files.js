@@ -41,6 +41,7 @@ import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { siteConfig } from '../src/data/config.js';
 import { CONSOLIDATED_UPDATES } from '../src/data/consolidatedUpdates.js';
+import { isThinUpdate } from '../src/data/thinUpdates.js';
 import { SEO_LANDING_ROUTES, getLandingPageGroups } from '../src/data/seoLandingPages.js';
 import { TOWEL_CATEGORY_ROUTES, TOWEL_PRODUCT_ROUTES, DEPLOY_ROUTES } from '../src/data/deployRoutes.js';
 import { linenProducts } from '../src/data/linenCatalog.js';
@@ -150,9 +151,10 @@ async function fetchUpdateRoutes() {
   try {
     // A post that repeats a landing page's topic names that page as its
     // canonical (src/data/consolidatedUpdates.js), so it is left out here:
-    // a sitemap lists only the canonical URLs.
+    // a sitemap lists only the canonical URLs. A post too short to be
+    // indexed (src/data/thinUpdates.js) is noindex, so it is left out too.
     const updates = (await fetchJson('/api/updates?limit=500'))
-      .filter((u) => !CONSOLIDATED_UPDATES[u.slug]);
+      .filter((u) => !CONSOLIDATED_UPDATES[u.slug] && !isThinUpdate(u));
     publishedUpdates = updates;
     if (!updates.length) return [];
     // lastmod is only ever a date the article really changed on: the

@@ -593,6 +593,132 @@ jobs:
           has /updates/bamboo-towels-what-the-label-must-say/ "it names the FTC wording" "rayon (or viscose) made from bamboo"
           has /updates/bamboo-towels-what-the-label-must-say/ "it links to the private label page" "/solutions/private-label-towel-manufacturer"
           has /solutions/private-label-towel-manufacturer/ "the private label page lists the bamboo guide" "/updates/bamboo-towels-what-the-label-must-say"
+          echo "── Buyer pages and guide quote section ──"
+          has /updates/hs-code-for-towels-what-the-code-covers-and-how-to-confirm-it/ "the HS code guide ends with the quote section" "Sourcing towels from India?"
+          has /updates/bamboo-towels-what-the-label-must-say/ "the bamboo guide ends with the quote section" "Send us your specification."
+          has /solutions/hotel-towel-manufacturer/ "the hotel page title says India" "Hotel Towel Manufacturer &amp; Supplier in India"
+          has /solutions/private-label-towel-manufacturer/ "the private label page title says India" "Private Label Towel Manufacturer in India"
+          has /solutions/bulk-hotel-towels/ "the bulk page title says wholesale" "Bulk Hotel Towels Wholesale"
+          has /solutions/hotel-towel-manufacturer/ "the hotel page answers the GSM question" "What GSM should hotel towels be?"
+          has /solutions/hotel-towel-manufacturer/ "the hotel page answers the quantity question" "How many towels should a hotel order?"
+          has /solutions/private-label-towel-manufacturer/ "the private label page answers the logo question" "How can our logo go on the towel?"
+          has /solutions/bulk-hotel-towels/ "the bulk page answers the container question" "How many towels fit in a container?"
+          echo "── December duplicate posts point at their landing page ──"
+          has /updates/towel-manufacturers-in-india/ "India post canonical = India manufacturer page" \
+            'rel="canonical" href="https://www.kiranglobal-exports.com/solutions/cotton-towel-manufacturer-india/"'
+          has /updates/wholesale-towels-from-india/ "wholesale post canonical = bulk page" \
+            'rel="canonical" href="https://www.kiranglobal-exports.com/solutions/bulk-hotel-towels/"'
+          dsm=$(curl -sL --max-time 30 "$SITE/sitemap.xml" 2>/dev/null || true)
+          if printf '%s' "$dsm" | grep -qF "/updates/towel-manufacturers-in-india/"; then
+            echo "  BAD      sitemap still lists a consolidated December post"
+            failed=1
+          else
+            echo "  ok       sitemap leaves the consolidated December posts out"
+          fi
+
+          echo "── Short posts stay out of the index (thinUpdates.js) ──"
+          has /updates/towel-quality-beyond-gsm/ "a 76-word post is noindex, follow" 'content="noindex, follow"'
+          has /updates/hotel-towel-gsm-guide/ "a full guide stays indexable" 'content="index, follow, max-image-preview:large"'
+          has /updates/how-to-order-towels-and-linen-from-india-our-sample-first-process/ \
+            "a 279-word post stays indexable" 'content="index, follow, max-image-preview:large"'
+          if printf '%s' "$dsm" | grep -qF "/updates/towel-quality-beyond-gsm/"; then
+            echo "  BAD      sitemap still lists a noindex short post"
+            failed=1
+          else
+            echo "  ok       sitemap leaves the noindex short posts out"
+          fi
+
+          echo "── Bathrobe page ──"
+          has /solutions/bathrobe-manufacturer/ "bathrobe title names India" "Cotton Bathrobe Manufacturer in India for Hotels"
+          has /solutions/bathrobe-manufacturer/ "bathrobe weight FAQ" "What weight should a hotel bathrobe be?"
+          has /solutions/bathrobe-manufacturer/ "bathrobe shrinkage FAQ" "Will a cotton bathrobe shrink in the laundry?"
+
+          echo "── Kitchen, bath mat and beach towel pages ──"
+          has /solutions/kitchen-towel-manufacturer/ "kitchen page title" "Kitchen Towel Manufacturer in India"
+          has /solutions/kitchen-towel-manufacturer/ "kitchen page tea towel FAQ" "Do you make tea towels?"
+          has /solutions/bath-mat-manufacturer/ "bath mat page title" "Cotton Bath Mat Manufacturer in India"
+          has /solutions/bath-mat-manufacturer/ "bath mat page backing FAQ" "What fails first on a hotel bath mat?"
+          has /solutions/beach-towel-manufacturer/ "beach page title" "Beach Towel Manufacturer in India"
+          has /solutions/beach-towel-manufacturer/ "beach page links to the pool page" "/solutions/hotel-pool-towels"
+          has /solutions/hotel-towel-manufacturer/ "hotel page links to the bath mat page" "/solutions/bath-mat-manufacturer"
+          has /updates/cotton-bath-mat-manufacturer-in-india/ "bath mat post canonical = bath mat page" \
+            'rel="canonical" href="https://www.kiranglobal-exports.com/solutions/bath-mat-manufacturer/"'
+          has /sitemap.xml "sitemap lists the kitchen page" "/solutions/kitchen-towel-manufacturer/"
+
+          echo "── Pool towel page ──"
+          has /solutions/hotel-pool-towels/ "pool page title says wholesale" "Hotel Pool Towels Wholesale"
+          has /solutions/hotel-pool-towels/ "pool page size FAQ" "What size should a hotel pool towel be?"
+          has /solutions/hotel-pool-towels/ "pool page stripes FAQ" "Are the stripes woven or printed?"
+
+          echo "── Spa, waffle and logo towel pages ──"
+          has /solutions/spa-towel-manufacturer/ "spa page title" "Spa &amp; Salon Towels Wholesale"
+          has /solutions/spa-towel-manufacturer/ "spa page hair towel FAQ" "Do you make hair towels for salons?"
+          has /solutions/waffle-towel-manufacturer/ "waffle page title" "Waffle Towel Manufacturer in India"
+          has /solutions/waffle-towel-manufacturer/ "waffle page one-side FAQ" "What is a one-side waffle terry towel?"
+          has /solutions/custom-logo-towels/ "logo page title" "Custom Logo Towels in Bulk"
+          has /solutions/custom-logo-towels/ "logo page links to private label" "/solutions/private-label-towel-manufacturer"
+          has /updates/spa-towels-wholesale/ "spa post canonical = spa page" \
+            'rel="canonical" href="https://www.kiranglobal-exports.com/solutions/spa-towel-manufacturer/"'
+          has /sitemap.xml "sitemap lists the logo page" "/solutions/custom-logo-towels/"
+          lacks /sitemap.xml "sitemap drops the spa post" "/updates/spa-towels-wholesale/"
+
+          echo "── Bath, hand/face, one side terry, jacquard, bamboo, coloured pages ──"
+          has /solutions/bath-towel-manufacturer/ "bath towel page title" "Bath Towel Manufacturer in India"
+          has /solutions/bath-towel-manufacturer/ "bath towel page bath sheet size" "60 × 120 cm"
+          has /solutions/hand-face-towels-wholesale/ "hand towel page title" "Hand Towels &amp; Face Towels Wholesale"
+          has /solutions/one-side-terry-towel-manufacturer/ "one side terry page title" "One Side Terry Towel Manufacturer in India"
+          has /solutions/jacquard-towel-manufacturer/ "jacquard page title" "Jacquard Towel Manufacturer in India"
+          has /solutions/bamboo-towel-manufacturer/ "bamboo page names viscose" "bamboo viscose"
+          has /solutions/coloured-towel-manufacturer/ "coloured page title" "Coloured Towels Wholesale"
+          has /updates/bath-sheet-manufacturer-in-india/ "bath sheet post canonical = bath towel page" \
+            'rel="canonical" href="https://www.kiranglobal-exports.com/solutions/bath-towel-manufacturer/"'
+          has /sitemap.xml "sitemap lists the coloured page" "/solutions/coloured-towel-manufacturer/"
+
+          echo "── Oshibori page ──"
+          has /solutions/oshibori-towel-manufacturer/ "oshibori page title" "Oshibori Towel Manufacturer in India"
+          has /solutions/oshibori-towel-manufacturer/ "oshibori page sizes" "27 × 27 cm"
+          lacks /solutions/oshibori-towel-manufacturer/ "oshibori page does not claim the towel mill" "Towels are made at our manufacturing partner"
+          has /sitemap.xml "sitemap lists the oshibori page" "/solutions/oshibori-towel-manufacturer/"
+
+          echo "── Linen product pages (Cotonex) ──"
+          has /solutions/bed-sheet-manufacturer/ "bed sheet page title" "Bed Sheet Manufacturer in India"
+          has /solutions/bed-sheet-manufacturer/ "bed sheet page names Cotonex" "made by our linen partner Cotonex"
+          lacks /solutions/bed-sheet-manufacturer/ "bed sheet page does not claim the towel mill" "Towels are made at our manufacturing partner"
+          has /solutions/table-linen-manufacturer/ "table linen page title" "Table Linen Manufacturer in India"
+          has /solutions/table-linen-manufacturer/ "table linen page round cloth arithmetic" "needs a 140 cm"
+          has /solutions/apron-manufacturer/ "apron page title" "Cotton Apron Manufacturer in India"
+          has /solutions/cushion-cover-manufacturer/ "cushion page title" "Cushion Cover Manufacturer in India"
+          has /sitemap.xml "sitemap lists the bed sheet page" "/solutions/bed-sheet-manufacturer/"
+
+          echo "── Hotel linen, luxury towel pages, manufacturing process guide ──"
+          has /solutions/hotel-linen-supplier/ "hotel linen page title" "Hotel Linen Supplier from India"
+          has /solutions/hotel-linen-supplier/ "hotel linen page names both makers" "Two named makers"
+          lacks /solutions/hotel-linen-supplier/ "hotel linen page does not use the towel-only block" "Towels are made at our manufacturing partner"
+          has /solutions/luxury-towel-manufacturer/ "luxury page title" "Luxury Towel Manufacturer in India"
+          has /solutions/luxury-towel-manufacturer/ "luxury page cotton-name caution" "licensed"
+          has /updates/terry-towel-manufacturing-process/ "manufacturing process guide is live" "Terry towel manufacturing process"
+          has /sitemap.xml "sitemap lists the process guide" "/updates/terry-towel-manufacturing-process/"
+
+          echo "── UK and EU towel labelling guide ──"
+          has /updates/towel-labelling-requirements-uk-eu/ "labelling guide is live" "Towel labelling requirements for the UK and EU"
+          has /updates/towel-labelling-requirements-uk-eu/ "labelling guide has the worked composition example" "92% cotton, 8% viscose"
+          has /updates/towel-labelling-requirements-uk-eu/ "labelling guide has the summary table" "<table"
+          has /sitemap.xml "sitemap lists the labelling guide" "/updates/towel-labelling-requirements-uk-eu/"
+
+          echo "── White towel page, Gulf hotel linen titles ──"
+          has /solutions/white-towel-manufacturer/ "white towel page title" "White Towel Manufacturer in India"
+          has /solutions/white-towel-manufacturer/ "white towel page explains brightener and chlorine" "optical brightener"
+          has /sitemap.xml "sitemap lists the white towel page" "/solutions/white-towel-manufacturer/"
+          has /export/uae-cotton-towel-supplier/ "UAE page targets hotel linen" "Hotel Linen &amp; Towel Supplier for UAE"
+          has /export/saudi-arabia-cotton-towel-supplier/ "Saudi page targets hotel linen" "Hotel Linen &amp; Towel Supplier for Saudi Arabia"
+          has /export/qatar-cotton-towel-supplier/ "Qatar page targets hotel linen" "Hotel Linen &amp; Towel Supplier for Qatar"
+
+          echo "── Hotel towel whiteness guide ──"
+          has /updates/what-do-hotels-use-to-get-towels-white/ "whiteness guide is live" "What do hotels use to get towels white?"
+          has /updates/what-do-hotels-use-to-get-towels-white/ "whiteness guide has the wash table" "<table"
+          has /updates/what-do-hotels-use-to-get-towels-white/ "whiteness guide has the worked wash count" "122 washes a year"
+          has /sitemap.xml "sitemap lists the whiteness guide" "/updates/what-do-hotels-use-to-get-towels-white/"
+
           echo "── HS code guide ──"
           has /updates/hs-code-for-towels-what-the-code-covers-and-how-to-confirm-it/ \
             "the HS code guide is rendered" "What the six digits fix and what they leave open"

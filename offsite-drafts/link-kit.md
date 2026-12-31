@@ -8,6 +8,21 @@ websites mention it and link to it. The website already has enough
 pages. What it does not have yet is other sites pointing to it. Each
 listing below is one more of those.
 
+**Update 22 Dec 2026: a Google Maps listing already exists.** The older
+site www.kiranglobalexports.com (NowFloats / Boost 360, Solapur address:
+Bank Colony, Dnyaneshwar Nagar, Solapur 413004) is where Google Maps and
+call enquiries come from. So:
+
+- Do NOT create a second Google Business Profile. Find the existing one at
+  business.google.com and improve it (photos, products, posts, replies to
+  reviews). Two profiles for one business weaken both.
+- Keep that profile's website field as it is; it brings the enquiries. Put
+  links to www.kiranglobal-exports.com in its posts and products instead.
+- Use the address the Google Maps listing shows, letter for letter, on
+  every directory below, unless Raj sir decides otherwise.
+- On the older site, add a link to the new site in each new update and on
+  the About page. Do not paste the new site's text there.
+
 Rules for every listing:
 
 - Copy the name, address and phone **exactly** as in Part 1. The same

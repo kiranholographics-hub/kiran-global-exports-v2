@@ -28,6 +28,8 @@ jobs:
     # build no longer has.
     env:
       VITE_API_URL: https://api.kiranglobal-exports.com
+      # Google Analytics 4 property for this site (public ID, not a secret).
+      VITE_GA_MEASUREMENT_ID: G-CYQ9YM2S8J
       REQUIRE_API: '1'
       DRY_RUN: ${{ inputs.dry_run }}
 
@@ -513,6 +515,13 @@ jobs:
             failed=1
           else
             echo "  ok       $bundle points at the real API"
+          fi
+          if [ -n "$bundle" ] && curl -s "https://www.kiranglobal-exports.com$bundle" \
+               | grep -q "G-CYQ9YM2S8J"; then
+            echo "  ok       $bundle carries the Google Analytics ID"
+          else
+            echo "  BAD      $bundle has no Google Analytics ID"
+            failed=1
           fi
           # Informational only: whether the catalogue renders depends on the
           # API being up at this moment, which a deploy cannot control.

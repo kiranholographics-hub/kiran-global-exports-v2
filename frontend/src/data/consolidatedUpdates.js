@@ -51,6 +51,57 @@ export const CONSOLIDATED_UPDATES = {
   'gots-certified-organic-cotton-linen-now-available-for-importers': '/solutions/organic-cotton-linen-manufacturer',
   // Jaipur office
   'our-export-office-in-jaipur-your-contact-for-towels-and-linen-from-india': '/solutions/towel-exporter-jaipur',
+
+  // December 2026 /hq posts (150-300 words each) that repeat a landing
+  // page's search; two are "-2" copies of another post. The older
+  // country posts with their own angle (Dubai bath mats, South America
+  // pool season, zero twist spec for the USA) keep their own page.
+  // India manufacturer
+  'towel-manufacturers-in-india': '/solutions/cotton-towel-manufacturer-india',
+  'terry-towel-exporters-in-india': '/solutions/cotton-towel-manufacturer-india',
+  // Solapur
+  'solapur-terry-towels-woven-in-india-s-towel-city-since-1972': '/solutions/solapur-towel-manufacturer',
+  // Hotel towels
+  'white-hotel-towel-manufacturer-in-india': '/solutions/hotel-towel-manufacturer',
+  'towels-and-linen-for-vacation-rentals-from-india': '/solutions/hotel-towel-manufacturer',
+  'towels-and-linen-for-vacation-rentals-from-india-2': '/solutions/hotel-towel-manufacturer',
+  // Bulk / wholesale
+  'hotel-towels-wholesale-supplier': '/solutions/bulk-hotel-towels',
+  'wholesale-towels-from-india': '/solutions/bulk-hotel-towels',
+  // Custom / private label
+  'custom-towel-manufacturer-in-india': '/solutions/private-label-towel-manufacturer',
+  // Bathrobes
+  'cotton-bathrobe-manufacturer-in-india': '/solutions/bathrobe-manufacturer',
+  'bathrobe-manufacturer-in-india-choosing-the-right-style': '/solutions/bathrobe-manufacturer',
+  // Dobby border
+  'hotel-border-towel-manufacturer-in-india': '/solutions/dobby-border-towel-manufacturer',
+  // Organic linen
+  'organic-cotton-bed-linen-wholesale': '/solutions/organic-cotton-linen-manufacturer',
+  'bed-sheet-manufacturers-in-india-organic-cotton-made-to-spec': '/solutions/bed-sheet-manufacturer',
+  'percale-vs-sateen-bed-linen-which-do-your-guests-want': '/solutions/bed-sheet-manufacturer',
+  'organic-table-linen-exporter-in-india': '/solutions/organic-cotton-linen-manufacturer',
+  // Kitchen towels, bath mats and beach towels (pages added 23 Dec 2026)
+  'kitchen-towel-exporter-in-india-cotton-kitchen-towels-for-importers': '/solutions/kitchen-towel-manufacturer',
+  'cotton-bath-mat-manufacturer-in-india': '/solutions/bath-mat-manufacturer',
+  'beach-towel-exports-from-india-cotton-beach-and-pool-towels-for-importers': '/solutions/beach-towel-manufacturer',
+  // Spa and salon, waffle and logo towels (pages added 25 Dec 2026)
+  'spa-towels-wholesale': '/solutions/spa-towel-manufacturer',
+  'salon-towel-supplier-in-india': '/solutions/spa-towel-manufacturer',
+  'waffle-towel-manufacturer-in-india': '/solutions/waffle-towel-manufacturer',
+  'jacquard-towels-in-india-woven-logo-vs-print-vs-embroidery': '/solutions/custom-logo-towels',
+  // Bath, hand/face, bamboo and coloured towel pages (added 25 Dec 2026)
+  'bath-sheet-manufacturer-in-india': '/solutions/bath-towel-manufacturer',
+  'bamboo-check-towels-with-fringe-lightweight-quick-drying-made-in-india': '/solutions/bamboo-towel-manufacturer',
+  'plain-dyed-cotton-towel-manufacturer-india-any-colour': '/solutions/coloured-towel-manufacturer',
+  'coloured-bath-towels-wholesale-turquoise-teal-custom-shades-from-india': '/solutions/coloured-towel-manufacturer',
+  // Country and city posts
+  'terry-towel-supplier-for-new-york-hotels-importers-made-in-india': '/export/usa-cotton-towel-supplier',
+  'bath-towel-supplier-for-london-hotels-retailers-made-in-india': '/export/uk-cotton-towel-supplier',
+  'bamboo-kitchen-towel-manufacturer-exporter-to-the-uk': '/export/uk-cotton-towel-supplier',
+  'bamboo-kitchen-towel-manufacturer-exporter-to-the-uk-2': '/export/uk-cotton-towel-supplier',
+  'premium-digital-printed-towels-for-dubai-made-in-india': '/export/uae-cotton-towel-supplier',
+  'beach-towel-exports-to-sydney-australia-made-in-india': '/export/australia-cotton-towel-supplier',
+  'premium-spa-hotel-towels-manufacturer-and-exporter-to-japan': '/export/japan-cotton-towel-supplier',
 };
 
 /** The landing page a consolidated post points to, or null. */
