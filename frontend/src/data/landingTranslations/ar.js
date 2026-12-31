@@ -12,7 +12,7 @@ export default {
     howEyebrow: 'كيف نورّد',
     howTitle: 'يُصنع وفق مواصفاتك، في المصنع نفسه.',
     rangeEyebrow: 'مجموعة المنتجات',
-    rangeTitle: 'ما نصنّعه.',
+    rangeTitle: 'ما نورّده.',
     cataloguePdf: 'تحميل كتالوج المنتجات (PDF، بالإنجليزية)',
     catalogueOnline: 'تصفّح الكتالوج الكامل على الإنترنت (بالإنجليزية)',
     faqEyebrow: 'أسئلة شائعة',

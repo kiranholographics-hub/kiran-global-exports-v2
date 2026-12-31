@@ -1,0 +1,39 @@
+# SEO audit (30 Dec 2026): what has been done
+
+Source: ACTION-PLAN.md and the full audit report. Recheck date: 29 January 2027.
+
+## Week 1: done in code (31 Dec 2026)
+
+| # | Task | What changed |
+|---|---|---|
+| 4 | Four linen links opened the home page | Product cards now link linen items to `/linen/<subcategory>/<product>/`. All 15 old flat addresses (`/linen/cotton-curtains/` etc.) 301-redirect to the right page in `.htaccess`. |
+| 5 | "What we manufacture" on 52 pages | Now "What we supply." in English and the 6 translations. The chat helper's "We manufacture" is now "We supply". |
+| 6 | Long titles | Home: "Cotton Towel Exporter from India \| Kiran Global Exports" (55). Towel and linen category pages: "<Category> Supplier from India", with a fuller description. Guide titles not changed yet: that needs your OK, because a guide title is also its H1. |
+| 7 | Product offers without a price | `offers` removed from the product markup. No price invented. |
+| 8 | Company markup in two blocks | One Organization block now, with a description naming the partner mill. `sameAs` stays empty until you send real profile links. |
+| 9 | Missing video poster | Poster now points to the `.webp` file. The homepage social image also points to an image that exists. |
+| 11 | Pictures too large | 25 images recompressed: 12.7 MB down to 6.1 MB. The hero poster went from 504 KB to 269 KB. |
+| 12 | Oshibori page had no markup | Robots tag, Open Graph title, description and image, WebPage and breadcrumb markup, and links to the Oshibori specification page and the main site. |
+| 13 | First picture loads late | Already handled: the first product image is eager and category grids load the first two eagerly. No change needed. |
+
+## Needs a decision or a fact from you
+
+| # | Task | What is needed |
+|---|---|---|
+| 1 | Hosting protection showing "Checking your browser" | In Hostinger: CDN / security settings, allow verified crawlers (Googlebot, Bingbot, GPTBot, PerplexityBot). Then Search Console > URL Inspection > Test live URL on the home page. Only you can do this. |
+| 2 | "22+ years" vs partnership from January 2025; own IEC vs the partner's IEC | Which is true? What does "22+ years" refer to? Does Kiran Global Exports hold its own IEC? Once you confirm, one sentence goes everywhere. |
+| 3 | Heading hidden on the first screen | The heading was hidden on purpose earlier, at the owner's request. Show it over the video? |
+| 8 | Profile links for the company markup | Real LinkedIn, FIEO, IndiaMART or other profile URLs. |
+| Wk 2 #1 | Two websites tell buyers different things | Which site is the main one? The old site says Solapur, established 2002, "100% in-house made"; the new site says Jaipur office with partner mill V P Mundada. The facts have to match on both. |
+| — | Number of countries supplied | Only if you want it stated. |
+
+## Weeks 2 to 8: not started
+
+- Home page video weight (load only the phone video on phones, compress under 2 MB)
+- Translated menus linking to English-only pages
+- Country page pairs (`/usa/` and `/export/usa-cotton-towel-supplier/`) to merge
+- 21 thin category pages to expand with 150–300 useful words each
+- Internal links to pages that have only one link
+- Older articles linked but not in the sitemap
+- Off-site profiles (LinkedIn, FIEO, directories) with the same facts
+- Fixed width and height on images (week 1 #10): needs each image's size stored with it; not done yet

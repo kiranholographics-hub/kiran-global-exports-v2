@@ -27,8 +27,8 @@ export default function TowelCategoryPage() {
   return (
     <>
       <SEO
-        title={`${category.name} | Premium Towel Supplier & Exporter`}
-        description={`${category.name} collections developed for hospitality, retail, spa and private-label buyers by Kiran Global Exports.`}
+        title={`${category.name} Supplier from India`}
+        description={`${category.name} from India for hotel, retail, spa and private-label buyers, made to your specification and approved on a physical sample before bulk.`}
         image={category.representativeImage}
         // Same trail the <nav> below renders. Passed as a literal rather
         // than memoised: this page re-renders rarely, and <SEO> only

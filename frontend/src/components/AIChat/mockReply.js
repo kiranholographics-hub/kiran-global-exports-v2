@@ -31,7 +31,7 @@ const RULES = [
   {
     test: /towel/i,
     reply:
-      'We manufacture beach towels, zero-twist, vat-dyed, bath mats and bathrobes — all 100% cotton ringspun. Let me know the segment (retail, hotel, or private label) and I can narrow down the right range for you.',
+      'We supply beach towels, zero-twist, vat-dyed, bath mats and bathrobes — all 100% cotton ringspun. Let me know the segment (retail, hotel, or private label) and I can narrow down the right range for you.',
   },
   {
     test: /export|ship|shipping|container|fob|incoterm/i,

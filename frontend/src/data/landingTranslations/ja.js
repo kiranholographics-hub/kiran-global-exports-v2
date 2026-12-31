@@ -12,7 +12,7 @@ export default {
     howEyebrow: '供給体制',
     howTitle: 'お客様の仕様どおりに、工場で製造。',
     rangeEyebrow: '製品ラインアップ',
-    rangeTitle: '製造品目。',
+    rangeTitle: '供給品目。',
     cataloguePdf: '製品カタログをダウンロード（PDF・英語）',
     catalogueOnline: 'オンラインで全カタログを見る（英語）',
     faqEyebrow: 'よくある質問',

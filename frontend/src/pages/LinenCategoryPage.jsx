@@ -33,7 +33,7 @@ export default function LinenCategoryPage() {
   return (
     <>
       <SEO
-        title={`${name} | Premium Linen Supplier & Exporter`}
+        title={`${name} Supplier from India`}
         description={`${description} Developed for hospitality, retail and private-label buyers by Kiran Global Exports.`}
         image={products[0]?.images?.[0] || category.heroImage}
         // Same trail the <nav> below renders — see the note in

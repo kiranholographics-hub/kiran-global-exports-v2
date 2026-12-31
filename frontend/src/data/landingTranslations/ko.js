@@ -12,7 +12,7 @@ export default {
     howEyebrow: '공급 방식',
     howTitle: '귀사의 사양대로, 공장에서 직접 생산합니다.',
     rangeEyebrow: '제품군',
-    rangeTitle: '생산 품목.',
+    rangeTitle: '공급 품목.',
     cataloguePdf: '제품 카탈로그 다운로드 (PDF, 영어)',
     catalogueOnline: '전체 카탈로그 온라인으로 보기 (영어)',
     faqEyebrow: '자주 묻는 질문',

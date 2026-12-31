@@ -30,7 +30,7 @@ const EN_UI = {
   howEyebrow: 'How we supply',
   howTitle: 'Made to your specification, at the mill.',
   rangeEyebrow: 'Product range',
-  rangeTitle: 'What we manufacture.',
+  rangeTitle: 'What we supply.',
   cataloguePdf: 'Download our product catalogue (PDF)',
   catalogueOnline: 'Browse our full catalogue online',
   faqEyebrow: 'Frequently asked',

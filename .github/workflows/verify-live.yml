@@ -725,6 +725,13 @@ jobs:
           has /updates/why-do-new-towels-shed-lint/ "lint guide has the causes table" "<table"
           has /sitemap.xml "sitemap lists the lint guide" "/updates/why-do-new-towels-shed-lint/"
 
+          echo "── SEO audit week-1 fixes ──"
+          has / "homepage title is the short towel title" "Cotton Towel Exporter from India | Kiran Global Exports"
+          has /solutions/bath-towel-manufacturer/ "range heading says supply, not manufacture" "What we supply."
+          lacks /solutions/bath-towel-manufacturer/ "no page says what we manufacture" "What we manufacture."
+          has /oshibori/ "oshibori page has a social preview" "og:title"
+          has /oshibori/ "oshibori page links to its specification page" "/solutions/oshibori-towel-manufacturer/"
+
           echo "── HS code guide ──"
           has /updates/hs-code-for-towels-what-the-code-covers-and-how-to-confirm-it/ \
             "the HS code guide is rendered" "What the six digits fix and what they leave open"

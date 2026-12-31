@@ -309,6 +309,9 @@ export default function SEO({
       '@id':      `${siteConfig.siteUrl}/#organization`,
       name:       siteConfig.brandName,
       url:        siteConfig.siteUrl,
+      // This is now the only Organization block: the static copy that sat in
+      // index.html under the same @id has been removed (SEO audit).
+      description: 'Exporter of cotton towels, bathrobes and hotel linen from India, working with partner mill V P Mundada in Solapur.',
       logo: {
         '@type': 'ImageObject',
         url:     `${siteConfig.siteUrl}/favicon.svg`,
@@ -418,15 +421,8 @@ export default function SEO({
           '@type': 'Brand',
           name:    siteConfig.brandName,
         },
-        offers: {
-          '@type':       'Offer',
-          availability:  'https://schema.org/InStock',
-          priceCurrency: 'USD',
-          seller: {
-            '@type': 'Organization',
-            name:    siteConfig.brandName,
-          },
-        },
+        // No 'offers': prices are by quotation, and an Offer without a price
+        // is an error in Google's product report (SEO audit, 30 Dec 2026).
         ...(isRealSpec(product.material) && { material: product.material }),
         // The catalogue already writes gsm as "400 GSM", so appending the
         // unit again gave "400 GSM GSM".

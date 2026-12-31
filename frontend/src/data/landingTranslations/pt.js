@@ -12,7 +12,7 @@ export default {
     howEyebrow: 'Como fornecemos',
     howTitle: 'Feito conforme a sua especificação, na própria tecelagem.',
     rangeEyebrow: 'Linha de produtos',
-    rangeTitle: 'O que fabricamos.',
+    rangeTitle: 'O que fornecemos.',
     cataloguePdf: 'Baixar nosso catálogo de produtos (PDF, em inglês)',
     catalogueOnline: 'Ver nosso catálogo completo on-line (em inglês)',
     faqEyebrow: 'Perguntas frequentes',

@@ -12,7 +12,7 @@ export default {
     howEyebrow: 'Wie wir liefern',
     howTitle: 'Nach Ihrer Spezifikation gefertigt, direkt in der Weberei.',
     rangeEyebrow: 'Produktsortiment',
-    rangeTitle: 'Was wir herstellen.',
+    rangeTitle: 'Was wir liefern.',
     cataloguePdf: 'Produktkatalog herunterladen (PDF, auf Englisch)',
     catalogueOnline: 'Gesamten Katalog online ansehen (auf Englisch)',
     faqEyebrow: 'Häufige Fragen',

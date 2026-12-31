@@ -2,12 +2,18 @@ import Link from '@/components/Link/Link';
 import { useTranslation } from 'react-i18next';
 import ImageReveal from '@/components/ImageReveal/ImageReveal';
 import { getTowelProductPath } from '@/data/towelHierarchy';
+import { getLinenProductPath } from '@/data/linenHierarchy';
 import styles from './ProductCard.module.css';
 
 /* ── Helper — resolve product href ─────────────── */
 function resolveHref(product) {
   if (product.category === 'towels') {
     return getTowelProductPath(product);
+  }
+  // Linen detail pages live under their subcategory (/linen/home-textile/…).
+  // The flat /linen/<slug> form matched no route and showed the home page.
+  if (product.category === 'linen' && product.subcategory) {
+    return getLinenProductPath(product);
   }
   return `/${product.category}/${product.slug}`;
 }
