@@ -18,4 +18,4 @@ Target searches (Google autocomplete, 31 Dec 2026): "why do new towels shed so m
 
 ## Internal links (exist on the site)
 - /solutions/bath-towel-manufacturer/
-- /updates/combed-carded-ringspun-towel-yarn
+- /updates/combed-carded-ringspun-cotton-towel-yarn
