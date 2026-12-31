@@ -25,8 +25,16 @@ Source: ACTION-PLAN.md and the full audit report. Recheck date: 29 January 2027.
 | 1 | Hosting protection showing "Checking your browser" | In Hostinger: CDN / security settings, allow verified crawlers (Googlebot, Bingbot, GPTBot, PerplexityBot). Then Search Console > URL Inspection > Test live URL on the home page. Only you can do this. |
 | 2 | "22+ years" vs partnership from January 2025 | What does "22+ years" refer to, and what year did the company start exporting? (IEC settled: the owner confirmed the company holds its own IEC, 31 Dec.) |
 | 8 | Profile links for the company markup | Real LinkedIn, FIEO, IndiaMART or other profile URLs. |
-| Wk 2 #1 | Two websites tell buyers different things | Which site is the main one? The old site says Solapur, established 2002, "100% in-house made"; the new site says Jaipur office with partner mill V P Mundada. The facts have to match on both. |
 | — | Number of countries supplied | Only if you want it stated. |
+
+## Main website: decided
+
+The owner confirmed on 31 Dec 2026 that **www.kiranglobal-exports.com is the main website**. The old site, www.kiranglobalexports.com, stays for Google Maps and phone enquiries, but its facts must match the main site. To do on the old site (owner, in NowFloats):
+
+- Remove "established in 2002" until the true start year is confirmed, and remove "100% In-House-Made": the towels are woven by the partner mill.
+- Use the same line as the main site: "Kiran Global Exports, Jaipur, India: exporter of cotton towels, bathrobes and hotel linen woven by partner mill V P Mundada, Solapur."
+- Add a clear link to https://www.kiranglobal-exports.com on the home page and in every post.
+- Use the same name, phone and email as the main site.
 
 ## Weeks 2 to 8: not started
 
