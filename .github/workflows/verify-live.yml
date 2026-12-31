@@ -719,11 +719,11 @@ jobs:
           has /updates/what-do-hotels-use-to-get-towels-white/ "whiteness guide has the worked wash count" "122 washes a year"
           has /sitemap.xml "sitemap lists the whiteness guide" "/updates/what-do-hotels-use-to-get-towels-white/"
 
-          echo "── Tablecloth size guide ──"
-          has /updates/tablecloth-size-guide/ "tablecloth guide is live" "Tablecloth size guide"
-          has /updates/tablecloth-size-guide/ "tablecloth guide has the banquet example" "90 × 132 in"
-          has /updates/tablecloth-size-guide/ "tablecloth guide has the drop table" "<table"
-          has /sitemap.xml "sitemap lists the tablecloth guide" "/updates/tablecloth-size-guide/"
+          echo "── Towel lint guide ──"
+          has /updates/why-do-new-towels-shed-lint/ "lint guide is live" "Why do new towels shed lint?"
+          has /updates/why-do-new-towels-shed-lint/ "lint guide has the worked weight check" "480 g after five washes"
+          has /updates/why-do-new-towels-shed-lint/ "lint guide has the causes table" "<table"
+          has /sitemap.xml "sitemap lists the lint guide" "/updates/why-do-new-towels-shed-lint/"
 
           echo "── HS code guide ──"
           has /updates/hs-code-for-towels-what-the-code-covers-and-how-to-confirm-it/ \

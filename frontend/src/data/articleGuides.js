@@ -595,12 +595,14 @@ const ARTICLE_GUIDES = [
     ],
   },
   {
-    slug: 'tablecloth-size-guide',
-    title: 'Tablecloth size guide: drop, round and banquet tables',
+    slug: 'why-do-new-towels-shed-lint',
+    title: 'Why do new towels shed lint? Causes and what to specify',
     pages: [
-      'solutions/table-linen-manufacturer',
-      'solutions/hotel-linen-supplier',
-      'solutions/organic-cotton-linen-manufacturer',
+      'solutions/bath-towel-manufacturer',
+      'solutions/hotel-towel-manufacturer',
+      'solutions/coloured-towel-manufacturer',
+      'solutions/luxury-towel-manufacturer',
+      'solutions/zero-twist-towel-manufacturer',
     ],
   },
 ];

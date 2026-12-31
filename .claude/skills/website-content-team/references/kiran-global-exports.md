@@ -4,6 +4,7 @@ Read this before writing anything for www.kiranglobal-exports.com. It overrides 
 
 ## The business
 
+- **Towels are the core business** (owner, 31 Dec 2026: "hum sirf towels mai hi zyada kaam karte hai"). Choose towel topics and towel buyer pages first; write linen content only when the owner asks for it.
 - B2B exporter of cotton towels and cotton linen from India. Buyers: importers, hotel groups, distributors, private-label brands, spas. Not retail customers.
 - Towels are woven by the partner mill **V P Mundada, Solapur**. Linen (bed sheets, table linen, aprons, cushion covers) comes from **Cotonex, Karur**.
 - Certifications: state only what the site already states. **GOTS applies only to Cotonex organic linen, never to towels.**
