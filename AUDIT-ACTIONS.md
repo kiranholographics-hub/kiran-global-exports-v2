@@ -14,6 +14,7 @@ Source: ACTION-PLAN.md and the full audit report. Recheck date: 29 January 2027.
 | 9 | Missing video poster | Poster now points to the `.webp` file. The homepage social image also points to an image that exists. |
 | 11 | Pictures too large | 25 images recompressed: 12.7 MB down to 6.1 MB. The hero poster went from 504 KB to 269 KB. |
 | 12 | Oshibori page had no markup | Robots tag, Open Graph title, description and image, WebPage and breadcrumb markup, and links to the Oshibori specification page and the main site. |
+| 3 | First screen did not say what you sell | The heading "Cotton Towels, Bathrobes & Hotel Linen for Importers Worldwide" now shows over the video on phone and desktop (owner's OK, 31 Dec). |
 | 13 | First picture loads late | Already handled: the first product image is eager and category grids load the first two eagerly. No change needed. |
 
 ## Needs a decision or a fact from you
@@ -22,7 +23,6 @@ Source: ACTION-PLAN.md and the full audit report. Recheck date: 29 January 2027.
 |---|---|---|
 | 1 | Hosting protection showing "Checking your browser" | In Hostinger: CDN / security settings, allow verified crawlers (Googlebot, Bingbot, GPTBot, PerplexityBot). Then Search Console > URL Inspection > Test live URL on the home page. Only you can do this. |
 | 2 | "22+ years" vs partnership from January 2025; own IEC vs the partner's IEC | Which is true? What does "22+ years" refer to? Does Kiran Global Exports hold its own IEC? Once you confirm, one sentence goes everywhere. |
-| 3 | Heading hidden on the first screen | The heading was hidden on purpose earlier, at the owner's request. Show it over the video? |
 | 8 | Profile links for the company markup | Real LinkedIn, FIEO, IndiaMART or other profile URLs. |
 | Wk 2 #1 | Two websites tell buyers different things | Which site is the main one? The old site says Solapur, established 2002, "100% in-house made"; the new site says Jaipur office with partner mill V P Mundada. The facts have to match on both. |
 | — | Number of countries supplied | Only if you want it stated. |

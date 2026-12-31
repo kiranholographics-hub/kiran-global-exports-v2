@@ -153,6 +153,19 @@
   flex-shrink: 0;
 }
 
+/* ── Headline ────────────────────────────────── */
+.headline {
+  max-width: 18ch;
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 3.2vw + 1.1rem, 4.25rem);
+  font-weight: 500;
+  line-height: 1.08;
+  letter-spacing: -0.01em;
+  color: var(--color-paper);
+  text-shadow: 0 2px 24px rgba(0, 0, 0, 0.35);
+}
+
 /* Word mask — stagger reveal */
 .wordMask {
   display: inline-block;
@@ -385,6 +398,10 @@
 
   .eyebrow::before {
     width: 1.25rem;
+  }
+
+  .headline {
+    font-size: clamp(1.75rem, 7.5vw, 2.4rem);
   }
 }
 

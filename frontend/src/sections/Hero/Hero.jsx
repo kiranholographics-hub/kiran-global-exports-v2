@@ -64,13 +64,17 @@ export default function Hero() {
             {t('home.hero.eyebrow')}
           </motion.p>
 
-          {/* Headline — kept as a real H1 for SEO/screen readers, but the
-              owner wants the hero showing only the eyebrow + CTAs on every
-              device, so it's visually hidden (sr-only) rather than removed
-              outright. */}
-          <h1 className="sr-only">
+          {/* Headline — visible again (owner's decision, 31 Dec 2026, after
+              the SEO audit found the first screen did not say what the
+              company sells). */}
+          <motion.h1
+            className={styles.headline}
+            initial={{ opacity: 0, y: 16 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.9, delay: 0.25, ease: [0.16, 1, 0.3, 1] }}
+          >
             {t('home.hero.headline')}
-          </h1>
+          </motion.h1>
 
           {/* Subtitle — same reasoning as the headline above. */}
           <p className="sr-only">
