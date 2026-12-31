@@ -11,6 +11,44 @@ import { getSeoLandingPage } from './seoLandingPages.js';
 
 const ARTICLE_GUIDES = [
   {
+    slug: 'how-to-import-towels-from-india-step-by-step',
+    title: 'How to import towels from India — a step-by-step plan for a first order',
+    pages: [
+      'solutions/cotton-towel-manufacturer-india',
+      'solutions/towel-exporter-jaipur',
+      'solutions/private-label-towel-manufacturer',
+      'solutions/bulk-hotel-towels',
+      'export/usa-cotton-towel-supplier',
+      'export/uk-cotton-towel-supplier',
+      'export/australia-cotton-towel-supplier',
+      'export/canada-cotton-towel-supplier',
+    ],
+  },
+  {
+    slug: 'importing-towels-and-bed-linen-from-india-into-the-eu',
+    title: 'Importing towels and bed linen from India into the EU — labels, product safety and duty',
+    pages: [
+      'export/germany-cotton-towel-supplier',
+      'export/netherlands-cotton-towel-supplier',
+      'export/france-cotton-towel-supplier',
+      'export/spain-cotton-towel-supplier',
+      'export/italy-cotton-towel-supplier',
+      'export/sweden-cotton-towel-supplier',
+      'export/denmark-cotton-towel-supplier',
+      'export/poland-cotton-towel-supplier',
+    ],
+  },
+  {
+    slug: 'hotel-bed-linen-percale-or-sateen-and-thread-count',
+    title: 'Hotel bed linen — percale or sateen, and what thread count actually tells you',
+    pages: [
+      'solutions/organic-cotton-linen-manufacturer',
+      'solutions/hotel-towel-manufacturer',
+      'solutions/bulk-hotel-towels',
+      'solutions/hotel-towels-supplier-what-to-check',
+    ],
+  },
+  {
     slug: 'what-to-send-a-towel-manufacturer-when-you-ask-for-a-quote',
     title: 'What to send a towel manufacturer when you ask for a quote',
     pages: [

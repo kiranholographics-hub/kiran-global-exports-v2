@@ -130,7 +130,25 @@ site duplicating its own content on the same topic.
 
 ## Drafted, not yet published
 
-None at the moment.
+Written 2026-12-31 with the website-content-team skill, for overseas buyers
+importing from India. Not yet published: run the Publish articles workflow,
+then deploy.
+
+- #42 How to import towels from India: a step-by-step plan for a first
+  order. Hub guide; each step points to the detailed guide already
+  published. No lead times, prices, MOQs or payment terms stated. The UK
+  zero-duty point matches the UK landing page.
+- #43 Importing towels and bed linen from India into the EU: labels,
+  product safety and duty. Textile Labelling Regulation 1007/2011 and
+  GPSR checked against the EU's Your Europe pages; EU-India FTA concluded
+  27 Jan 2026 and signed 16 Dec 2026, not yet in force (checked against
+  the Commission's text page and a Dec 2026 importer guide). States the
+  12% full rate on heading 6302 and leaves GSP to the broker. Does not
+  claim REX registration.
+- #44 Hotel bed linen: percale or sateen, and what thread count tells
+  you. Counting method (ASTM D3775, ISO 7211-2) and the 2005 FTC staff
+  opinion on plied yarn checked; the 200 to 400 range is labelled as
+  what supplier guides say. KGE facts match the linen catalogue entry.
 
 ## Maintenance log
 
