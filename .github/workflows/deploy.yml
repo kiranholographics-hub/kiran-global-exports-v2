@@ -389,7 +389,7 @@ jobs:
         working-directory: ./frontend
         run: |
           set -e
-          if ! curl -sf --max-time 60 "https://www.kiranglobal-exports.com/.ftp-deploy-sync-state-add-only-v4.json?cachebust=${GITHUB_RUN_ID}" -o last-sync-state.json; then
+          if ! curl -sf --max-time 60 "https://www.kiranglobal-exports.com/.ftp-deploy-sync-state-add-only-v5.json?cachebust=${GITHUB_RUN_ID}" -o last-sync-state.json; then
             echo "::warning::Could not read the last sync state; deleted posts are not handled this run."
             exit 0
           fi
@@ -443,7 +443,13 @@ jobs:
           # behind: it compares that manifest against the local files and
           # never checks the server, so it has reported "0 changes" on every
           # run since while the live site served none of them.
-          state-name: .ftp-deploy-sync-state-add-only-v4.json
+          # v5 (31 Dec): run 52935243958 deployed main while the live site
+          # came from another branch, deleted some of that branch's assets and
+          # stopped before saving the v4 state. The v4 state now lists files
+          # the server no longer has, and deleting them again fails with 550,
+          # so start a fresh state: the next run uploads every file and
+          # deletes nothing.
+          state-name: .ftp-deploy-sync-state-add-only-v5.json
           dry-run: ${{ env.DRY_RUN }}
           # Posts deleted in /hq: their folders stay on the server and are
           # 301-redirected in frontend/public/.htaccess. Excluded here so the
