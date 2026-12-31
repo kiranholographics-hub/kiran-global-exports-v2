@@ -594,6 +594,15 @@ const ARTICLE_GUIDES = [
       'solutions/zero-twist-towel-manufacturer',
     ],
   },
+  {
+    slug: 'tablecloth-size-guide',
+    title: 'Tablecloth size guide: drop, round and banquet tables',
+    pages: [
+      'solutions/table-linen-manufacturer',
+      'solutions/hotel-linen-supplier',
+      'solutions/organic-cotton-linen-manufacturer',
+    ],
+  },
 ];
 
 export function getLandingPagesForArticle(articleSlug) {
