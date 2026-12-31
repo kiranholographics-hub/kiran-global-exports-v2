@@ -9,7 +9,7 @@ export default function GlobalExport() {
 
   const STATS = [
     { number: '7+', label: t('home.globalExport.stats.countries') },
-    { number: '22+', label: t('home.globalExport.stats.years') },
+    { number: '50+', label: t('home.globalExport.stats.years') },
   ];
 
   return (

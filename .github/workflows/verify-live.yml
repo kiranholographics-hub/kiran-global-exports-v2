@@ -729,6 +729,8 @@ jobs:
           has / "homepage title is the short towel title" "Cotton Towel Exporter from India | Kiran Global Exports"
           lacks / "homepage heading is not hidden" '<h1 class="sr-only"'
           has /about/ "about page says the company holds its own IEC" "holds its own IEC"
+          lacks / "homepage no longer claims 22+ years" "Years as Export Partner"
+          has / "homepage states the mill's weaving years" "Years weaving at our partner mill"
           lacks /about/ "about page no longer says shipments use the partner IEC" "partner&#x27;s own IEC"
           has /solutions/bath-towel-manufacturer/ "range heading says supply, not manufacture" "What we supply."
           lacks /solutions/bath-towel-manufacturer/ "no page says what we manufacture" "What we manufacture."

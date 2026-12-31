@@ -16,6 +16,7 @@ Source: ACTION-PLAN.md and the full audit report. Recheck date: 29 January 2027.
 | 12 | Oshibori page had no markup | Robots tag, Open Graph title, description and image, WebPage and breadcrumb markup, and links to the Oshibori specification page and the main site. |
 | 3 | First screen did not say what you sell | The heading "Cotton Towels, Bathrobes & Hotel Linen for Importers Worldwide" now shows over the video on phone and desktop (owner's OK, 31 Dec). |
 | 2 (part) | IEC claims did not agree | The About page now says, in all 8 languages, that Kiran Global Exports holds its own IEC, matching the certifications section and the Jaipur page (owner confirmed, 31 Dec). |
+| 2 (part) | "22+ years" did not match a partnership from January 2025 | Every "22+ years" stat (home, export page, market pages) now reads "50+ years weaving at our partner mill" or "Mill weaving since 1972", which the site already states. Owner: "jo change karne hai karo", 31 Dec. If the company's own export start year is confirmed later, it can be added as its own fact. |
 | 13 | First picture loads late | Already handled: the first product image is eager and category grids load the first two eagerly. No change needed. |
 
 ## Needs a decision or a fact from you
@@ -23,7 +24,6 @@ Source: ACTION-PLAN.md and the full audit report. Recheck date: 29 January 2027.
 | # | Task | What is needed |
 |---|---|---|
 | 1 | Hosting protection showing "Checking your browser" | In Hostinger: CDN / security settings, allow verified crawlers (Googlebot, Bingbot, GPTBot, PerplexityBot). Then Search Console > URL Inspection > Test live URL on the home page. Only you can do this. |
-| 2 | "22+ years" vs partnership from January 2025 | What does "22+ years" refer to, and what year did the company start exporting? (IEC settled: the owner confirmed the company holds its own IEC, 31 Dec.) |
 | 8 | Profile links for the company markup | Real LinkedIn, FIEO, IndiaMART or other profile URLs. |
 | — | Number of countries supplied | Only if you want it stated. |
 

@@ -35,7 +35,7 @@ const STEPS = [
 
 /* ── Stats ─────────────────────────────────────── */
 const STATS = [
-  { number: '22+', label: 'Years Exporting'   },
+  { number: '50+', label: 'Years Mill Weaving' },
   { number: '7+', label: 'Countries Shipped To'  },
   { number: '1972', label: 'Mill Established'      },
 ];
@@ -62,7 +62,7 @@ export default function ExportPage() {
         ]}
         meta={[
           { label: '7+ Countries' },
-          { label: '22+ Years Active' },
+          { label: 'Mill Weaving Since 1972' },
           { label: 'B2B Focused' },
         ]}
       />

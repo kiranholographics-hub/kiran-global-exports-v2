@@ -8,7 +8,7 @@ export default function BrandIntro() {
   const { t } = useTranslation();
 
   const STATS = [
-    { number: '22+', label: t('home.brandIntro.stats.years') },
+    { number: '50+', label: t('home.brandIntro.stats.years') },
     { number: '7+', label: t('home.brandIntro.stats.countries') },
     { number: '1972', label: t('home.brandIntro.stats.clients') },
   ];

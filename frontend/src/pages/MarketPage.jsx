@@ -65,7 +65,7 @@ export default function MarketPage() {
         lead={content.lead}
         breadcrumbs={breadcrumbs}
         meta={[
-          { label: '22+ Years Exporting' },
+          { label: 'Mill Weaving Since 1972' },
           { label: 'FOB Direct from Mill' },
           { label: 'Sample First' },
         ]}
