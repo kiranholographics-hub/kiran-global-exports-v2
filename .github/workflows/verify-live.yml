@@ -16,6 +16,25 @@ jobs:
     name: Check what www.kiranglobal-exports.com serves
     runs-on: ubuntu-latest
     steps:
+      # Prints what the host answers before any check runs, so a block by
+      # the CDN (403 with an x-hcdn-* header) is told apart from a missing
+      # page. Never fails the run on its own.
+      - name: Show how the host answers
+        run: |
+          for ua in "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36" \
+                    "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" \
+                    "curl/8"; do
+            echo "── User-Agent: $ua"
+            curl -s --max-time 30 -A "$ua" -D - -o /tmp/body.html \
+              "https://www.kiranglobal-exports.com/?cachebust=${GITHUB_RUN_ID}" \
+              | grep -i -E '^HTTP/|^server:|^x-hcdn|^cf-|^x-turbo|^platform|^retry-after|^location:' || true
+            head -c 600 /tmp/body.html | tr '\n' ' '; echo; echo
+          done
+          echo "── robots.txt"
+          curl -s --max-time 30 -o /dev/null -w '%{http_code}\n' "https://www.kiranglobal-exports.com/robots.txt?cachebust=${GITHUB_RUN_ID}" || true
+          echo "── API health"
+          curl -s --max-time 30 -o /dev/null -w '%{http_code}\n' "https://api.kiranglobal-exports.com/api/health" || true
+
       - name: Check the live pages
         run: |
           SITE="https://www.kiranglobal-exports.com"
