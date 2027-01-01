@@ -17,7 +17,6 @@ Source: ACTION-PLAN.md and the full audit report. Recheck date: 29 January 2027.
 | 3 | First screen did not say what you sell | The heading "Cotton Towels, Bathrobes & Hotel Linen for Importers Worldwide" now shows over the video on phone and desktop (owner's OK, 31 Dec). |
 | 2 (part) | IEC claims did not agree | The About page now says, in all 8 languages, that Kiran Global Exports holds its own IEC, matching the certifications section and the Jaipur page (owner confirmed, 31 Dec). |
 | 2 (part) | "22+ years" did not match a partnership from January 2025 | Every "22+ years" stat (home, export page, market pages) now reads "50+ years weaving at our partner mill" or "Mill weaving since 1972", which the site already states. Owner: "jo change karne hai karo", 31 Dec. If the company's own export start year is confirmed later, it can be added as its own fact. |
-| 1 | Hosting protection could block crawlers | Owner checked Hostinger CDN on 31 Dec: no country blocking, no bot blocking. Hostinger lets verified Googlebot and Bingbot past browser verification by default. Still to do: Search Console > URL Inspection > Test live URL on the home page. |
 | 13 | First picture loads late | Already handled: the first product image is eager and category grids load the first two eagerly. No change needed. |
 
 ## Needs a decision or a fact from you
@@ -26,6 +25,12 @@ Source: ACTION-PLAN.md and the full audit report. Recheck date: 29 January 2027.
 |---|---|---|
 | 8 | Profile links for the company markup | Real LinkedIn, FIEO, IndiaMART or other profile URLs. |
 | — | Number of countries supplied | Only if you want it stated. |
+
+## URGENT: site blocked outside the allowed country (found 1 Jan 2027)
+
+Since about 11:20 UTC on 31 Dec 2026 Hostinger CDN answers every request from outside the allowed country with `403` and the body "Your country is not allowed to access this resource" (`server: hcdn`, edge `phx` = Phoenix, USA). It happens for a normal browser, for Googlebot and for robots.txt. Googlebot crawls from the USA, so Google cannot read the site, and buyers abroad cannot open it. Visitors in India still see it, which is why it looks fine from the office.
+
+Fix (owner, hPanel): Websites > kiranglobal-exports.com > Performance > CDN > Manage > Traffic blocking. Remove every country from BOTH "Allow only specific countries" and "Block specific countries", and save. If the rule cannot be found, turn Hostinger CDN off for now (Performance > CDN), or ask Hostinger support to remove the country rule. Then Search Console > URL Inspection > Test live URL on the home page.
 
 ## Main website: decided
 
